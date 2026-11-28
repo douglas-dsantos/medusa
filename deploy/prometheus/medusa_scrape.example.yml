@@ -1,0 +1,13 @@
+global:
+  scrape_interval: 60s
+
+scrape_configs:
+  - job_name: medusa
+    metrics_path: /operations/metrics/prometheus
+    scheme: https
+    static_configs:
+      - targets: ["medusa.example.internal:443"]
+    authorization:
+      type: Bearer
+      credentials_file: /etc/prometheus/secrets/medusa_viewer_token
+    scrape_timeout: 10s

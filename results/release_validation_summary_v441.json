@@ -1,0 +1,76 @@
+{
+  "schema": "medusa.v441.release-validation-summary.v1",
+  "application_version": "4.41.0",
+  "base_version": "4.40.0",
+  "release_name": "Robust Paired Inference & Sequential Reference Adapter",
+  "data_scope": "synthetic_only",
+  "selected_pytest_tests_collected": 141,
+  "selected_pytest_tests_passed": 141,
+  "selected_test_groups": [
+    {
+      "group": "V4.41 robust module, V4.40 campaign/ledger and V4.38 sharding",
+      "passed": 45
+    },
+    {
+      "group": "V4.33-V4.39 predictive methods, design and precision",
+      "passed": 57
+    },
+    {
+      "group": "API/Data Core/operations compatibility",
+      "passed": 39
+    }
+  ],
+  "full_historical_suite_executed_as_single_run": false,
+  "profile_likelihood_regression_attempted_and_timed_out": true,
+  "python_compileall_passed": true,
+  "api_import_passed": true,
+  "api_application_version": "4.41.0",
+  "api_route_count": 241,
+  "public_api_route_change": false,
+  "database_schema_change": false,
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "sqlite_fresh_upgrade_passed": true,
+  "alembic_check_no_new_operations": true,
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "postgresql_live_validation_executed": false,
+  "rscript_available": false,
+  "external_seqcomp_validation_executed": false,
+  "seqcomp_version_pinned": "0.3.0",
+  "seqcomp_adapter_method": "seqcomp::cs_asymptotic",
+  "seqcomp_adapter_scope": "asymptotic under independent outer replications and finite variance; not finite-sample distribution-free",
+  "unbounded_crps_or_width_sent_to_bounded_sequential_methods": false,
+  "integrated_smoke": {
+    "source_checkpoint_application_version": "4.40.0",
+    "source_checkpoint_reused_without_generating_new_outer_datasets": true,
+    "outer_replications": 20,
+    "valid_outer_replications": 20,
+    "outer_fit_failures": 0,
+    "methods_compared": 10,
+    "robust_paired_endpoints": 18,
+    "familywise_alpha": 0.05,
+    "per_endpoint_alpha": 0.002777777777777778,
+    "bootstrap_replicates_per_endpoint": 2000,
+    "crps_median_direction_counts": {
+      "candidate_median_below_baseline": 0,
+      "candidate_median_above_baseline": 3,
+      "unresolved": 6
+    },
+    "interval_width_median_direction_counts": {
+      "candidate_median_below_baseline": 4,
+      "candidate_median_above_baseline": 4,
+      "unresolved": 1
+    },
+    "seqcomp_csv_rows": 360,
+    "seqcomp_csv_endpoints": 18,
+    "seqcomp_r_execution_claimed": false,
+    "method_winner_declared": false,
+    "interpretation": "Robust paired re-analysis of the completed V4.40 synthetic smoke checkpoint; no new outer datasets were generated. Median sign/order-statistic summaries are limited to one small synthetic scenario and do not establish general method superiority or predictive validity."
+  },
+  "artifact_sha256": {
+    "results/v441_smoke/robust_paired.json": "58d87c1c69ba38b713226ee82c04269234a168e3d0f2687ceb47dc39ddc1eca5",
+    "results/v441_smoke/seqcomp_pairs.csv": "16d918dde97e40e018b39eb9321a864d008ca94b2400078de36a1bbdba3995fc"
+  },
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

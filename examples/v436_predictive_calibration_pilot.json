@@ -1,0 +1,15 @@
+{
+  "study_counts": [3],
+  "true_tau_squared_values": [0.2],
+  "random_effect_distributions": ["normal", "student_t3"],
+  "true_mu": 0.0,
+  "outer_replications": 10,
+  "replications_per_batch": 5,
+  "pcd_predictive_draws": 1000,
+  "nagashima_bootstrap_draws": 1000,
+  "nagashima_grid_size": 25,
+  "confidence_levels": [95],
+  "seed": 20261116,
+  "score_target_draws": 64,
+  "rank_pit_ensemble_size": 40
+}

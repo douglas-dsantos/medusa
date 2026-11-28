@@ -1,0 +1,189 @@
+@base = http://127.0.0.1:8000
+@token = REPLACE_WITH_ACCESS_TOKEN
+@dataset = DATASET-INTEL-SYN-001
+
+### Engine registry
+GET {{base}}/intelligence-engines
+Authorization: Bearer {{token}}
+
+### Age Engine — cross-sectional association only
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-AGE-HTTP-001",
+  "engine_name": "age",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": [
+    "MEA-INTEL-SYN_AGE_YEARS-001",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-001",
+    "MEA-INTEL-SYN_AGE_YEARS-002",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-002",
+    "MEA-INTEL-SYN_AGE_YEARS-003",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-003",
+    "MEA-INTEL-SYN_AGE_YEARS-004",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-004",
+    "MEA-INTEL-SYN_AGE_YEARS-005",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-005",
+    "MEA-INTEL-SYN_AGE_YEARS-006",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-006",
+    "MEA-INTEL-SYN_AGE_YEARS-007",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-007",
+    "MEA-INTEL-SYN_AGE_YEARS-008",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-008",
+    "MEA-INTEL-SYN_AGE_YEARS-009",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-009",
+    "MEA-INTEL-SYN_AGE_YEARS-010",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-010",
+    "MEA-INTEL-SYN_AGE_YEARS-011",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-011",
+    "MEA-INTEL-SYN_AGE_YEARS-012",
+    "MEA-INTEL-SYN_ORGAN_FEATURE-012"
+  ],
+  "parameters": {
+    "age_variable_code": "SYN_AGE_YEARS",
+    "target_variable_codes": ["SYN_ORGAN_FEATURE"]
+  }
+}
+
+### Molecular Engine
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-MOLECULAR-HTTP-001",
+  "engine_name": "molecular",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": [
+    "MEA-INTEL-SYN_MOL_A-001", "MEA-INTEL-SYN_MOL_A-002", "MEA-INTEL-SYN_MOL_A-003",
+    "MEA-INTEL-SYN_MOL_A-004", "MEA-INTEL-SYN_MOL_A-005", "MEA-INTEL-SYN_MOL_A-006",
+    "MEA-INTEL-SYN_MOL_A-007", "MEA-INTEL-SYN_MOL_A-008", "MEA-INTEL-SYN_MOL_A-009",
+    "MEA-INTEL-SYN_MOL_A-010", "MEA-INTEL-SYN_MOL_A-011", "MEA-INTEL-SYN_MOL_A-012"
+  ],
+  "parameters": {}
+}
+
+### Cell Engine — two-part synthetic composition
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-CELL-HTTP-001",
+  "engine_name": "cell",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": [
+    "MEA-INTEL-SYN_CELL_A-001", "MEA-INTEL-SYN_CELL_B-001",
+    "MEA-INTEL-SYN_CELL_A-002", "MEA-INTEL-SYN_CELL_B-002",
+    "MEA-INTEL-SYN_CELL_A-003", "MEA-INTEL-SYN_CELL_B-003",
+    "MEA-INTEL-SYN_CELL_A-004", "MEA-INTEL-SYN_CELL_B-004",
+    "MEA-INTEL-SYN_CELL_A-005", "MEA-INTEL-SYN_CELL_B-005",
+    "MEA-INTEL-SYN_CELL_A-006", "MEA-INTEL-SYN_CELL_B-006",
+    "MEA-INTEL-SYN_CELL_A-007", "MEA-INTEL-SYN_CELL_B-007",
+    "MEA-INTEL-SYN_CELL_A-008", "MEA-INTEL-SYN_CELL_B-008",
+    "MEA-INTEL-SYN_CELL_A-009", "MEA-INTEL-SYN_CELL_B-009",
+    "MEA-INTEL-SYN_CELL_A-010", "MEA-INTEL-SYN_CELL_B-010",
+    "MEA-INTEL-SYN_CELL_A-011", "MEA-INTEL-SYN_CELL_B-011",
+    "MEA-INTEL-SYN_CELL_A-012", "MEA-INTEL-SYN_CELL_B-012"
+  ],
+  "parameters": {
+    "composition_variable_codes": ["SYN_CELL_A", "SYN_CELL_B"],
+    "composition_total": 1
+  }
+}
+
+### Network Engine — synthetic pairwise associations
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-NETWORK-HTTP-001",
+  "engine_name": "network",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": [
+    "MEA-INTEL-SYN_NET_A-001", "MEA-INTEL-SYN_NET_B-001",
+    "MEA-INTEL-SYN_NET_A-002", "MEA-INTEL-SYN_NET_B-002",
+    "MEA-INTEL-SYN_NET_A-003", "MEA-INTEL-SYN_NET_B-003",
+    "MEA-INTEL-SYN_NET_A-004", "MEA-INTEL-SYN_NET_B-004",
+    "MEA-INTEL-SYN_NET_A-005", "MEA-INTEL-SYN_NET_B-005",
+    "MEA-INTEL-SYN_NET_A-006", "MEA-INTEL-SYN_NET_B-006",
+    "MEA-INTEL-SYN_NET_A-007", "MEA-INTEL-SYN_NET_B-007",
+    "MEA-INTEL-SYN_NET_A-008", "MEA-INTEL-SYN_NET_B-008",
+    "MEA-INTEL-SYN_NET_A-009", "MEA-INTEL-SYN_NET_B-009",
+    "MEA-INTEL-SYN_NET_A-010", "MEA-INTEL-SYN_NET_B-010",
+    "MEA-INTEL-SYN_NET_A-011", "MEA-INTEL-SYN_NET_B-011",
+    "MEA-INTEL-SYN_NET_A-012", "MEA-INTEL-SYN_NET_B-012"
+  ],
+  "parameters": {"variable_codes": ["SYN_NET_A", "SYN_NET_B"]}
+}
+
+### Organ Engine — supply one or more measurements per available scale
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-ORGAN-HTTP-001",
+  "engine_name": "organ",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": [
+    "MEA-INTEL-SYN_MOL_A-001", "MEA-INTEL-SYN_CELL_A-001",
+    "MEA-INTEL-TISSUE-001-1", "MEA-INTEL-SYN_ORGAN_FEATURE-001",
+    "MEA-INTEL-SYN_NET_B-001"
+  ],
+  "parameters": {"domain_id": "DOM-001"}
+}
+
+### Tissue Engine — repeat for the same synthetic participant across 3 dates
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-TISSUE-HTTP-001",
+  "engine_name": "tissue",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": [
+    "MEA-INTEL-TISSUE-001-1", "MEA-INTEL-TISSUE-001-2", "MEA-INTEL-TISSUE-001-3",
+    "MEA-INTEL-TISSUE-002-1", "MEA-INTEL-TISSUE-002-2", "MEA-INTEL-TISSUE-002-3"
+  ],
+  "parameters": {}
+}
+
+### Causal Engine — DAG structure checklist only; no causal effect estimate
+POST {{base}}/intelligence-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-CAUSAL-HTTP-001",
+  "engine_name": "causal",
+  "dataset_id": "{{dataset}}",
+  "measurement_ids": ["MEA-INTEL-SYN_NET_A-001"],
+  "parameters": {
+    "dag": {
+      "nodes": ["exposure", "confounder", "outcome"],
+      "edges": [
+        {"source": "exposure", "target": "outcome"},
+        {"source": "confounder", "target": "exposure"},
+        {"source": "confounder", "target": "outcome"}
+      ],
+      "exposure": "exposure",
+      "outcome": "outcome",
+      "prespecified_confounders": ["confounder"],
+      "temporal_order_documented": true,
+      "adjustment_strategy": "Prespecified adjustment plan",
+      "identification_assumptions": ["No unmeasured confounding is assumed but not verified"],
+      "study_design": "Synthetic cross-sectional demonstration",
+      "selection_and_missingness_plan": "Synthetic complete-case fixture",
+      "measurement_validity": "Synthetic values only"
+    }
+  }
+}
+
+### Retrieve all stored reports
+GET {{base}}/intelligence-runs?dataset_id={{dataset}}
+Authorization: Bearer {{token}}

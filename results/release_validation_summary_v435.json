@@ -1,0 +1,113 @@
+{
+  "application_version": "4.35.0",
+  "base_version": "4.34.0",
+  "release_name": "Predictive Calibration, Proper Scoring & Heavy-Tail Robustness",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "database_schema_change": false,
+  "public_api_change": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "focused_validation": {
+    "predictive_and_statistical_regression_tests": 37,
+    "profile_likelihood_domain_tests": 4,
+    "compatibility_and_reference_tests": 42,
+    "total_passed": 83,
+    "execution_mode": "grouped modules; a combined call hit the execution-time limit and all listed modules were rerun independently in smaller groups",
+    "full_historical_suite": "not run",
+    "executed_test_files": [
+      "tests/test_synthesis_predictive_validation_v435.py",
+      "tests/test_synthesis_predictive_bootstrap_v434.py",
+      "tests/test_synthesis_predictive_edgington_v433.py",
+      "tests/test_synthesis_interval_coverage_v431.py",
+      "tests/test_synthesis_joint_bootstrap_intervals_v432.py",
+      "tests/test_synthesis_profile_likelihood_v428.py",
+      "tests/test_data_core_api.py",
+      "tests/test_operations_observability_v460.py",
+      "tests/test_operations_capacity_v480.py",
+      "tests/test_operations_slos_v470.py",
+      "tests/test_reference_output_comparator_v434.py"
+    ],
+    "new_v435_tests": 8,
+    "checkpoint_interruption_test": "passed; first scenario chunk remained durable after simulated interruption in the next scenario"
+  },
+  "compilation": {
+    "src": "passed",
+    "tests": "passed",
+    "alembic": "passed",
+    "scripts": "passed"
+  },
+  "database": {
+    "fresh_sqlite_upgrade": "passed",
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "alembic_check": "no new upgrade operations detected",
+    "sqlite_integrity_check": "ok",
+    "foreign_key_check": "no violations",
+    "postgresql_live_validation": "not executed; no PostgreSQL server configured"
+  },
+  "focused_predictive_pilot": {
+    "scenario_count": 4,
+    "study_count": [
+      3
+    ],
+    "true_tau_squared_values": [
+      0.0,
+      0.2
+    ],
+    "random_effect_distributions": [
+      "normal",
+      "student_t3"
+    ],
+    "outer_replications_per_scenario": 10,
+    "total_outer_datasets": 40,
+    "valid_outer_datasets": 40,
+    "failures": 0,
+    "pcd_predictive_draws_per_dataset": 1000,
+    "nagashima_draws_per_dataset": 1000,
+    "score_target_draws_per_dataset": 256,
+    "confidence_levels": [
+      90,
+      95
+    ],
+    "seed": 20261116,
+    "checkpoint_flushes": 25,
+    "result_file": "results/v435_predictive_calibration_focused.json",
+    "status": "functional pilot only; not nominal coverage validation or method-superiority evidence"
+  },
+  "incomplete_multiscenario_profile": {
+    "scenario_count": 8,
+    "total_completed_replications": 32,
+    "total_valid_replications": 32,
+    "failures": 0,
+    "batches_completed": 2,
+    "status": "in_progress; execution-time limit interrupted the campaign; retained for profiling only",
+    "result_file": "results/v435_predictive_calibration_multiscenario_partial.json"
+  },
+  "high_replication_template": {
+    "scenarios": 63,
+    "outer_replications_per_scenario": 1000,
+    "total_requested_outer_datasets": 63000,
+    "configuration_file": "examples/v435_predictive_calibration_1000rep.json",
+    "completed_in_release_environment": false
+  },
+  "proper_score": {
+    "name": "empirical-distribution CRPS",
+    "target_expectation": "Monte Carlo estimate using common future-effect draws across methods",
+    "outer_and_inner_monte_carlo_uncertainty": "reported separately",
+    "pairwise_comparison_baseline": "PCD-full",
+    "multiplicity_adjustment": "none; descriptive only"
+  },
+  "external_validation": {
+    "R_available": false,
+    "Rscript_available": false,
+    "pimeta": "runner/fixtures included; not executed; no package agreement claimed",
+    "edgemeta": "runner/fixtures included; not executed; no package agreement claimed"
+  },
+  "performance_and_scope": {
+    "checkpoint": "atomic JSON, file fsync and replace after each scenario chunk; replication-level deterministic seeds; configuration digest guard",
+    "concurrent_writers": "not supported; one runner per checkpoint path",
+    "database_migration": "none",
+    "public_api": "no additions or changes",
+    "limitations": "one independent effect per study, fixed known within-study variances, independent normal sampling errors; non-normal random effects are misspecification stress tests"
+  }
+}

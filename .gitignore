@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.db
+.env
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+*.db
+*.sqlite
+*.sqlite3
+
+# User-uploaded and runtime transcriptomics & multi-omics artifacts (never commit research data)
+var/transcriptomics/
+var/bioinformatics/
+
+# Large GSE134986 genomic payloads, indices, and generated multi-megabyte tables
+data/GSE134986/raw/
+data/GSE134986/qc/
+data/GSE134986/quant/salmon/GSM*/
+data/GSE134986/reference/ensembl_97/Homo_sapiens.*
+data/GSE134986/reference/ensembl_97/salmon_index/
+data/GSE134986/reference/ensembl_97/*.tsv
+data/GSE134986/processed/*.csv
+data/GSE134986/processed/*.tsv
+data/GSE134986/processed/*.csv.gz
+data/GSE134986/analysis/*/*.csv
+data/GSE134986/api_bundles/*.zip
+data/GSE134986/api_bundles/*/*.csv
+data/GSE134986/api_ingest/
+data/GSE134986/logs/
+
+# Frontend TypeScript / Vite build & dependency artifacts (Marco 7)
+apps/web/node_modules/
+apps/web/dist/
+apps/web/.vite/
+apps/web/coverage/
+medusa.db
+medusa.db-*

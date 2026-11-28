@@ -1,0 +1,110 @@
+### Exemplo V3.6.0 — tokens separados por função
+### 1) Como researcher, registre as entidades e a relação usando /auth/token.
+POST http://localhost:8000/biological-network/nodes
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "node_id": "SYN-PROTEIN-A",
+  "label": "Synthetic protein A",
+  "node_type": "protein",
+  "organism_code": "synthetic",
+  "domain_codes": ["DOM-001"],
+  "description": "Synthetic API example only",
+  "synthetic": true
+}
+
+### 2) Registre um segundo nó (use ID SYN-PROTEIN-B e domínio DOM-002).
+POST http://localhost:8000/biological-network/nodes
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "node_id": "SYN-PROTEIN-B",
+  "label": "Synthetic protein B",
+  "node_type": "protein",
+  "organism_code": "synthetic",
+  "domain_codes": ["DOM-002"],
+  "description": "Synthetic API example only",
+  "synthetic": true
+}
+
+### 3) Registre uma relação sintética; não a marque como causal.
+POST http://localhost:8000/biological-network/edges
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "edge_id": "SYN-EDGE-AB",
+  "source_node_id": "SYN-PROTEIN-A",
+  "target_node_id": "SYN-PROTEIN-B",
+  "relation_type": "association",
+  "directed": false,
+  "effect_polarity": "unknown",
+  "evidence_class": "hypothesis",
+  "causal_status": "association_only",
+  "source_type": "internal_reference",
+  "source_reference": "SYNTHETIC-TEST-ONLY",
+  "evidence_note": "Synthetic example; not a biological claim"
+}
+
+### 4) Adicione evidência; use uma referência real somente após conferir a fonte.
+POST http://localhost:8000/biological-network/edges/SYN-EDGE-AB/evidence
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "evidence_id": "SYN-EVIDENCE-AB-01",
+  "source_type": "internal_reference",
+  "source_reference": "SYNTHETIC-TEST-ONLY-01",
+  "evidence_class": "hypothesis",
+  "evidence_direction": "unclear",
+  "evidence_level": "E0",
+  "limitations": ["Synthetic API example", "No biological validation"]
+}
+
+### 5) Um usuário curator diferente do submitter pode revisar.
+POST http://localhost:8000/biological-network/evidence/SYN-EVIDENCE-AB-01/reviews
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "review_id": "SYN-REVIEW-AB-01",
+  "review_decision": "uncertain",
+  "quality_assessment": "not_assessed",
+  "review_status": "needs_revision",
+  "notes": "Synthetic workflow example only"
+}
+
+### 6) Crie uma rede com snapshot inicial (nós e arestas selecionados).
+POST http://localhost:8000/biological-network/networks
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "network_id": "SYN-NETWORK-01",
+  "name": "Synthetic network example",
+  "description": "Only for API workflow testing",
+  "node_ids": ["SYN-PROTEIN-A", "SYN-PROTEIN-B"],
+  "edge_ids": ["SYN-EDGE-AB"],
+  "change_summary": "Initial synthetic snapshot"
+}
+
+### 7) Consultar o diff entre versões após criar V2.
+GET http://localhost:8000/biological-network/versions/compare?base_version_id=SYN-NETWORK-01-V0001&target_version_id=SYN-NETWORK-01-V0002
+Authorization: Bearer {{viewer_token}}
+
+### 8) Import externo permanece em staging; o endpoint não busca a fonte.
+POST http://localhost:8000/biological-network/imports
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "import_id": "SYN-IMPORT-01",
+  "source_catalog": "generic",
+  "source_release": "synthetic-test-release",
+  "data_format": "json",
+  "mapping_profile": {"source_id": "id", "entity_label": "label"},
+  "staged_records": [{"id": "SYN-X1", "label": "Synthetic external record", "kind": "protein"}],
+  "notes": "Synthetic staging test; not fetched from an external database"
+}

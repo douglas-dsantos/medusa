@@ -1,0 +1,25 @@
+{
+  "release": "3.9.0",
+  "title": "External Reference Adapters & Versioned Source Synchronization",
+  "automated_tests_collected": 150,
+  "automated_tests_passed": 150,
+  "python_compileall": "passed",
+  "alembic_revision": "0012_external_reference_adapters",
+  "sqlite_fresh_migration": "passed",
+  "sqlite_upgrade_from_v3_8_0": "passed",
+  "sqlite_downgrade_reupgrade": "passed",
+  "alembic_check_fresh": "no operations detected",
+  "alembic_check_upgrade": "no operations detected",
+  "preserved_legacy_node_on_upgrade": true,
+  "append_only_update_delete_triggers": "passed",
+  "adapter_sources": [
+    "hgnc",
+    "uniprot",
+    "reactome"
+  ],
+  "automated_network_tests": "mocked; no live external calls",
+  "live_network_smoke_test_in_build_environment": "blocked: outbound HTTP connection unavailable for HGNC, UniProt and Reactome",
+  "postgresql_live_server": "not tested",
+  "automatic_canonical_promotion": false,
+  "clinical_use": false
+}

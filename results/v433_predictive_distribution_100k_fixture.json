@@ -1,0 +1,174 @@
+{
+  "schema": "medusa.synthetic-predictive-cd-edgington.v1",
+  "method_version": "1.0.0",
+  "method": "CD-Edgington predictive confidence distribution",
+  "reference_doi": "10.1093/biomtc/ujag167",
+  "study_count": 4,
+  "design_assumptions": {
+    "one_effect_per_independent_study": true,
+    "within_study_variances_treated_as_known": true,
+    "normal_within_study_sampling_error_assumption": true,
+    "normal_random_effects_assumption": true
+  },
+  "synthetic_provenance": {
+    "dataset_class": "synthetic",
+    "generator": "medusa.synthetic_test_fixture.v1",
+    "seed": 20261114,
+    "scenario_id": "four-study-100k-benchmark",
+    "attestation": "caller-declared; the numerical kernel cannot independently verify data origin"
+  },
+  "input_scope": "one effect estimate per independent study; standard errors treated as fixed and known",
+  "configuration": {
+    "draws": 100000,
+    "batch_size": 5000,
+    "confidence_levels": [
+      90,
+      95,
+      99
+    ],
+    "seed": 20261114
+  },
+  "heterogeneity": {
+    "generalized_q_at_zero": 8.228879568603952,
+    "paule_mandel_tau_squared_for_pcd_fixed": 0.026668514039611506,
+    "pcd_fixed_tau_squared_distribution": {
+      "mean": 0.02666851403961151,
+      "standard_deviation": 3.469464299318479e-18,
+      "skewness": null,
+      "quantiles": {
+        "0.025": 0.026668514039611506,
+        "0.1": 0.026668514039611506,
+        "0.25": 0.026668514039611506,
+        "0.5": 0.026668514039611506,
+        "0.75": 0.026668514039611506,
+        "0.9": 0.026668514039611506,
+        "0.975": 0.026668514039611506
+      }
+    },
+    "pcd_full_tau_squared_distribution": {
+      "mean": 0.10745006395644166,
+      "standard_deviation": 0.5604096198727117,
+      "skewness": 49.78590770308831,
+      "quantiles": {
+        "0.025": 0.0,
+        "0.1": 0.00469588104650376,
+        "0.25": 0.015214155729950427,
+        "0.5": 0.0379271344793541,
+        "0.75": 0.08906005647420062,
+        "0.9": 0.20343969266312778,
+        "0.975": 0.5679059656963199
+      }
+    },
+    "pcd_full_empirical_mass_at_zero": 0.04198
+  },
+  "confidence_distribution_for_mean": {
+    "pcd_fixed": {
+      "mean": 0.05927727941949359,
+      "standard_deviation": 0.12790981583319785,
+      "skewness": 0.01728841122471892,
+      "quantiles": {
+        "0.025": -0.18987680474420338,
+        "0.1": -0.1040369715969507,
+        "0.25": -0.026950816670173093,
+        "0.5": 0.05862327050858934,
+        "0.75": 0.14548335272616292,
+        "0.9": 0.2223169808481462,
+        "0.975": 0.31157382100391645
+      }
+    },
+    "pcd_full": {
+      "mean": 0.05933671084515851,
+      "standard_deviation": 0.16844609868934568,
+      "skewness": 0.4800870896767161,
+      "quantiles": {
+        "0.025": -0.2505765245942161,
+        "0.1": -0.12954318281580163,
+        "0.25": -0.03822201655232188,
+        "0.5": 0.059562108644398634,
+        "0.75": 0.15636701117916096,
+        "0.9": 0.24672680887246254,
+        "0.975": 0.37294667161802453
+      }
+    }
+  },
+  "predictive_distributions": {
+    "pcd_fixed": {
+      "intervals": {
+        "90": {
+          "lower": -0.28368407010012436,
+          "upper": 0.40150566299636464,
+          "width": 0.685189733096489
+        },
+        "95": {
+          "lower": -0.3480401518187907,
+          "upper": 0.4672098122858363,
+          "width": 0.815249964104627
+        },
+        "99": {
+          "lower": -0.474704947162694,
+          "upper": 0.596593798414469,
+          "width": 1.071298745577163
+        }
+      },
+      "summary": {
+        "mean": 0.05885625875874559,
+        "standard_deviation": 0.20818674707835613,
+        "skewness": 0.008036324849002529,
+        "quantiles": {
+          "0.025": -0.34804015181879105,
+          "0.1": -0.20797701704864743,
+          "0.25": -0.08258636433530261,
+          "0.5": 0.058943172913167634,
+          "0.75": 0.19915602575984667,
+          "0.9": 0.3255155545111853,
+          "0.975": 0.4672098122858363
+        }
+      }
+    },
+    "pcd_full": {
+      "intervals": {
+        "90": {
+          "lower": -0.44621813612381866,
+          "upper": 0.5649566641236043,
+          "width": 1.011174800247423
+        },
+        "95": {
+          "lower": -0.6290741431644359,
+          "upper": 0.7508131361111695,
+          "width": 1.3798872792756054
+        },
+        "99": {
+          "lower": -1.2154605584680698,
+          "upper": 1.361445215566899,
+          "width": 2.5769057740349686
+        }
+      },
+      "summary": {
+        "mean": 0.06037463804580062,
+        "standard_deviation": 0.37350136453945937,
+        "skewness": 0.7619540670120016,
+        "quantiles": {
+          "0.025": -0.6290741431644359,
+          "0.1": -0.2852962723847995,
+          "0.25": -0.10073964805673037,
+          "0.5": 0.05865872949679342,
+          "0.75": 0.21946838328370671,
+          "0.9": 0.40800106015092885,
+          "0.975": 0.7508131361111695
+        }
+      }
+    }
+  },
+  "interpretation": [
+    "Confidence distributions are frequentist uncertainty summaries, not Bayesian posterior distributions.",
+    "PCD-fixed plugs in the Paule-Mandel tau-squared estimate; PCD-full integrates over the generalized-Q confidence distribution for tau-squared.",
+    "The generalized-Q pivot is exact only when within-study variances are known; treating reported standard errors as fixed makes it approximate in ordinary applications.",
+    "The normal random-effects and independent-study assumptions are substantive and cannot be verified from this vector input.",
+    "The Monte Carlo quantiles have simulation error; increase draws and assess stability before interpreting narrow differences.",
+    "Synthetic provenance is a caller attestation; it is not a cryptographic or forensic verification of data origin."
+  ],
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "benchmark_runtime_seconds_in_release_environment": 2.494
+}

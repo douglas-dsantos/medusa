@@ -1,0 +1,49 @@
+{
+  "application_version": "4.38.0",
+  "base_version": "4.37.0",
+  "release_name": "Sharded Predictive Campaigns & Pinned R Reference Adapters",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "database_schema_change": false,
+  "public_api_change": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "selected_pytest_tests_collected": 92,
+  "selected_pytest_tests_passed": 92,
+  "full_historical_suite_executed_as_single_run": false,
+  "python_compileall_passed": true,
+  "sqlite_fresh_upgrade_passed": true,
+  "alembic_check_no_new_operations": true,
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "postgresql_validation_executed": false,
+  "rscript_available": false,
+  "external_r_validation_executed": false,
+  "campaign_shard_plan_smoke_test": "passed; 3 shards, K partition [3,20], [5,30], [10,100]",
+  "campaign_shard_resume_and_merge_tests": "passed using deterministic test evaluator; validates orchestration only",
+  "predictive_method_smoke_test": {
+    "dataset_count": 1,
+    "study_count": 3,
+    "methods_executed": 10,
+    "finite_crps_for_all_methods": true,
+    "interpretation": "single synthetic dataset execution smoke test; not a coverage or superiority experiment"
+  },
+  "r_packages_pinned_for_external_execution": {
+    "pimeta": "1.1.3",
+    "cdmeta": "1.1-1",
+    "metafor": "5.2-1",
+    "jsonlite": "CRAN version available at installation time"
+  },
+  "external_method_dependencies": {
+    "cdmeta_default_tau_squared_draws": "pimeta::pima(method='boot')",
+    "metafor_prediction_interval": "default and predtype='riley' reported separately; not treated as equivalent to each other or every MEDUSA comparator"
+  },
+  "release_caveats": [
+    "The 72-scenario / 1,000-outer-replication example is a prepared subset, not executed in full.",
+    "Scenario sharding partitions the K factor; each shard preserves the complete cross-product of other configured factors.",
+    "Each shard checkpoint requires a single writer; merge output is a consolidated report, not a resumable shard checkpoint.",
+    "R reference scripts and pinned package installer are included but were not executed because Rscript is unavailable.",
+    "No PostgreSQL live validation was performed.",
+    "A single-dataset smoke test and deterministic shard tests do not establish coverage calibration, method superiority, or scientific validity."
+  ]
+}

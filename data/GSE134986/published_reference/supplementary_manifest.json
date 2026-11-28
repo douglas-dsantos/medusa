@@ -1,0 +1,42 @@
+{
+  "article": "Guo et al. Nature 2020",
+  "files": [
+    {
+      "filename": "1556365_SuppTable1.csv",
+      "md5": "c358d7445593867848ff7f922e45dd6b",
+      "sha256": "763333f3f8a56216d7d8411a0b2b4795b574d69fc516ce69c97a7dd3e24f00fa",
+      "size_bytes": 1196732,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7147832/bin/NIHMS1556365-supplement-1556365_SuppTable1.csv"
+    },
+    {
+      "filename": "1556365_SuppTable2.csv",
+      "md5": "45a69dedf404b38d5819618530e25c09",
+      "sha256": "72e2b1651db77b412e861e1ab21180b6285ee431684ba79f3fd4f91e43cb962e",
+      "size_bytes": 1404112,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7147832/bin/NIHMS1556365-supplement-1556365_SuppTable2.csv"
+    },
+    {
+      "filename": "1556365_SuppTable5.csv",
+      "md5": "cc01eff1cf57349352e8816ac9863cf1",
+      "sha256": "d5258eff9a56d3321fbb0e81a054574408224280dee92c24ce264a1695fb14e0",
+      "size_bytes": 1937486,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7147832/bin/NIHMS1556365-supplement-1556365_SuppTable5.csv"
+    },
+    {
+      "filename": "1556365_SuppTable6.csv",
+      "md5": "dab50498f0d736cadcf047e6c1983d3c",
+      "sha256": "e05e23efbb84df3f1991342fe48c955a23446bbd6556e36b13460dabf630bee5",
+      "size_bytes": 1928186,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7147832/bin/NIHMS1556365-supplement-1556365_SuppTable6.csv"
+    },
+    {
+      "filename": "1556365_SuppTable7.csv",
+      "md5": "2b2d6dc2c1fef0e12b8c859b2900b9c8",
+      "sha256": "eac7cd6f57c938df3d28f84b859a98d6895d63857aaf349b1e77a6e3d54b2c4d",
+      "size_bytes": 1874472,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7147832/bin/NIHMS1556365-supplement-1556365_SuppTable7.csv"
+    }
+  ],
+  "pmcid": "PMC7147832",
+  "source": "manual_browser_import"
+}

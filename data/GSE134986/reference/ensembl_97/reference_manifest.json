@@ -1,0 +1,40 @@
+{
+  "annotation_release": "Ensembl 97",
+  "assembly": "GRCh38",
+  "files": [
+    {
+      "filename": "Homo_sapiens.GRCh38.cdna.all.fa.gz",
+      "md5": "b99e0ed778d922c87cd5ab70dfecd544",
+      "sha256": "0c7936aefce691470ef3439c2b8f0a360eff22d896025cd95f26ea4cb7ddd0d4",
+      "size_bytes": 69058289,
+      "url": "https://ftp.ensembl.org/pub/release-97/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz"
+    },
+    {
+      "filename": "Homo_sapiens.GRCh38.97.gtf.gz",
+      "md5": "5e4f0ac300d3b8f4c8126e78bffe33ec",
+      "sha256": "8d2b55f734f4e351b37d24eddba7d955034c98390564260318341ee464590a19",
+      "size_bytes": 46425997,
+      "url": "https://ftp.ensembl.org/pub/release-97/gtf/homo_sapiens/Homo_sapiens.GRCh38.97.gtf.gz"
+    }
+  ],
+  "generated_products": [
+    {
+      "filename": "tx2gene.tsv",
+      "md5": "ab0109693b9e9e63853ffb5f7997caeb",
+      "sha256": "b696cd66ccd19a86f2285868149fb2edd8a94f63349505ab26aea4ad02040ced",
+      "size_bytes": 7715277
+    },
+    {
+      "filename": "gene_annotation.tsv",
+      "md5": "830378e7397c9dbc88f6a94068be02f5",
+      "sha256": "7415256ba5a957159cf9bbad1fdcdaefc82904d2543601f16e6129a3373962cc",
+      "size_bytes": 1505345
+    }
+  ],
+  "historical_protocol_reference": true,
+  "organism": "Homo sapiens",
+  "tx2gene_policy": {
+    "gene_version_suffix": "removed_to_stabilize_Ensembl_gene_id",
+    "transcript_version_suffix": "preserved_to_match_Salmon_quant_sf_Name"
+  }
+}

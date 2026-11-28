@@ -1,0 +1,377 @@
+{
+  "clinical_use_authorized": false,
+  "confidence_intervals": {
+    "calibration_warning": "The chi-square(1) likelihood-ratio cutoff is asymptotic. Variance-component boundaries, small numbers of independent studies and weak identification can invalidate nominal coverage; no boundary-calibrated or bootstrap interval is implemented.",
+    "confidence_level_percent": 95,
+    "likelihood_ratio_critical_value_chi_square_1df": 3.841458820694124,
+    "rho": {
+      "estimate": 0.4265632221455805,
+      "interpretation": "Asymptotic profile-likelihood interval; boundary and small-sample calibration is not established.",
+      "interval_width_fraction_of_reference_scale": 0.37510416524077794,
+      "lower": 0.08221916519678457,
+      "lower_truncated_at_admissible_boundary": false,
+      "parameter": "rho",
+      "upper": 0.6261164537542602,
+      "upper_truncated_at_search_boundary": false,
+      "width": 0.5438972885574755
+    },
+    "tau_squared": {
+      "estimate": 0.3451327256153966,
+      "interpretation": "Asymptotic profile-likelihood interval; boundary and small-sample calibration is not established.",
+      "interval_width_fraction_of_reference_scale": 1.8186689088597998,
+      "lower": 0.15176601729049943,
+      "lower_truncated_at_admissible_boundary": false,
+      "parameter": "tau_squared",
+      "upper": 0.7794481747972615,
+      "upper_truncated_at_search_boundary": false,
+      "width": 0.627682157506762
+    }
+  },
+  "covariance_structure_scope": {
+    "aicc_selection_authorized": false,
+    "alternative_structure_added": false,
+    "ar1_status": "deferred: the fixture has no justified within-study temporal/order index",
+    "fitted_structure": "compound_symmetry_sampling_error_plus_study_random_intercept"
+  },
+  "data_generating_truth": {
+    "cluster_size_counts": {
+      "3": 24
+    },
+    "n_effects": 72,
+    "n_studies": 24,
+    "seed": 20261107,
+    "true_intercept": 0.0,
+    "true_moderator_effect": 0.4,
+    "true_rho": 0.35,
+    "true_tau_squared": 0.4
+  },
+  "estimates": {
+    "converged_original_optimizer": true,
+    "fixed_effects_at_profile_maximum": [
+      0.09566912321800486,
+      0.12591028554837444
+    ],
+    "original_optimizer_log_likelihood": -62.11348764962992,
+    "profile_vs_original_optimizer_loglik_gap": 2.922817543549172e-10,
+    "reml_log_likelihood_profile_maximum": -62.113487649337635,
+    "rho": 0.4265632221455805,
+    "rho_at_boundary": false,
+    "tau_squared": 0.3451327256153966,
+    "tau_squared_at_boundary": false
+  },
+  "external_validation": {
+    "reason": "R/Rscript is not available in this environment; profile endpoints and curve equivalence require execution against the pinned external package.",
+    "reference_package": "metafor",
+    "reference_version": "5.2-1",
+    "script": "scripts/validate_profile_likelihood_metafor_v428.R",
+    "status": "not_executed"
+  },
+  "fixture_id": "MEDUSA-PROFILE-REML-CS-20261107-01",
+  "limitations": [
+    "Only a deterministic 24-study/72-effect synthetic fixture is supported.",
+    "Only a study random intercept and compound-symmetric sampling-error correlation are profiled.",
+    "The rho parameter is sampling-error correlation under an assumed exchangeable structure, not random-effects correlation.",
+    "Profile-likelihood intervals use an asymptotic chi-square(1) cutoff and are not boundary-calibrated.",
+    "No parametric bootstrap, double-bootstrap, Q-profile interval, or finite-sample coverage guarantee is implemented.",
+    "The joint surface is a coarse screening grid, not a formal proof of identifiability or global optimality.",
+    "No AR(1) structure is fitted because the fixture lacks a justified ordered index.",
+    "No patient data, real evidence package, clinical use, or production dependent-effect pooling is accepted or authorized."
+  ],
+  "method_version": "1.0.0",
+  "production_pooling_authorized": false,
+  "profile_diagnostics": {
+    "interpretation": "Profile flatness, disconnected support, boundary truncation, likelihood ridges and disagreement with the original optimizer are diagnostic warnings, not formal tests.",
+    "joint_surface_screen": {
+      "grid_shape": [
+        11,
+        11
+      ],
+      "near_optimal_cells_delta_loglik_0_5": 5,
+      "near_optimal_parameter_correlation": 0.31405610953392993,
+      "ridge_flag": false,
+      "status": "screening_grid_only",
+      "valid_grid_cells": 121,
+      "warning": "Coarse two-dimensional grid is a diagnostic screen, not a formal identifiability test."
+    },
+    "outer_tau_profile_optimizer": {
+      "candidate_count": 4,
+      "coarse_grid_points": 15,
+      "local_refinement_success": true
+    },
+    "rho": {
+      "confidence_set_component_count": 1,
+      "curve": [
+        {
+          "log_likelihood": -69.3568380711412,
+          "value": -0.49999
+        },
+        {
+          "log_likelihood": -68.91827262788502,
+          "value": -0.451657
+        },
+        {
+          "log_likelihood": -68.4761021942889,
+          "value": -0.403324
+        },
+        {
+          "log_likelihood": -68.03079469690594,
+          "value": -0.354991
+        },
+        {
+          "log_likelihood": -67.5829425720532,
+          "value": -0.306658
+        },
+        {
+          "log_likelihood": -67.1332918172468,
+          "value": -0.258325
+        },
+        {
+          "log_likelihood": -66.68277859525713,
+          "value": -0.209992
+        },
+        {
+          "log_likelihood": -66.23257566203823,
+          "value": -0.16165900000000005
+        },
+        {
+          "log_likelihood": -65.78415168486968,
+          "value": -0.11332600000000004
+        },
+        {
+          "log_likelihood": -65.33934763583204,
+          "value": -0.06499300000000002
+        },
+        {
+          "log_likelihood": -64.90047604105152,
+          "value": -0.016660000000000064
+        },
+        {
+          "log_likelihood": -64.47045117422618,
+          "value": 0.031672999999999896
+        },
+        {
+          "log_likelihood": -64.05296167578388,
+          "value": 0.08000599999999997
+        },
+        {
+          "log_likelihood": -63.65270215449931,
+          "value": 0.12833899999999993
+        },
+        {
+          "log_likelihood": -63.275688069114565,
+          "value": 0.17667199999999988
+        },
+        {
+          "log_likelihood": -62.929690248503334,
+          "value": 0.22500499999999996
+        },
+        {
+          "log_likelihood": -62.624844654445674,
+          "value": 0.2733379999999999
+        },
+        {
+          "log_likelihood": -62.374524529406614,
+          "value": 0.3216709999999999
+        },
+        {
+          "log_likelihood": -62.196615324045034,
+          "value": 0.37000399999999994
+        },
+        {
+          "log_likelihood": -62.115425808646386,
+          "value": 0.4183369999999999
+        },
+        {
+          "log_likelihood": -62.11348764933764,
+          "value": 0.4265632221455805
+        },
+        {
+          "log_likelihood": -62.16463760252387,
+          "value": 0.46666999999999986
+        },
+        {
+          "log_likelihood": -62.39201569518235,
+          "value": 0.5150029999999999
+        },
+        {
+          "log_likelihood": -62.86724247731197,
+          "value": 0.5633359999999998
+        },
+        {
+          "log_likelihood": -63.695596241074455,
+          "value": 0.611669
+        },
+        {
+          "log_likelihood": -65.04329645497619,
+          "value": 0.660002
+        },
+        {
+          "log_likelihood": -67.1880788435036,
+          "value": 0.7083349999999999
+        },
+        {
+          "log_likelihood": -70.63018141657528,
+          "value": 0.7566679999999999
+        },
+        {
+          "log_likelihood": -76.36888067425545,
+          "value": 0.8050009999999999
+        },
+        {
+          "log_likelihood": -86.72752126747493,
+          "value": 0.8533339999999998
+        },
+        {
+          "log_likelihood": -108.61790315081736,
+          "value": 0.901667
+        },
+        {
+          "log_likelihood": -175.76056300512963,
+          "value": 0.95
+        }
+      ],
+      "flat_profile_flag": false,
+      "local_peak_count": 1,
+      "within_likelihood_ratio_support_fraction": 0.375
+    },
+    "tau_squared": {
+      "confidence_set_component_count": 1,
+      "curve": [
+        {
+          "log_likelihood": -80.95345720859832,
+          "value": 0.0
+        },
+        {
+          "log_likelihood": -73.18390256431769,
+          "value": 0.03117792699189046
+        },
+        {
+          "log_likelihood": -69.06378989575171,
+          "value": 0.06235585398378092
+        },
+        {
+          "log_likelihood": -66.57574043395923,
+          "value": 0.09353378097567139
+        },
+        {
+          "log_likelihood": -64.97697482647688,
+          "value": 0.12471170796756184
+        },
+        {
+          "log_likelihood": -63.917204424152104,
+          "value": 0.1558896349594523
+        },
+        {
+          "log_likelihood": -63.20684319730846,
+          "value": 0.18706756195134278
+        },
+        {
+          "log_likelihood": -62.73380088868671,
+          "value": 0.21824548894323323
+        },
+        {
+          "log_likelihood": -62.42756945178306,
+          "value": 0.24942341593512368
+        },
+        {
+          "log_likelihood": -62.241701433927936,
+          "value": 0.28060134292701416
+        },
+        {
+          "log_likelihood": -62.14447915457717,
+          "value": 0.3117792699189046
+        },
+        {
+          "log_likelihood": -62.113607739215354,
+          "value": 0.34295719691079507
+        },
+        {
+          "log_likelihood": -62.113487649337635,
+          "value": 0.3451327256153966
+        },
+        {
+          "log_likelihood": -62.13303755589411,
+          "value": 0.37413512390268555
+        },
+        {
+          "log_likelihood": -62.190981217392824,
+          "value": 0.405313050894576
+        },
+        {
+          "log_likelihood": -62.278633008850456,
+          "value": 0.43649097788646646
+        },
+        {
+          "log_likelihood": -62.38931772233903,
+          "value": 0.4676689048783569
+        },
+        {
+          "log_likelihood": -62.517910734283475,
+          "value": 0.49884683187024736
+        },
+        {
+          "log_likelihood": -62.66043429372655,
+          "value": 0.5300247588621378
+        },
+        {
+          "log_likelihood": -62.81377111033932,
+          "value": 0.5612026858540283
+        },
+        {
+          "log_likelihood": -62.975457718877195,
+          "value": 0.5923806128459187
+        },
+        {
+          "log_likelihood": -63.14353314340826,
+          "value": 0.6235585398378092
+        },
+        {
+          "log_likelihood": -63.31642655376214,
+          "value": 0.6547364668296997
+        },
+        {
+          "log_likelihood": -63.49287284161409,
+          "value": 0.6859143938215901
+        },
+        {
+          "log_likelihood": -63.671848468574176,
+          "value": 0.7170923208134806
+        },
+        {
+          "log_likelihood": -63.852522221692155,
+          "value": 0.7482702478053711
+        },
+        {
+          "log_likelihood": -64.03421705967307,
+          "value": 0.7794481747972615
+        },
+        {
+          "log_likelihood": -64.21638029892873,
+          "value": 0.810626101789152
+        },
+        {
+          "log_likelihood": -64.39856013298551,
+          "value": 0.8418040287810424
+        },
+        {
+          "log_likelihood": -64.58038700551248,
+          "value": 0.8729819557729329
+        },
+        {
+          "log_likelihood": -64.76155873449804,
+          "value": 0.9041598827648234
+        },
+        {
+          "log_likelihood": -64.94182855835513,
+          "value": 0.9353378097567138
+        }
+      ],
+      "flat_profile_flag": false,
+      "local_peak_count": 1,
+      "within_likelihood_ratio_support_fraction": 0.6875
+    },
+    "weak_identification_flag": false
+  },
+  "schema": "medusa.synthetic-profile-likelihood.v1",
+  "synthetic_only": true
+}

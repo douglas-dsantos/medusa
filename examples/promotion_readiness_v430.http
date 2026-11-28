@@ -1,0 +1,35 @@
+### Authenticate first and set @token; create/stage/import mappings before this sequence.
+@base = http://127.0.0.1:8000
+@token = REPLACE_WITH_ACCESS_TOKEN
+@import_id = IMPORT-001
+@mapping_id = MAP-NODE-001
+@evaluation_id = EVAL-IMPORT-001-01
+
+### Read the entity-specific policy contract
+GET {{base}}/biological-network/imports/promotion-policies
+Authorization: Bearer {{token}}
+
+### Evaluate only the selected mappings; this is dry-run only
+POST {{base}}/biological-network/imports/{{import_id}}/promotion-readiness
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "evaluation_id": "{{evaluation_id}}",
+  "mapping_ids": ["{{mapping_id}}"],
+  "dry_run": true
+}
+
+### Read the immutable evaluation and verify its digest
+GET {{base}}/biological-network/promotion-readiness/{{evaluation_id}}
+Authorization: Bearer {{token}}
+
+### List readiness evaluations for this batch
+GET {{base}}/biological-network/imports/{{import_id}}/promotion-readiness
+Authorization: Bearer {{token}}
+
+### Actual promotion remains a separate, explicit action and re-runs the same gate
+# POST {{base}}/biological-network/imports/{{import_id}}/promote
+# Authorization: Bearer {{token}}
+# Content-Type: application/json
+# {"promotion_id":"PROMOTION-001","mapping_ids":["{{mapping_id}}"]}

@@ -1,0 +1,30 @@
+### Create synthetic multilevel meta-regression benchmark
+POST http://localhost:8000/biological-network/evidence-synthesis/multilevel-inference-benchmarks
+Content-Type: application/json
+Authorization: Bearer {{curator_token}}
+
+{
+  "benchmark_id": "MULTILEVEL-DEMO-001",
+  "configuration": {
+    "number_of_studies": 16,
+    "replications": 1000,
+    "effects_per_study": 3,
+    "cluster_size_design": "unbalanced",
+    "true_intercept": 0.0,
+    "true_moderator_effect": 0.5,
+    "true_tau_squared": 0.25,
+    "working_tau_squared": 0.25,
+    "true_within_cluster_correlation": 0.55,
+    "working_within_cluster_correlation": 0.25,
+    "study_effect_distribution": "normal",
+    "sampling_distribution": "normal",
+    "within_study_se_design": "heterogeneous",
+    "min_within_study_se": 0.2,
+    "max_within_study_se": 0.9,
+    "seed": 20261107
+  }
+}
+
+### Retrieve immutable benchmark
+GET http://localhost:8000/biological-network/evidence-synthesis/multilevel-inference-benchmarks/MULTILEVEL-DEMO-001
+Authorization: Bearer {{viewer_token}}

@@ -1,0 +1,184 @@
+@baseUrl = http://127.0.0.1:8000
+@researcherToken = REPLACE_WITH_RESEARCHER_TOKEN
+@curatorToken = REPLACE_WITH_CURATOR_TOKEN
+@adminToken = REPLACE_WITH_ADMIN_TOKEN
+
+### 1) Admin publishes a contract for edges
+POST {{baseUrl}}/governance/data-contracts
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{
+  "contract_id": "CONTRACT-KG-EDGE-1.0.0",
+  "resource_type": "network_edge",
+  "contract_version": "1.0.0",
+  "status": "active",
+  "required_fields": ["edge_id", "source_node_id", "target_node_id", "relation_type", "causal_status"],
+  "field_types": {
+    "edge_id": "string",
+    "source_node_id": "string",
+    "target_node_id": "string",
+    "relation_type": "string",
+    "causal_status": "string"
+  },
+  "classification_allowlist": ["synthetic"],
+  "provenance_required": false,
+  "description": "Synthetic example contract for relation records."
+}
+
+### 2) Admin publishes a contract for evidence
+POST {{baseUrl}}/governance/data-contracts
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{
+  "contract_id": "CONTRACT-KG-EVIDENCE-1.0.0",
+  "resource_type": "evidence",
+  "contract_version": "1.0.0",
+  "status": "active",
+  "required_fields": ["evidence_id", "edge_id", "source_type", "source_reference", "study_design", "claim_scope"],
+  "field_types": {
+    "evidence_id": "string",
+    "edge_id": "string",
+    "source_type": "string",
+    "source_reference": "string",
+    "study_design": "string",
+    "claim_scope": "string",
+    "domain_codes": "array",
+    "mechanism_codes": "array"
+  },
+  "classification_allowlist": ["synthetic"],
+  "provenance_required": false,
+  "description": "Synthetic example contract for scientific evidence records."
+}
+
+### 3) Researcher registers two synthetic nodes
+POST {{baseUrl}}/biological-network/nodes
+Authorization: Bearer {{researcherToken}}
+Content-Type: application/json
+
+{
+  "node_id": "NODE-HEART-SYN-A",
+  "label": "Synthetic cardiac node A",
+  "node_type": "gene",
+  "organism_code": "synthetic",
+  "domain_codes": ["DOM-002"],
+  "description": "Synthetic software-test record; not a biological claim.",
+  "synthetic": true
+}
+
+### 4) Register a second node
+POST {{baseUrl}}/biological-network/nodes
+Authorization: Bearer {{researcherToken}}
+Content-Type: application/json
+
+{
+  "node_id": "NODE-HEART-SYN-B",
+  "label": "Synthetic cardiac node B",
+  "node_type": "gene",
+  "organism_code": "synthetic",
+  "domain_codes": ["DOM-002"],
+  "description": "Synthetic software-test record; not a biological claim.",
+  "synthetic": true
+}
+
+### 5) Register an association-only network edge
+POST {{baseUrl}}/biological-network/edges
+Authorization: Bearer {{researcherToken}}
+Content-Type: application/json
+
+{
+  "edge_id": "EDGE-HEART-SYN-001",
+  "source_node_id": "NODE-HEART-SYN-A",
+  "target_node_id": "NODE-HEART-SYN-B",
+  "relation_type": "physical_interaction",
+  "directed": true,
+  "effect_polarity": "unknown",
+  "evidence_class": "literature",
+  "causal_status": "association_only",
+  "source_type": "internal_reference",
+  "source_reference": "SYNTHETIC-EDGE-SOURCE-001",
+  "evidence_note": "Synthetic example only; does not represent a verified interaction."
+}
+
+### 6) Attach explicitly observational/statistical-association evidence
+POST {{baseUrl}}/biological-network/edges/EDGE-HEART-SYN-001/evidence
+Authorization: Bearer {{researcherToken}}
+Content-Type: application/json
+
+{
+  "evidence_id": "EVID-HEART-SYN-001",
+  "source_type": "doi",
+  "source_reference": "10.0000/synthetic-example-do-not-resolve",
+  "evidence_class": "literature",
+  "evidence_direction": "supports",
+  "evidence_level": "E0",
+  "study_design": "observational",
+  "claim_scope": "statistical_association",
+  "study_context": {
+    "record_origin": "synthetic software walkthrough",
+    "population": "not applicable"
+  },
+  "domain_codes": ["DOM-002"],
+  "mechanism_codes": ["AGE-11"],
+  "limitations": ["Synthetic demonstration; the DOI is a placeholder and must not be cited as real research."]
+}
+
+### 7) Record synthetic classifications (curator)
+POST {{baseUrl}}/governance/classifications
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "classification_id": "CLASS-EDGE-SYN-001",
+  "resource_type": "network_edge",
+  "resource_id": "EDGE-HEART-SYN-001",
+  "classification": "synthetic",
+  "access_status": "approved",
+  "basis": "synthetic_generation",
+  "rationale": "Created solely for the V4.10.0 software example."
+}
+
+### 8) Classify evidence record
+POST {{baseUrl}}/governance/classifications
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "classification_id": "CLASS-EVID-SYN-001",
+  "resource_type": "evidence",
+  "resource_id": "EVID-HEART-SYN-001",
+  "classification": "synthetic",
+  "access_status": "approved",
+  "basis": "synthetic_generation",
+  "rationale": "Created solely for the V4.10.0 software example."
+}
+
+### 9) Independent review by a different curator
+POST {{baseUrl}}/biological-network/evidence/EVID-HEART-SYN-001/reviews
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "review_id": "REVIEW-EVID-HEART-SYN-001",
+  "review_decision": "supports",
+  "quality_assessment": "not_assessed",
+  "review_status": "accepted",
+  "notes": "Synthetic walkthrough review only; no scientific conclusion."
+}
+
+### 10) Filter by organ domain, aging mechanism and claim scope
+GET {{baseUrl}}/biological-network/knowledge-graph/evidence?domain_code=DOM-002&mechanism_code=AGE-11&claim_scope=statistical_association
+Authorization: Bearer {{researcherToken}}
+
+### 11) Summarize evidence attached to one edge
+GET {{baseUrl}}/biological-network/edges/EDGE-HEART-SYN-001/scientific-evidence-summary
+Authorization: Bearer {{researcherToken}}
+
+### 12) Run an immutable knowledge-graph evidence assessment
+POST {{baseUrl}}/biological-network/knowledge-graph/assessments
+Authorization: Bearer {{curatorToken}}
+
+### 13) List active and draft graph contracts
+GET {{baseUrl}}/biological-network/knowledge-graph/contracts
+Authorization: Bearer {{researcherToken}}

@@ -1,0 +1,177 @@
+{
+  "integration_release": "4.93.0-RI3",
+  "historical_application_core": "4.63.0",
+  "biological_branch": {
+    "start": "4.84.0-R",
+    "end": "4.93.0-R",
+    "status": "reconstructed_not_historically_recovered",
+    "modules": 10
+  },
+  "source_fidelity": {
+    "original_v5_14_to_v5_73_archives_in_active_library": false,
+    "implementation_origin": "specification_led_reimplementation",
+    "literal_source_port_claimed": false
+  },
+  "integrated_model_engine": {
+    "version": "1.0.0",
+    "model_versions": [
+      "MEDUSA-BIO-MQC-1.0.0",
+      "MEDUSA-BIO-MTUPR-ISR-1.0.0",
+      "MEDUSA-BIO-MQC-MTUPR-ISR-1.0.0"
+    ],
+    "states": [
+      "healthy_pool",
+      "damaged_pool",
+      "fragmentation_proxy",
+      "energy_capacity",
+      "precursor_pressure",
+      "import_competence",
+      "proteotoxic_burden",
+      "isr_activity",
+      "mtupr_program",
+      "proteostasis_capacity",
+      "translation_brake",
+      "mitophagy_engagement"
+    ],
+    "solver": "fixed_step_RK4",
+    "scope": "dimensionless_research_hypothesis",
+    "calibration": "not_performed"
+  },
+  "integration": {
+    "api_namespace": "/biology",
+    "ri1_biology_routes_preserved": 14,
+    "ri2_routes_added": 3,
+    "ri2_routes": [
+      "GET /biology/integrated-models",
+      "POST /biology/models/coupled-mqc-mtupr/simulate",
+      "GET /biology/runs/{run_id}/lineage"
+    ],
+    "persistence_tables": [
+      "biological_module_runs",
+      "biological_run_links"
+    ],
+    "alembic_head": "0041_integrated_biological_model_links",
+    "link_targets": [
+      "model_versions",
+      "variable_definitions",
+      "measurements",
+      "evidence_claims"
+    ],
+    "append_only_links": true,
+    "run_digest_includes_linkage_manifest": true,
+    "simulation_outputs_create_measurements": false,
+    "measurement_binding_targets": [
+      "environmental_stress",
+      "precursor_load",
+      "protein_synthesis_load"
+    ],
+    "measurement_binding_policy": "explicit_only_normalized_a_u_0_1; unbound_measurement_links_are_context_only"
+  },
+  "validation": {
+    "ri2_tests_passed": 8,
+    "ri1_biology_tests_passed": 8,
+    "data_core_tests_passed": 14,
+    "mechanistic_api_tests_passed": 5,
+    "mechanistic_engine_and_verification_tests_passed": 12,
+    "focused_tests_passed_total": 47,
+    "compileall": true,
+    "sqlite_fresh_upgrade": true,
+    "sqlite_downgrade_reupgrade": true,
+    "sqlite_direct_sql_update_delete_blocked": true,
+    "full_pytest_suite": "not_completed_within_300_second_limit",
+    "research_reproducibility_suite": "not_completed_within_300_second_limit",
+    "postgresql_live_validation": false,
+    "biological_external_validation": false,
+    "ri2_test_cases": [
+      "model_catalog_experimental",
+      "coupled_simulation_lineage",
+      "numerical_bounds",
+      "data_core_variable_and_explicit_measurement_binding",
+      "evidence_context_link",
+      "append_only_links",
+      "measurement_binding_range_guard",
+      "unbound_measurement_context_reference_is_not_consumed"
+    ],
+    "migration_fresh_sqlite": true,
+    "migration_downgrade_reupgrade_sqlite": true,
+    "verification_script": true,
+    "distribution_crc_and_sha256": true,
+    "source_manifest_entries_verified": 787,
+    "patch_application_equivalence": true,
+    "extracted_source_compileall": true,
+    "extracted_source_ri2_tests": 8,
+    "extracted_source_ri1_tests": 8,
+    "ri3_tests_passed": 15,
+    "focused_combined_tests_passed": 57,
+    "ri3_verification_script": true,
+    "real_transcriptomics_dataset_analysis": false,
+    "gse134986_downloaded": false,
+    "sqlite_direct_sql_immutability_operations_blocked": 4
+  },
+  "safety": {
+    "data_scope": "synthetic_only",
+    "clinical_use_authorized": false,
+    "biological_validation_claimed": false,
+    "diagnosis_or_treatment_recommendation": false
+  },
+  "release_distribution": {
+    "source_file_count_excluding_integration_manifest_and_checksum": 799,
+    "source_bytes_excluding_integration_manifest_and_checksum": 5590962,
+    "manifest_policy": "MANIFEST.sha256 contains SHA-256 for every packaged source file except itself; runtime caches and databases are excluded.",
+    "integration_release": "4.93.0-RI3"
+  },
+  "measurement_binding_policy": {
+    "targets": [
+      "environmental_stress",
+      "precursor_load",
+      "protein_synthesis_load"
+    ],
+    "unit": [
+      "a.u.",
+      "arbitrary_unit"
+    ],
+    "value_range": [
+      0.0,
+      1.0
+    ],
+    "unbound_measurements": "context_and_provenance_only",
+    "approved_synthetic_dataset_required": true,
+    "valid_observed_or_derived_required": true
+  },
+  "transcriptomics_integration": {
+    "engine_version": "1.0.0",
+    "alembic_revision": "0042_transcriptomics_analysis_registry",
+    "api_routes": [
+      "POST /biology/transcriptomics/analyses",
+      "GET /biology/transcriptomics/analyses",
+      "GET /biology/transcriptomics/analyses/{analysis_id}"
+    ],
+    "tables": [
+      "transcriptomics_analyses",
+      "transcriptomics_analysis_links"
+    ],
+    "data_levels": [
+      "raw_counts",
+      "estimated_counts",
+      "normalized_counts",
+      "log2_normalized",
+      "vst",
+      "rlog",
+      "tpm",
+      "fpkm"
+    ],
+    "candidate_signature_panels": [
+      "ISR_ATF4_RESPONSE_CANDIDATE",
+      "MTUPR_PROTEOSTASIS_CANDIDATE",
+      "MITO_IMPORT_ISR_CONTEXT_CANDIDATE"
+    ],
+    "differential_statistics": "externally_computed_results_validated_and_summarized_only; no DESeq2/edgeR/limma execution",
+    "raw_read_quantification": "not_executed",
+    "enrichment": "GMT_ORA_with_measured_gene_universe_and_BH; ranked_GSEA_not_implemented",
+    "calibration": "blocked",
+    "automatic_measurement_creation": false,
+    "data_default": "synthetic_only; public_authorized requires explicit configuration, approved Data Core dataset, authorization and license references",
+    "artifact_storage": "local durable path with SHA-256 integrity verification",
+    "real_GSE134986_download_or_analysis": false
+  }
+}

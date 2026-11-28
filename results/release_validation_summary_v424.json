@@ -1,0 +1,57 @@
+{
+  "application": {
+    "api_import": "passed_4.24.0",
+    "python_compileall": "passed",
+    "robustness_post_get_routes": "passed"
+  },
+  "database": {
+    "alembic_check": "no_pending_operations",
+    "alembic_head": "0035_dependence_aware_robustness",
+    "append_only_delete": "blocked",
+    "append_only_update": "blocked",
+    "postgres_live_validation": "not_tested_no_server_configured",
+    "sqlite_downgrade_0034_reupgrade_0035": "passed",
+    "sqlite_foreign_key_violations": 0,
+    "sqlite_fresh_upgrade": "passed_to_0035",
+    "sqlite_integrity": "ok"
+  },
+  "example_scenario": {
+    "contrasts_per_study": 2,
+    "covariance_positive_definite": true,
+    "effect_distribution": "skew_normal",
+    "file": "results/robustness_benchmark_demo_v424.json",
+    "replications": 1000,
+    "sampling_distribution": "student_t",
+    "seed": 20261107,
+    "shared_control_correlation_assumption": 0.5,
+    "studies": 8
+  },
+  "focused_v424_tests_passed": 27,
+  "limitations": [
+    "Synthetic-only. No clinical data are used.",
+    "The shared-control sampling correlation is supplied by the simulation configuration, not estimated from participant-level data.",
+    "Random effects are independent across contrasts within each study; correlated study-level random effects are not simulated.",
+    "GLS is given the true tau-squared and covariance parameters; no unknown covariance estimation is validated.",
+    "Normal-z intervals under non-normal DGPs are stress-test diagnostics, not calibrated inferential guarantees.",
+    "Robust variance estimation, CR2/CR3, multilevel/network meta-analysis and production pooling of dependent effects are not implemented.",
+    "PostgreSQL live validation was not performed.",
+    "Simulation validation is not biological, causal, clinical, therapeutic or rejuvenation validation."
+  ],
+  "release_name": "Robustness Scenarios & Dependence-Aware Simulation Design",
+  "statistical_reference_validation": {
+    "absolute_estimate_difference": 4.440892098500626e-16,
+    "absolute_known_scale_standard_error_difference": 5.551115123125783e-17,
+    "reference": "statsmodels.GLS 0.14.6",
+    "status": "passed",
+    "tolerance": 1e-10
+  },
+  "test_suite": {
+    "execution": "all 61 test modules completed successfully in five grouped pytest invocations",
+    "failed": 0,
+    "optional_postgresql_tests_skipped": 37,
+    "test_modules": 61,
+    "tests_collected": 485,
+    "tests_passed": 448
+  },
+  "version": "4.24.0"
+}

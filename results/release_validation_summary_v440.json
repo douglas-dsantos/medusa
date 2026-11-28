@@ -1,0 +1,83 @@
+{
+  "application_version": "4.40.0",
+  "base_version": "4.39.0",
+  "release_name": "Campaign Extension, Paired Inference & Resource Governance",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "database_schema_change": false,
+  "public_api_route_change": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "selected_pytest_tests_collected": 114,
+  "selected_pytest_tests_passed": 114,
+  "selected_test_groups": [
+    {
+      "group": "V4.37-V4.40 campaign, precision, sharding, design",
+      "passed": 37
+    },
+    {
+      "group": "V4.33-V4.36 predictive methods",
+      "passed": 38
+    },
+    {
+      "group": "API/data-core/operations compatibility",
+      "passed": 39
+    }
+  ],
+  "python_compileall_passed": true,
+  "sqlite_fresh_upgrade_passed": true,
+  "alembic_check_no_new_operations": true,
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "sqlite_head": "0039_profile_likelihood_diagnostics",
+  "postgresql_live_validation_executed": false,
+  "rscript_available": false,
+  "external_r_validation_executed": false,
+  "full_historical_suite_executed_as_single_run": false,
+  "integrated_synthetic_smoke": {
+    "schema": "medusa.v440.integrated-smoke-summary.v1",
+    "application_version": "4.40.0",
+    "base_version": "4.39.0",
+    "data_scope": "synthetic_only",
+    "workflow": {
+      "initial_outer_replications": 10,
+      "extension_outer_replications": 20,
+      "previous_observations_preserved": true,
+      "seed_and_design_preserved": true,
+      "extension_events": 1,
+      "extension_ledger_valid": true,
+      "resumed_campaign_status": "maximum_replications_reached_without_precision",
+      "completed_outer_datasets": 20,
+      "maximum_outer_datasets": 20,
+      "precision_reached": false,
+      "scenario_completed_replications": 20,
+      "scenario_valid_replications": 20,
+      "scenario_fit_failures": 0,
+      "predictive_methods_executed": 10,
+      "paired_comparison_count": 18,
+      "paired_metrics": [
+        "crps",
+        "interval_width"
+      ],
+      "baseline_method": "pcd_full",
+      "predeclared_margins_supplied": false,
+      "superiority_or_noninferiority_conclusion": false,
+      "sequential_stopping_authorized_for_continuous_metrics": false,
+      "resource_events": 1
+    },
+    "interpretation": "The real engine smoke test verified campaign extension, deterministic continuation, full completion at the extended cap, ten-method execution, paired CRPS/interval-width report generation, CLI comparison output and resource-ledger recording. It did not reach the predeclared Monte Carlo precision target and did not establish a winning method or statistical validity of predictive procedures.",
+    "artifact_sha256": {
+      "campaign.checkpoint.json": "8ea09b88f8755a0a256eb29254d707a2fcbcfeff742994483223cf71b824fdde",
+      "campaign.report.json": "948d1a8b79842290d09a448e72274bf2dfd87cb54c769e765605802fa237415c",
+      "campaign.report.extension001.json": "fb7fa1517382f4c960c67296b0f366685dc7b50f05198e616d576272285578d3",
+      "extension.ledger.json": "6d88482fefa8c7858bca719493e4ad8b0cbe4251428c9c1735dfb2def1a982f3",
+      "paired_comparison_cli.json": "d754715c63a8defcb102d24af19dad1a5b10021ec232ee0fd2b080a7119cebb6",
+      "resource.ledger.json": "011b57a347db96ea1d989247a5c706f87fbb57e18faaf6161c3b0a2232bf78d1"
+    },
+    "clinical_use_authorized": false,
+    "production_pooling_authorized": false
+  },
+  "paired_comparison_assumptions": "Fixed-horizon paired Student-t intervals, independent outer replications, finite-variance paired differences; Bonferroni across declared comparisons; no superiority labels without predeclared margins; no sequential stopping for continuous metrics.",
+  "extension_integrity": "Checkpoint is source of truth; append-only SHA-256 ledger detects tampering and recovers a verified stale sidecar prefix after checkpoint commit.",
+  "resource_telemetry_note": "Current RSS from psutil when available; process-lifetime high-water RSS is not shard-exclusive."
+}

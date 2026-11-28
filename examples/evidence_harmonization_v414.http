@@ -1,0 +1,111 @@
+@baseUrl = http://127.0.0.1:8000
+@token = REPLACE_WITH_ACCESS_TOKEN
+@evidenceId = EVIDENCE-001
+@flowId = FLOW-001
+
+### Register an ontology release (curator/admin)
+POST {{baseUrl}}/biological-network/ontology-releases
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "release_id": "REL-UBERON-2026-01",
+  "ontology_code": "UBERON",
+  "ontology_name": "Uberon",
+  "release_version": "2026-01",
+  "release_date": "2026-01-15",
+  "source_uri": "https://example.org/ontology/release/2026-01",
+  "license_reference": "Review and enter the exact source license reference",
+  "source_content_digest": null
+}
+
+### Bind an accepted mapping to a specific ontology release (curator/admin)
+POST {{baseUrl}}/biological-network/context-ontology-mappings/MAP-001/release-uses
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "release_id": "REL-UBERON-2026-01",
+  "use_notes": "Mapping reviewed against this release; replace with the actual curation note."
+}
+
+### Add an aggregate stage detail (researcher/curator/admin)
+POST {{baseUrl}}/biological-network/cohort-flow/{{flowId}}/stage-details
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "stage_record_id": "STAGE-BASELINE-001",
+  "stage_code": "baseline",
+  "stage_label": "Baseline assessed",
+  "stage_order": 1,
+  "stage_count": 96,
+  "denominator": 100,
+  "unit_of_analysis": "participants",
+  "visit_code": "BASELINE",
+  "denominator_basis": "Use the denominator as reported by the source study.",
+  "source_locator": "Methods, participant flow diagram"
+}
+
+### Add variable-level missingness for one visit
+POST {{baseUrl}}/biological-network/cohort-flow/{{flowId}}/visit-missingness
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "missingness_id": "MISS-VISIT2-MARKER1",
+  "visit_code": "MONTH-6",
+  "visit_label": "Month 6",
+  "visit_order": 2,
+  "time_from_baseline": 6,
+  "time_unit": "month",
+  "variable_code": "MARKER-001",
+  "expected_n": 100,
+  "observed_n": 92,
+  "missing_n": 8,
+  "missing_reason": "assay_failure",
+  "denominator_basis": "Expected measurements at this visit as reported by the study.",
+  "source_locator": "Supplementary Table 2"
+}
+
+### Build a harmonized cohort flow report
+GET {{baseUrl}}/biological-network/cohort-flow/{{flowId}}/harmonized-report
+Authorization: Bearer {{token}}
+
+### Record domain-specific study quality signals (curator/admin)
+POST {{baseUrl}}/biological-network/evidence/{{evidenceId}}/study-quality-assessments
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "assessment_id": "QUALITY-001",
+  "framework_version": "1.0.0",
+  "signals": {
+    "sampling_frame": {
+      "judgement": "some_concerns",
+      "rationale": "Describe the specific limitation reported by the study.",
+      "source_locator": "Methods, Study population"
+    },
+    "measurement_validity": {
+      "judgement": "low_concern",
+      "rationale": "Describe what supports measurement validity and the limits of that support.",
+      "source_locator": "Methods, Assays"
+    },
+    "randomization": {
+      "judgement": "not_applicable",
+      "rationale": "Random allocation was not part of this study design.",
+      "applicability_basis": "Observational study design; randomization is not applicable."
+    },
+    "missing_data_handling": {
+      "judgement": "not_reported",
+      "rationale": "The available report does not describe the missing-data method."
+    }
+  },
+  "limitations": [
+    "This is an internal descriptive signal set, not a validated risk-of-bias instrument."
+  ]
+}
+
+### List study quality assessments
+GET {{baseUrl}}/biological-network/evidence/{{evidenceId}}/study-quality-assessments
+Authorization: Bearer {{token}}

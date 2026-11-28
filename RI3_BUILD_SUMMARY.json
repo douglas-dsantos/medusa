@@ -1,0 +1,27 @@
+{
+  "integration_release": "4.93.0-RI3",
+  "historical_application_core": "4.63.0",
+  "previous_integration": "4.93.0-RI2",
+  "alembic_head": "0042_transcriptomics_analysis_registry",
+  "source_manifest_entries": 800,
+  "source_manifest_bytes": 5596955,
+  "source_manifest_sha256": "bc85bac5b38b5cc628b2045953b190a20ec82fda5cbcd55f7d4ea3f054021fdd",
+  "verification": {
+    "ri3_tests_passed": 15,
+    "focused_combined_tests_passed": 57,
+    "sqlite_upgrade_downgrade_reupgrade": true,
+    "sqlite_direct_sql_mutation_attempts_blocked": 4,
+    "python_compileall": true,
+    "verification_script": true,
+    "postgresql_live_validation": false,
+    "real_gse134986_downloaded_or_analyzed": false
+  },
+  "notes": [
+    "RI3 integrates processed transcriptomics artifacts, not raw FASTQ processing.",
+    "No Salmon, kallisto, tximport, DESeq2, edgeR or limma execution in this build.",
+    "No GSE134986 real data were downloaded or analyzed; tests use synthetic fixtures.",
+    "Transcript-expression scores are not protein activity or pathway activity.",
+    "Parameter calibration remains blocked; clinical use is not authorized.",
+    "PostgreSQL live migration and triggers remain untested."
+  ]
+}

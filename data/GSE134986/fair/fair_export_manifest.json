@@ -1,0 +1,33 @@
+{
+  "clinical_use_authorized": false,
+  "crate_digest": "9a265abe09ec59c806b3d29386e4cbad449c1e477971d8ab8882ace65191c0c1",
+  "exported_at_utc": "2026-11-14T20:54:49.734143+00:00",
+  "fair_profile": "https://w3id.org/ro/crate/1.1",
+  "generated_files": {
+    "prov_o.jsonld": {
+      "filename": "prov_o.jsonld",
+      "sha256": "16ddf1caf787c19a2a1e53e0ae632ef82b14f2b3a3400319ad50f52fc8d20618",
+      "size_bytes": 53586
+    },
+    "prov_o.ttl": {
+      "filename": "prov_o.ttl",
+      "sha256": "124c99d78d90a7a5d885070171170a13a1a8b32f05150ebbaf526c140ef04ea9",
+      "size_bytes": 44463
+    },
+    "ro-crate-metadata.json": {
+      "filename": "ro-crate-metadata.json",
+      "sha256": "727220028e965fd4778ff6f1533f72e40bd0d93b043fcf65c8c08c2e15233554",
+      "size_bytes": 47229
+    }
+  },
+  "medusa_core_version": "4.63.0",
+  "medusa_integration_release": "4.104.0-RI15",
+  "modes_included": [
+    "historical-strict",
+    "modern-reanalysis"
+  ],
+  "part_count": 88,
+  "prov_digest": "b7da1f4faa5e3a8b7a08b7a681c3cfd5d12eab731f30bf13b7dcf3056a5b0457",
+  "prov_vocabulary": "http://www.w3.org/ns/prov#",
+  "study": "GSE134986"
+}

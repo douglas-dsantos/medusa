@@ -1,0 +1,28 @@
+{
+  "release": "3.6.0",
+  "release_name": "Evidence Review & Network Versioning",
+  "validated_at": "2026-11-06",
+  "automated_tests": {
+    "collected": 128,
+    "completed_full_suite_pass": true,
+    "new_governance_tests_passed": true
+  },
+  "python_compileall": "passed",
+  "sqlite_migrations": {
+    "fresh_database": "passed",
+    "upgrade_from_v3_5_0": "passed",
+    "revision": "0009_evidence_review_network_versioning",
+    "legacy_node_count_preserved": 2,
+    "legacy_edge_count_preserved": 1,
+    "new_immutable_tables": 5,
+    "update_delete_triggers_verified": true
+  },
+  "postgresql_live_test": "not_performed",
+  "external_catalog_fetch_or_license_validation": "not_performed",
+  "clinical_validation": false,
+  "notes": [
+    "External records are stored in quarantined staging only.",
+    "Snapshot digests establish content integrity, not scientific validity or authenticity.",
+    "Review conflict signals are curation aids, not causal inference or meta-analysis."
+  ]
+}

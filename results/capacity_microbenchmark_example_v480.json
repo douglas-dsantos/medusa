@@ -1,0 +1,32 @@
+{
+  "benchmark": "isolated_synthetic_sqlite_microbenchmark",
+  "data_classification": "synthetic_non_biological",
+  "database_file_bytes": 729088,
+  "database_url_used": false,
+  "generated_at": "2026-11-06T22:56:58.527221+00:00",
+  "insert_seconds": 0.021452,
+  "interpretation": "Reproducible local microbenchmark only. Not a production capacity forecast, PostgreSQL benchmark, or biological validation.",
+  "query_timings": {
+    "bucket_lookup": {
+      "mean_seconds": 0.000296,
+      "p50_seconds": 0.000274,
+      "p95_seconds": 0.000381,
+      "samples": 60
+    },
+    "category_aggregate": {
+      "mean_seconds": 0.000417,
+      "p50_seconds": 0.000401,
+      "p95_seconds": 0.000496,
+      "samples": 60
+    },
+    "indexed_category_bucket": {
+      "mean_seconds": 7e-06,
+      "p50_seconds": 6e-06,
+      "p95_seconds": 6e-06,
+      "samples": 60
+    }
+  },
+  "rows_inserted": 10000,
+  "sqlite_page_count": 178,
+  "sqlite_page_size_bytes": 4096
+}

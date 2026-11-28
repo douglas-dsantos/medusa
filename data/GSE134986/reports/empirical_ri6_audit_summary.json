@@ -1,0 +1,430 @@
+{
+  "analysis_digest": "528a25d90f2e258f02230c0a9ab1b92f36ab433714fb424358412e46a22229ea",
+  "analysis_digest_valid": true,
+  "analysis_id": "TX-GSE134986-RI5-MULTI-HISTORICAL_STRICT",
+  "artifact_integrity_valid": true,
+  "audit_count": 3,
+  "audits": [
+    {
+      "audit_digest": "b62e1ff37d35cb7b56790c3ef19432d315d6635f9d5bb0a5fef3b39a609e0223",
+      "audit_digest_valid": true,
+      "audit_id": "TXA-GSE134986-OMA1_KD",
+      "baseline_contrast_id": "control_oligomycin_vs_untreated",
+      "baseline_run_id": "BIO-GSE134986-OMA1_KD-BASE",
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "Cross-layer transcriptomics audit is interpretive only; paired proteomic/bioenergetic readouts and identifiability verification are required before any calibration.",
+        "status": "blocked"
+      },
+      "interaction_contrast_id": "factorial_interaction_OMA1_KD",
+      "panel_classifications": {
+        "ISR_ATF4_RESPONSE_CANDIDATE": {
+          "classification": "attenuated_toward_baseline",
+          "directional_attenuation_fraction": 0.6087262622102698,
+          "matched_gene_count": 7
+        },
+        "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+          "classification": "insufficient_baseline_shift",
+          "directional_attenuation_fraction": null,
+          "matched_gene_count": 4
+        },
+        "MTUPR_PROTEOSTASIS_CANDIDATE": {
+          "classification": "attenuated_toward_baseline",
+          "directional_attenuation_fraction": 1.5668196679869768,
+          "matched_gene_count": 7
+        }
+      },
+      "perturbation": "OMA1_KD",
+      "perturbed_contrast_id": "oma1_kd_oligomycin_vs_untreated",
+      "perturbed_run_id": "BIO-GSE134986-OMA1_KD-PERT",
+      "probe_state_deltas": {
+        "damaged_fraction": {
+          "baseline": 0.50963373,
+          "delta": -0.01228487,
+          "perturbed": 0.49734886,
+          "relative_change": -0.02410529
+        },
+        "energy_capacity": {
+          "baseline": 0.46162863,
+          "delta": 0.01150822,
+          "perturbed": 0.47313684,
+          "relative_change": 0.0249296
+        },
+        "import_competence": {
+          "baseline": 0.53669174,
+          "delta": 0.04605666,
+          "perturbed": 0.58274839,
+          "relative_change": 0.08581585
+        },
+        "isr_activity": {
+          "baseline": 0.49836222,
+          "delta": -0.37275263,
+          "perturbed": 0.12560959,
+          "relative_change": -0.74795523
+        },
+        "mtupr_program": {
+          "baseline": 0.41718549,
+          "delta": -0.18843669,
+          "perturbed": 0.2287488,
+          "relative_change": -0.45168563
+        },
+        "proteotoxic_burden": {
+          "baseline": 0.31849065,
+          "delta": 0.1044857,
+          "perturbed": 0.42297635,
+          "relative_change": 0.3280652
+        },
+        "translation_brake": {
+          "baseline": 0.51316538,
+          "delta": -0.31214611,
+          "perturbed": 0.20101927,
+          "relative_change": -0.60827586
+        }
+      },
+      "proxy_check_summary": {
+        "directionally_consistent_count": 2,
+        "discordant_or_ambiguous_count": 0,
+        "evaluated_count": 3
+      },
+      "qualitative_proxy_checks": [
+        {
+          "candidate_model_proxy": "isr_activity",
+          "directional_attenuation_fraction": 0.6087262622102698,
+          "qualitative_status": "directionally_consistent_attenuation",
+          "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE",
+          "simulated_baseline_final": 0.49836222108615763,
+          "simulated_delta": -0.37275262916269347,
+          "simulated_perturbed_final": 0.12560959192346413,
+          "transcript_panel_classification": "attenuated_toward_baseline"
+        },
+        {
+          "candidate_model_proxy": "mtupr_program",
+          "directional_attenuation_fraction": 1.5668196679869768,
+          "qualitative_status": "directionally_consistent_attenuation",
+          "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE",
+          "simulated_baseline_final": 0.4171854869273824,
+          "simulated_delta": -0.18843668815013517,
+          "simulated_perturbed_final": 0.22874879877724721,
+          "transcript_panel_classification": "attenuated_toward_baseline"
+        },
+        {
+          "candidate_model_proxy": "import_competence",
+          "directional_attenuation_fraction": null,
+          "qualitative_status": "not_strongly_differentiated",
+          "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+          "simulated_baseline_final": 0.5366917350215944,
+          "simulated_delta": 0.04605665781814694,
+          "simulated_perturbed_final": 0.5827483928397413,
+          "transcript_panel_classification": "insufficient_baseline_shift"
+        }
+      ]
+    },
+    {
+      "audit_digest": "7fbbd483192db344496629f6fe33acb855ad97be1087d66c1a7bb3dbb40849ed",
+      "audit_digest_valid": true,
+      "audit_id": "TXA-GSE134986-DELE1_KD",
+      "baseline_contrast_id": "control_oligomycin_vs_untreated",
+      "baseline_run_id": "BIO-GSE134986-DELE1_KD-BASE",
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "Cross-layer transcriptomics audit is interpretive only; paired proteomic/bioenergetic readouts and identifiability verification are required before any calibration.",
+        "status": "blocked"
+      },
+      "interaction_contrast_id": "factorial_interaction_DELE1_KD",
+      "panel_classifications": {
+        "ISR_ATF4_RESPONSE_CANDIDATE": {
+          "classification": "attenuated_toward_baseline",
+          "directional_attenuation_fraction": 0.7439291868867561,
+          "matched_gene_count": 7
+        },
+        "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+          "classification": "insufficient_baseline_shift",
+          "directional_attenuation_fraction": null,
+          "matched_gene_count": 3
+        },
+        "MTUPR_PROTEOSTASIS_CANDIDATE": {
+          "classification": "attenuated_toward_baseline",
+          "directional_attenuation_fraction": 0.4817090387536608,
+          "matched_gene_count": 7
+        }
+      },
+      "perturbation": "DELE1_KD",
+      "perturbed_contrast_id": "dele1_kd_oligomycin_vs_untreated",
+      "perturbed_run_id": "BIO-GSE134986-DELE1_KD-PERT",
+      "probe_state_deltas": {
+        "damaged_fraction": {
+          "baseline": 0.50963373,
+          "delta": -0.00689419,
+          "perturbed": 0.50273954,
+          "relative_change": -0.01352774
+        },
+        "energy_capacity": {
+          "baseline": 0.46162863,
+          "delta": 0.00770917,
+          "perturbed": 0.4693378,
+          "relative_change": 0.01669994
+        },
+        "import_competence": {
+          "baseline": 0.53669174,
+          "delta": 0.03412382,
+          "perturbed": 0.57081555,
+          "relative_change": 0.06358178
+        },
+        "isr_activity": {
+          "baseline": 0.49836222,
+          "delta": -0.36764229,
+          "perturbed": 0.13071993,
+          "relative_change": -0.73770096
+        },
+        "mtupr_program": {
+          "baseline": 0.41718549,
+          "delta": -0.19895999,
+          "perturbed": 0.21822549,
+          "relative_change": -0.47691015
+        },
+        "proteotoxic_burden": {
+          "baseline": 0.31849065,
+          "delta": 0.10367134,
+          "perturbed": 0.42216199,
+          "relative_change": 0.32550826
+        },
+        "translation_brake": {
+          "baseline": 0.51316538,
+          "delta": -0.30668724,
+          "perturbed": 0.20647814,
+          "relative_change": -0.59763822
+        }
+      },
+      "proxy_check_summary": {
+        "directionally_consistent_count": 2,
+        "discordant_or_ambiguous_count": 0,
+        "evaluated_count": 3
+      },
+      "qualitative_proxy_checks": [
+        {
+          "candidate_model_proxy": "isr_activity",
+          "directional_attenuation_fraction": 0.7439291868867561,
+          "qualitative_status": "directionally_consistent_attenuation",
+          "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE",
+          "simulated_baseline_final": 0.49836222108615763,
+          "simulated_delta": -0.3676422865626279,
+          "simulated_perturbed_final": 0.13071993452352973,
+          "transcript_panel_classification": "attenuated_toward_baseline"
+        },
+        {
+          "candidate_model_proxy": "mtupr_program",
+          "directional_attenuation_fraction": 0.4817090387536608,
+          "qualitative_status": "directionally_consistent_attenuation",
+          "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE",
+          "simulated_baseline_final": 0.4171854869273824,
+          "simulated_delta": -0.19895999208903997,
+          "simulated_perturbed_final": 0.21822549483834242,
+          "transcript_panel_classification": "attenuated_toward_baseline"
+        },
+        {
+          "candidate_model_proxy": "import_competence",
+          "directional_attenuation_fraction": null,
+          "qualitative_status": "not_strongly_differentiated",
+          "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+          "simulated_baseline_final": 0.5366917350215944,
+          "simulated_delta": 0.034123815757928555,
+          "simulated_perturbed_final": 0.570815550779523,
+          "transcript_panel_classification": "insufficient_baseline_shift"
+        }
+      ]
+    },
+    {
+      "audit_digest": "137d92761b7eb1906fe69616d25cd273080eba39c7f34026f504678ba9b96df1",
+      "audit_digest_valid": true,
+      "audit_id": "TXA-GSE134986-HRI_KD",
+      "baseline_contrast_id": "control_oligomycin_vs_untreated",
+      "baseline_run_id": "BIO-GSE134986-HRI_KD-BASE",
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "Cross-layer transcriptomics audit is interpretive only; paired proteomic/bioenergetic readouts and identifiability verification are required before any calibration.",
+        "status": "blocked"
+      },
+      "interaction_contrast_id": "factorial_interaction_HRI_KD",
+      "panel_classifications": {
+        "ISR_ATF4_RESPONSE_CANDIDATE": {
+          "classification": "attenuated_toward_baseline",
+          "directional_attenuation_fraction": 0.8438386896836398,
+          "matched_gene_count": 7
+        },
+        "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+          "classification": "insufficient_baseline_shift",
+          "directional_attenuation_fraction": null,
+          "matched_gene_count": 4
+        },
+        "MTUPR_PROTEOSTASIS_CANDIDATE": {
+          "classification": "attenuated_toward_baseline",
+          "directional_attenuation_fraction": 0.6994100935556786,
+          "matched_gene_count": 7
+        }
+      },
+      "perturbation": "HRI_KD",
+      "perturbed_contrast_id": "hri_kd_oligomycin_vs_untreated",
+      "perturbed_run_id": "BIO-GSE134986-HRI_KD-PERT",
+      "probe_state_deltas": {
+        "damaged_fraction": {
+          "baseline": 0.50963373,
+          "delta": 0.00615268,
+          "perturbed": 0.51578641,
+          "relative_change": 0.01207274
+        },
+        "energy_capacity": {
+          "baseline": 0.46162863,
+          "delta": -0.00177824,
+          "perturbed": 0.45985038,
+          "relative_change": -0.00385211
+        },
+        "import_competence": {
+          "baseline": 0.53669174,
+          "delta": 0.00305019,
+          "perturbed": 0.53974193,
+          "relative_change": 0.00568332
+        },
+        "isr_activity": {
+          "baseline": 0.49836222,
+          "delta": -0.38243033,
+          "perturbed": 0.11593189,
+          "relative_change": -0.76737423
+        },
+        "mtupr_program": {
+          "baseline": 0.41718549,
+          "delta": -0.1719992,
+          "perturbed": 0.24518629,
+          "relative_change": -0.41228472
+        },
+        "proteotoxic_burden": {
+          "baseline": 0.31849065,
+          "delta": 0.10724462,
+          "perturbed": 0.42573527,
+          "relative_change": 0.33672768
+        },
+        "translation_brake": {
+          "baseline": 0.51316538,
+          "delta": -0.32066505,
+          "perturbed": 0.19250033,
+          "relative_change": -0.62487662
+        }
+      },
+      "proxy_check_summary": {
+        "directionally_consistent_count": 2,
+        "discordant_or_ambiguous_count": 0,
+        "evaluated_count": 3
+      },
+      "qualitative_proxy_checks": [
+        {
+          "candidate_model_proxy": "isr_activity",
+          "directional_attenuation_fraction": 0.8438386896836398,
+          "qualitative_status": "directionally_consistent_attenuation",
+          "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE",
+          "simulated_baseline_final": 0.49836222108615763,
+          "simulated_delta": -0.38243032788472003,
+          "simulated_perturbed_final": 0.11593189320143761,
+          "transcript_panel_classification": "attenuated_toward_baseline"
+        },
+        {
+          "candidate_model_proxy": "mtupr_program",
+          "directional_attenuation_fraction": 0.6994100935556786,
+          "qualitative_status": "directionally_consistent_attenuation",
+          "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE",
+          "simulated_baseline_final": 0.4171854869273824,
+          "simulated_delta": -0.17199920098612012,
+          "simulated_perturbed_final": 0.24518628594126227,
+          "transcript_panel_classification": "attenuated_toward_baseline"
+        },
+        {
+          "candidate_model_proxy": "import_competence",
+          "directional_attenuation_fraction": null,
+          "qualitative_status": "not_strongly_differentiated",
+          "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+          "simulated_baseline_final": 0.5366917350215944,
+          "simulated_delta": 0.0030501929976886055,
+          "simulated_perturbed_final": 0.539741928019283,
+          "transcript_panel_classification": "insufficient_baseline_shift"
+        }
+      ]
+    }
+  ],
+  "bundle_sha256": "1c17d8b952f4afdf01ed11b441998a0968a12d897ea8870cb31dd5ca064747cc",
+  "bundle_zip": "data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip",
+  "contrast_count": 8,
+  "data_scope": "public_authorized",
+  "dataset_id": "GSE134986",
+  "differential_summary": {
+    "contrast_import_summary": {
+      "control_dox50_vs_dox0": {
+        "rows_imported": 12025,
+        "significant_gene_count": 26
+      },
+      "control_oligomycin_vs_untreated": {
+        "rows_imported": 13267,
+        "significant_gene_count": 663
+      },
+      "dele1_kd_oligomycin_vs_untreated": {
+        "rows_imported": 13419,
+        "significant_gene_count": 61
+      },
+      "factorial_interaction_DELE1_KD": {
+        "rows_imported": 15674,
+        "significant_gene_count": 275
+      },
+      "factorial_interaction_HRI_KD": {
+        "rows_imported": 15674,
+        "significant_gene_count": 125
+      },
+      "factorial_interaction_OMA1_KD": {
+        "rows_imported": 15674,
+        "significant_gene_count": 66
+      },
+      "hri_kd_oligomycin_vs_untreated": {
+        "rows_imported": 13547,
+        "significant_gene_count": 22
+      },
+      "oma1_kd_oligomycin_vs_untreated": {
+        "rows_imported": 13396,
+        "significant_gene_count": 39
+      }
+    },
+    "expanded_ora_universe_symbol_count": 16115,
+    "gene_universe_mode": "expression_matrix_and_external_differential_symbols",
+    "outside_expression_matrix_rows_by_contrast": {
+      "control_dox50_vs_dox0": 196,
+      "control_oligomycin_vs_untreated": 458,
+      "dele1_kd_oligomycin_vs_untreated": 491,
+      "factorial_interaction_DELE1_KD": 1307,
+      "factorial_interaction_HRI_KD": 1307,
+      "factorial_interaction_OMA1_KD": 1307,
+      "hri_kd_oligomycin_vs_untreated": 508,
+      "oma1_kd_oligomycin_vs_untreated": 484
+    },
+    "total_rows": 112676,
+    "unmatched_differential_gene_ids_count": 1330
+  },
+  "enrichment_contrasts_evaluated": [
+    "control_dox50_vs_dox0",
+    "control_oligomycin_vs_untreated",
+    "oma1_kd_oligomycin_vs_untreated",
+    "dele1_kd_oligomycin_vs_untreated",
+    "hri_kd_oligomycin_vs_untreated",
+    "factorial_interaction_OMA1_KD",
+    "factorial_interaction_DELE1_KD",
+    "factorial_interaction_HRI_KD"
+  ],
+  "enrichment_status": "multi_contrast_exploratory_ora_completed",
+  "enrichment_universe_gene_count": 16115,
+  "integration_release": "4.95.0-RI6",
+  "isolated_sqlite_db": "data/GSE134986/api_ingest/medusa_empirical_ingest.sqlite",
+  "isolated_storage_dir": "data/GSE134986/api_ingest/transcriptomics_storage",
+  "published_supplements_status": "blocked_by_pmc_pow_challenge",
+  "sample_count": 28,
+  "schema": "medusa.gse134986.empirical_ri6_audit_summary.v1",
+  "scientific_scope": {
+    "clinical_use_authorized": false,
+    "mechanistic_validation_claimed": false,
+    "parameter_calibration_performed": false,
+    "statistics_computed_by_medusa": false
+  }
+}

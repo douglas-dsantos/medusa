@@ -1,0 +1,7 @@
+{
+  "minimum_replications": 100,
+  "target_half_width": 0.05,
+  "familywise_alpha": 0.05,
+  "max_batches_per_invocation": 4,
+  "max_invocations_per_call": 1
+}

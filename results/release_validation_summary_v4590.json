@@ -1,0 +1,18 @@
+{
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "api_import_smoke_pending_final_cross_release": true,
+  "application_version": "4.59.0",
+  "base_version": "4.58.0",
+  "clinical_use_authorized": false,
+  "compileall": true,
+  "database_schema_change": false,
+  "external_r_validation_executed": false,
+  "historical_full_suite_executed": false,
+  "new_feature_tests": 3,
+  "postgresql_live_validation_executed": false,
+  "previous_release_regression_tests": 4,
+  "production_pooling_authorized": false,
+  "selected_tests_passed": 7,
+  "sqlite_live_validation": "pending_final_cross_release",
+  "synthetic_only": true
+}

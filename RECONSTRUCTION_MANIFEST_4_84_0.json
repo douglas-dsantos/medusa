@@ -1,0 +1,16 @@
+{
+  "release": "4.84.0+reconstructed",
+  "title": "Pathway topology and context contracts",
+  "base_application_version": "4.63.0",
+  "historical_equivalence": false,
+  "missing_intervening_history": [
+    "4.64.0–4.83.0"
+  ],
+  "release_scope": "isolated research-only biological mechanism extension",
+  "api_routes_changed": false,
+  "database_migrations_added": false,
+  "module_added": "src/medusa/biology/pathway.py",
+  "clinical_use_authorized": false,
+  "real_biological_validation_performed": false,
+  "synthetic_only": true
+}

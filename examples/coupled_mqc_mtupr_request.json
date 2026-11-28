@@ -1,0 +1,36 @@
+{
+  "run_id": "BIO-COUPLED-DEMO-001",
+  "data_scope": "synthetic_only",
+  "context": {
+    "species": "Homo sapiens",
+    "tissue": "skeletal muscle",
+    "cell_type": "unspecified",
+    "model_system": "synthetic in_silico",
+    "condition": "synthetic demonstration"
+  },
+  "initial": {
+    "healthy_pool": 1.0,
+    "damaged_pool": 0.15,
+    "fragmentation_proxy": 0.35,
+    "energy_capacity": 0.8,
+    "precursor_pressure": 0.1,
+    "import_competence": 0.9,
+    "proteotoxic_burden": 0.1,
+    "isr_activity": 0.1,
+    "mtupr_program": 0.1,
+    "proteostasis_capacity": 0.65,
+    "translation_brake": 0.05,
+    "mitophagy_engagement": 0.1
+  },
+  "inputs": {
+    "environmental_stress": 0.3,
+    "precursor_load": 0.25,
+    "protein_synthesis_load": 0.3
+  },
+  "duration": 10.0,
+  "dt": 0.01,
+  "max_output_points": 501,
+  "output_variable_codes": {},
+  "input_measurement_ids": [],
+  "evidence_links": []
+}

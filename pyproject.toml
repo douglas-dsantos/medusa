@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medusa-research"
+version = "4.63.0"
+description = "MEDUSA research core: auditable readiness gate for sequential predictive-inference protocols and independent scientific review"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.30,<1.0",
+  "pydantic>=2.8,<3.0",
+  "SQLAlchemy>=2.0,<3.0",
+  "alembic>=1.13,<2.0",
+  "psycopg[binary]>=3.2,<4.0",
+  "python-dotenv>=1.0,<2.0",
+  "PyJWT>=2.9,<3.0",
+  "argon2-cffi>=23.1,<26.0",
+  "numpy>=1.26,<3.0",
+  "scipy>=1.11,<2.0",
+  "scikit-learn>=1.4,<2.0",
+  "python-multipart>=0.0.20,<1.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "httpx>=0.27,<1.0"]
+stats = ["statsmodels>=0.14.6,<1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

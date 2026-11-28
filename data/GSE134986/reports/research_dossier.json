@@ -1,0 +1,188 @@
+{
+  "analysis_boundary": {
+    "calibration": "blocked; no transcript-only calibration of MQC/mtUPR parameters",
+    "clinical_use": "not authorized",
+    "historical_filter": "rowSums(gene-level estimated counts) > 10 is the RI4 operationalization of the paper's prose; verify against original scripts if recovered",
+    "historical_reproduction": "requires raw reads, Ensembl 97 transcriptome, Salmon 0.14.1, tximport 1.8.0 and DESeq2 1.20.0",
+    "model_bridge": "context comparison only; transcript abundance does not measure protein activity or mitochondrial function",
+    "processed_geo_matrices": "normalized counts; descriptive/signature/QC only, not DESeq2 raw-count input",
+    "secondary_factorial_model": "separately labeled reanalysis; not identical to the paper's five separate contrasts"
+  },
+  "artifacts": [
+    {
+      "path": "metadata/sample_manifest.csv",
+      "sha256": "501a2385963c060ce26b8658b4c5fb4d68aed3c4c02f1b359c8e6428652be639",
+      "size_bytes": 6466
+    },
+    {
+      "path": "metadata/runs_manifest.tsv",
+      "sha256": "fbbd3800a495001155e16c9dbe031b84d1f553a80f9597ec38124b1f5aaa1a00",
+      "size_bytes": 8078
+    },
+    {
+      "path": "metadata/reconciliation_report.json",
+      "sha256": "ad35de738ab54c0a146ef577be69ebd603db7f3b54d61758bb0532004e9bf1e4",
+      "size_bytes": 1302
+    },
+    {
+      "path": "processed/processed_file_manifest.json",
+      "sha256": "f28c0853d192f1a4a9ba8362c8d9360e481ab85c7eca6b9a2ec639b8d859c5eb",
+      "size_bytes": 917
+    },
+    {
+      "path": "processed/combined_matrix_manifest.json",
+      "sha256": "816f2d644040580ad31b507f157dd4e81674d61c6027889197e300c1d706ab73",
+      "size_bytes": 909
+    },
+    {
+      "path": "published_reference/supplementary_manifest.json",
+      "sha256": "e290d82953df26f6d14623c2377e0bf4ff730297b1958068392926031ac08d49",
+      "size_bytes": 1821
+    },
+    {
+      "path": "reference/ensembl_97/reference_manifest.json",
+      "sha256": "b946358f9b9588bb0b25f2da9d7236e15d36e0b9da0b4f804d1498e9bb4f95d0",
+      "size_bytes": 1447
+    },
+    {
+      "path": "reference/ensembl_97/salmon_index_version.json",
+      "sha256": "81a1756e61b9a569276e1f8668bb1de0ecbb1289546adec8b9a5b851da8c6e3f",
+      "size_bytes": 2342
+    },
+    {
+      "path": "quant/salmon/quant_manifest.json",
+      "sha256": "b10386b4be3f595ddc2d0c098e062a63ca4bb36c40a00bc0633d76e4ce8ac8d8",
+      "size_bytes": 34617
+    },
+    {
+      "path": "analysis/historical-strict/software_versions.csv",
+      "sha256": "87c8e35d3713c487b8ae7b3b7c18107f0c4ea0bdc8eb1e29faf4001ae49dfbc0",
+      "size_bytes": 49
+    },
+    {
+      "path": "analysis/historical-strict/replication_run_summary.csv",
+      "sha256": "0391bbc95b54545e6168121d62f43603f6e35e604f435f98eef4679e078d6e6a",
+      "size_bytes": 416
+    },
+    {
+      "path": "published_reference/comparison_report.json",
+      "sha256": "08dfc6dac75f3162fc4fbd5fed7eedc9de027b75cd2beaf3c95fddf05859e636",
+      "size_bytes": 5093
+    },
+    {
+      "path": "api_bundles/api_bundle_manifest.json",
+      "sha256": "3179ee88aa725a5223715e64f92c504bae19b7ed45ce66d0067d1e14e54f133e",
+      "size_bytes": 5969
+    },
+    {
+      "path": "reports/empirical_ri6_audit_summary.json",
+      "sha256": "2c38170a2990d633d12bdbc22c042dabd0adb6dad79b9563b7890e9e0f81649b",
+      "size_bytes": 16724
+    },
+    {
+      "path": "reports/empirical_ri7_concordance_and_identifiability.json",
+      "sha256": "176c58d0ab714a7e028e3187224476b433616af4505aab4820da566c900cda70",
+      "size_bytes": 55157
+    },
+    {
+      "path": "reports/empirical_ri8_pathway_core_and_practical_identifiability.json",
+      "sha256": "c5ef044b8687f51cb887ee8ab36820fd47681d0242d6c70945287cc30b3ab702",
+      "size_bytes": 77634
+    },
+    {
+      "path": "reports/empirical_ri9_specificity_and_design.json",
+      "sha256": "5ae4b3b99acd2143e005229793293487b774bef92db77907ff7e43fb9712145d",
+      "size_bytes": 118471
+    },
+    {
+      "path": "reports/ri9_specificity_panels.gmt",
+      "sha256": "39d73e32ab15436c066773b4275c0846abf97b8651098f8d834fa740ffa7a943",
+      "size_bytes": 3689
+    },
+    {
+      "path": "reports/empirical_ri10_basal_epistasis_and_budget.json",
+      "sha256": "d36133a06c56cf1669508b257c4e163278a940d5cd2efa80d23cc306c26587d7",
+      "size_bytes": 117911
+    },
+    {
+      "path": "reports/ri10_basal_stress_panels.gmt",
+      "sha256": "e10a34e88312255ac784ce2bdc3baedfb1e6721b520bd0ec354453acfc4133e6",
+      "size_bytes": 6054
+    },
+    {
+      "path": "reports/empirical_ri11_heteroscedasticity_and_model_selection.json",
+      "sha256": "4bde8922c560ebad9b69d5bf7396798a2883c701146d2b3148eb6914744581c0",
+      "size_bytes": 171041
+    },
+    {
+      "path": "reports/ri11_scaling_panels.gmt",
+      "sha256": "88d93cf0e52081e900e51322e1e184c6f25ead7ec28b6ef82c75bdc3d7486bc6",
+      "size_bytes": 1806
+    },
+    {
+      "path": "reports/empirical_ri12_heteroscedasticity_and_washout.json",
+      "sha256": "1b27fd682f573fa5448484a07783f7ddbebf509aa736864c6d2e09aa551557f0",
+      "size_bytes": 320242
+    },
+    {
+      "path": "reports/ri12_orthogonal_strata_panels.gmt",
+      "sha256": "543ff7006402c6bff8afba93106d26d32da2968bdf5a3fad77c31116ba3c8410",
+      "size_bytes": 9132
+    },
+    {
+      "path": "reports/empirical_ri13_correlated_eiv_and_gls_washout.json",
+      "sha256": "5f3f1dea75a467e6517c3963b3f2997d20a5ac85f7214712ab6dbcf16eea9e22",
+      "size_bytes": 512283
+    },
+    {
+      "path": "reports/ri13_orthogonal_strata_panels.gmt",
+      "sha256": "543ff7006402c6bff8afba93106d26d32da2968bdf5a3fad77c31116ba3c8410",
+      "size_bytes": 9132
+    },
+    {
+      "path": "reports/empirical_ri14_bifurcation_and_robust_gls.json",
+      "sha256": "c35a59a28ea9a251e5389a9c766f143c9a69e49b1e4c960f40808d0623130b71",
+      "size_bytes": 1325820
+    },
+    {
+      "path": "reports/ri14_orthogonal_strata_panels.gmt",
+      "sha256": "785af57e090fb072472ff089b8cf043496d4e0d9d513a17c52d159253cbcc496",
+      "size_bytes": 4779
+    },
+    {
+      "path": "reports/empirical_ri15_vif_and_mc_verification.json",
+      "sha256": "c5a824850fdffb3a97502377188527eddfa8de0393b3b224fb0c3ad504e0a878",
+      "size_bytes": 300496
+    },
+    {
+      "path": "reports/ri15_orthogonal_strata_panels.gmt",
+      "sha256": "785af57e090fb072472ff089b8cf043496d4e0d9d513a17c52d159253cbcc496",
+      "size_bytes": 4779
+    }
+  ],
+  "bioproject": "PRJNA557038",
+  "gates": {
+    "api_bundles_created_and_hash_verified": true,
+    "biological_validation_passed": false,
+    "combined_normalized_and_log2_matrices_verified": true,
+    "deseq2_analysis_completed": true,
+    "fastq_all_runs_present_and_hash_verified": true,
+    "geo_ena_crosswalk_complete": true,
+    "geo_metadata_resolved": true,
+    "model_calibration_authorized": false,
+    "processed_files_acquired_and_hash_verified": true,
+    "published_tables_compared": true,
+    "reference_and_generated_mappings_hash_verified": true,
+    "salmon_index_hash_verified": true,
+    "salmon_quant_completed_and_hash_verified": true,
+    "supplementary_tables_acquired_and_hash_verified": true
+  },
+  "sra_study": "SRP216602",
+  "status": "reproduction_artifacts_ready_for_review",
+  "study": "GSE134986",
+  "unmet_requirements": [
+    "model_calibration_authorized",
+    "biological_validation_passed"
+  ],
+  "workflow_release": "4.93.0-RI4"
+}

@@ -1,0 +1,54 @@
+{
+  "integration_release": "4.93.0-RI4",
+  "historical_application_core": "4.63.0",
+  "baseline_integration": "4.93.0-RI3",
+  "study": "GSE134986",
+  "workflow": "reproducible 3-prime Tag-seq analysis scaffold",
+  "work_packages": [
+    "RI4.1 GEO study and 28-sample design audit",
+    "RI4.2 GEO-ENA-SRA exact accession crosswalk",
+    "RI4.3 FASTQ transfer planning, size reserve and HTTPS acquisition",
+    "RI4.4 FASTQ MD5/size/gzip/SHA-256 integrity and QC orchestration",
+    "RI4.5 GRCh38 Ensembl 97 reference and transcript-to-gene mapping",
+    "RI4.6 Salmon 0.14.1 historical-strict quantification with --noLengthCorrection",
+    "RI4.7 tximport 1.8.0 and DESeq2 1.20.0 paper-linked contrasts plus separate factorial reanalysis",
+    "RI4.8 diagnostic comparison with five published supplementary tables",
+    "RI4.9 hash-verified RI3-compatible import bundles",
+    "RI4.10 reproduction dossier and readiness gates"
+  ],
+  "analysis_design": {
+    "total_samples": 28,
+    "factorial_samples": 24,
+    "dox_control_samples": 4,
+    "paper_linked_contrasts": [
+      1,
+      2,
+      5,
+      6,
+      7
+    ]
+  },
+  "historical_method_lock": {
+    "reference": "GRCh38 Ensembl 97",
+    "salmon": "0.14.1",
+    "salmon_option": "--noLengthCorrection",
+    "tximport": "1.8.0",
+    "deseq2": "1.20.0",
+    "multiple_testing": "Benjamini-Hochberg"
+  },
+  "method_caveats": [
+    "Salmon library type A is an operational auto-detection choice, not a verified original CLI flag.",
+    "Salmon index k-mer 31 is an operational choice, not a recovered submitter command.",
+    "The manuscript filter prose is operationalized as rowSums(gene-level estimated counts) > 10; exact original filter code not recovered.",
+    "Not a bit-for-bit reproduction without original command logs, original code and exact index artifact."
+  ],
+  "empirical_execution": {
+    "real_data_downloaded": false,
+    "real_deseq2_run": false,
+    "supplement_comparison_run": false
+  },
+  "calibration_authorized": false,
+  "biological_validation_passed": false,
+  "clinical_use_authorized": false,
+  "source_tree_manifest_file": "RI4_SOURCE_TREE_MANIFEST.json"
+}

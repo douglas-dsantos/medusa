@@ -1,0 +1,70 @@
+{
+  "index_command_log_sha256": "3f075896396c54699e5c97bcb791bdb10b27a7a6c6a624537ace584707b1feed",
+  "index_inventory": {
+    "file_count": 10,
+    "files": [
+      {
+        "path": "duplicate_clusters.tsv",
+        "sha256": "2ebbc52a297f2cf2867e67c330e6bb7f6d1887c472bdd3af72619b25024cb8c3",
+        "size_bytes": 421257
+      },
+      {
+        "path": "hash.bin",
+        "sha256": "2a1e149b9648e3272892ab68c5843039cbb24906f9ac00a6993a052b8c0f81b0",
+        "size_bytes": 1810515116
+      },
+      {
+        "path": "header.json",
+        "sha256": "800bd1786deda324410625599bc87f638018dc2cff5aa1f2f031f7e57ed66d8f",
+        "size_bytes": 666
+      },
+      {
+        "path": "indexing.log",
+        "sha256": "9607e0d7914f7a85c8a51163cde94dedd1413e606477e34ae3f1a4376767a90d",
+        "size_bytes": 115
+      },
+      {
+        "path": "quasi_index.log",
+        "sha256": "45b23df47e8a42a82801ec9af2e31a06b5ef6d1f86ee8074b916f8d0a8c38906",
+        "size_bytes": 10706
+      },
+      {
+        "path": "refInfo.json",
+        "sha256": "660d01e940e27e4b70512d0bf4329b7417ad60c4357eba099e4d9679a3bdb4ae",
+        "size_bytes": 165
+      },
+      {
+        "path": "rsd.bin",
+        "sha256": "ffa53c77f1b4cefd69942b5d93d95315f5600791e3f349346e77aac540ee5257",
+        "size_bytes": 37684699
+      },
+      {
+        "path": "sa.bin",
+        "sha256": "f8800e6c94d1beca441a47b766e844bf0481b8e8978e7c4de814e2f3b01a9f95",
+        "size_bytes": 1205910112
+      },
+      {
+        "path": "txpInfo.bin",
+        "sha256": "1089e5cef2914c7c64e8eac332ae8605a002435c4679bc961dda9baabd3ae8a6",
+        "size_bytes": 307338075
+      },
+      {
+        "path": "versionInfo.json",
+        "sha256": "6d8570851a7cc46b3d2649fd232bb465e73eb7b2ce5337de21516d2ee4b05b47",
+        "size_bytes": 96
+      }
+    ],
+    "sha256": "f5c45c436788d0bf55a64e0b28509f4521282a3d17d69998606023e3afccd440",
+    "total_size_bytes": 3361881007
+  },
+  "index_kmer": 31,
+  "reference_manifest_sha256": "902d059607559d6f77a01a021402a7af3cd0e6fd2ac4114aa87cb5710464b026",
+  "salmon": {
+    "available": true,
+    "executable": "$HOME/.local/share/mamba/envs/medusa-ri4-historical/bin/salmon",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "salmon 0.14.1"
+  },
+  "transcriptome_fasta_sha256": "0c7936aefce691470ef3439c2b8f0a360eff22d896025cd95f26ea4cb7ddd0d4"
+}

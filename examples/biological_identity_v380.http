@@ -1,0 +1,55 @@
+### List provisional namespace profiles
+GET http://localhost:8000/biological-identifiers/namespaces
+Authorization: Bearer {{access_token}}
+
+### Add a curated local cross-reference (requires an existing gene node and curator)
+POST http://localhost:8000/biological-identifiers/nodes/SYN-GENE-001/identifiers
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "identifier_id": "IDENTIFIER-HGNC-SYN-001",
+  "namespace_prefix": "hgnc",
+  "accession": "1234",
+  "source_reference": "https://example.org/synthetic-fixture",
+  "source_release": "fixture-1",
+  "assertion_basis": "curator_reviewed"
+}
+
+### Validate locally; no network call is performed
+POST http://localhost:8000/biological-identifiers/validate
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "validation_id": "VALIDATION-SYN-001",
+  "identifier": "hgnc:1234",
+  "requested_node_type": "gene",
+  "requested_taxon_id": "9606"
+}
+
+### Add a taxonomy record (curator/admin)
+POST http://localhost:8000/biological-identifiers/taxa
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "taxon_id": "9606",
+  "scientific_name": "Homo sapiens",
+  "rank": "species",
+  "source_release": "synthetic-taxonomy-fixture-1",
+  "source_reference": "https://example.org/synthetic-taxonomy"
+}
+
+### Propose synonym (researcher/curator/admin)
+POST http://localhost:8000/biological-identifiers/nodes/SYN-GENE-001/synonyms
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "synonym_id": "SYNONYM-SYN-001",
+  "synonym": "Synthetic gene alias",
+  "synonym_type": "related",
+  "language_code": "en",
+  "source_reference": "https://example.org/synthetic-alias"
+}

@@ -1,0 +1,45 @@
+### 1. Avaliar prontidão (V4.3/V4.4)
+POST http://127.0.0.1:8000/biological-network/imports/IMPORT-001/promotion-readiness
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "evaluation_id": "EVAL-IMPORT-001",
+  "mapping_ids": ["MAP-NODE-001", "MAP-EDGE-001"],
+  "dry_run": true
+}
+
+### 2. Criar plano baseado no digest da avaliação pronta
+POST http://127.0.0.1:8000/biological-network/imports/IMPORT-001/promotion-plans
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "plan_id": "PLAN-IMPORT-001",
+  "evaluation_id": "EVAL-IMPORT-001",
+  "evaluation_digest": "{{evaluation_digest}}"
+}
+
+### 3. Executar o plano
+POST http://127.0.0.1:8000/biological-network/promotion-plans/PLAN-IMPORT-001/execute
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "execution_id": "EXEC-IMPORT-001-01",
+  "promotion_id": "PROMOTION-IMPORT-001-01"
+}
+
+### 4. Verificar eventos e hash chain
+GET http://127.0.0.1:8000/biological-network/promotion-executions/EXEC-IMPORT-001-01
+Authorization: Bearer {{token}}
+
+### 5. Reconciliar somente se status=interrupted
+POST http://127.0.0.1:8000/biological-network/promotion-executions/EXEC-IMPORT-001-01/reconcile
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "reconciliation_id": "RECON-IMPORT-001-01",
+  "rationale": "Verificação manual do estado da promoção e das linhagens persistidas."
+}

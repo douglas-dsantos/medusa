@@ -1,0 +1,25 @@
+{
+  "application_version": "4.52.0",
+  "base_version": "4.51.0",
+  "api_import": "4.52.0 241",
+  "selected_tests": [
+    "tests/test_predictive_scope_stress_v452.py",
+    "tests/test_predictive_covariate_bounds_v451.py"
+  ],
+  "validation": {
+    "selected_test_count": 7,
+    "selected_test_command": "pytest -q tests/test_predictive_scope_stress_v452.py tests/test_predictive_covariate_bounds_v451.py",
+    "selected_tests_passed": true,
+    "compileall": true,
+    "api_import_smoke": true,
+    "api_route_count": 241,
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "database_schema_change": false,
+    "external_r_validation_executed": false,
+    "postgresql_live_validation_executed": false,
+    "historical_full_suite_executed": false
+  },
+  "manifest_sha256_entries": 667,
+  "zip_sha256": "23d76c2ed88169fce427b47d9d50bba9c55e440c67758c7cb7a98143c23dae82",
+  "zip_size_bytes": 1402900
+}

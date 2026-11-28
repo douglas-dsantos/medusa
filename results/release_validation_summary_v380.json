@@ -1,0 +1,41 @@
+{
+  "release": "MEDUSA V3.8.0",
+  "release_name": "Ontology-Aware Identity & Cross-Reference Validation",
+  "validation_date": "2026-11-06",
+  "automated_tests": {
+    "command": "pytest -o addopts='' -q --disable-warnings",
+    "passed": 139,
+    "failed": 0,
+    "result": "passed"
+  },
+  "python_compile": {
+    "command": "python -m compileall -q src tests alembic",
+    "result": "passed"
+  },
+  "database_validation": {
+    "dialect": "SQLite",
+    "fresh_install": "passed",
+    "upgrade_from_v3_7_0": "passed",
+    "existing_network_nodes_preserved_during_upgrade": 1,
+    "alembic_check_fresh": "no new upgrade operations detected",
+    "alembic_check_upgrade": "no new upgrade operations detected",
+    "downgrade_to_0010_and_reupgrade_to_head": "passed on disposable test database",
+    "append_only_update_trigger": "blocked update as expected",
+    "append_only_delete_trigger": "blocked delete as expected",
+    "seeded_namespace_profiles": 6,
+    "all_seeded_profiles_provisional": true
+  },
+  "external_validation": {
+    "live_external_sources_queried": false,
+    "external_accessions_verified": false,
+    "ontology_reasoner_used": false,
+    "postgresql_live_server_tested": false
+  },
+  "scientific_and_operational_limits": [
+    "CURIE format validation does not prove external accession existence.",
+    "A local matched status is not independent biological validation.",
+    "Taxon compatibility currently uses exact identifier equality only.",
+    "Synonyms do not merge or establish identity between nodes.",
+    "No clinical use; synthetic or authorized public research data only."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "workflow_release": "4.93.0-RI4",
+  "study": "GSE134986",
+  "bioproject": "PRJNA557038",
+  "sra_study": "SRP216602",
+  "status": "research_workflow_partial",
+  "gates": {
+    "geo_metadata_resolved": false,
+    "geo_ena_crosswalk_complete": false,
+    "processed_files_acquired_and_hash_verified": false,
+    "combined_normalized_and_log2_matrices_verified": false,
+    "reference_and_generated_mappings_hash_verified": false,
+    "salmon_index_hash_verified": false,
+    "fastq_all_runs_present_and_hash_verified": false,
+    "salmon_quant_completed_and_hash_verified": false,
+    "supplementary_tables_acquired_and_hash_verified": false,
+    "deseq2_analysis_completed": false,
+    "published_tables_compared": false,
+    "api_bundles_created_and_hash_verified": false,
+    "model_calibration_authorized": false,
+    "biological_validation_passed": false
+  },
+  "artifacts": [],
+  "analysis_boundary": {
+    "processed_geo_matrices": "normalized counts; descriptive/signature/QC only, not DESeq2 raw-count input",
+    "historical_reproduction": "requires raw reads, Ensembl 97 transcriptome, Salmon 0.14.1, tximport 1.8.0 and DESeq2 1.20.0",
+    "secondary_factorial_model": "separately labeled reanalysis; not identical to the paper's five separate contrasts",
+    "model_bridge": "context comparison only; transcript abundance does not measure protein activity or mitochondrial function",
+    "historical_filter": "rowSums(gene-level estimated counts) > 10 is the RI4 operationalization of the paper's prose; verify against original scripts if recovered",
+    "calibration": "blocked; no transcript-only calibration of MQC/mtUPR parameters",
+    "clinical_use": "not authorized"
+  },
+  "unmet_requirements": [
+    "geo_metadata_resolved",
+    "geo_ena_crosswalk_complete",
+    "processed_files_acquired_and_hash_verified",
+    "combined_normalized_and_log2_matrices_verified",
+    "reference_and_generated_mappings_hash_verified",
+    "salmon_index_hash_verified",
+    "fastq_all_runs_present_and_hash_verified",
+    "salmon_quant_completed_and_hash_verified",
+    "supplementary_tables_acquired_and_hash_verified",
+    "deseq2_analysis_completed",
+    "published_tables_compared",
+    "api_bundles_created_and_hash_verified",
+    "model_calibration_authorized",
+    "biological_validation_passed"
+  ]
+}

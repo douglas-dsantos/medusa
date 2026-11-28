@@ -1,0 +1,33 @@
+### Health
+GET http://127.0.0.1:8000/
+
+### Capacity summary (viewer+)
+GET http://127.0.0.1:8000/operations/capacity/summary
+Authorization: Bearer {{token}}
+
+### Per-table query profile (curator/admin)
+GET http://127.0.0.1:8000/operations/capacity/profile
+Authorization: Bearer {{token}}
+
+### Process-local HTTP performance (viewer+)
+GET http://127.0.0.1:8000/operations/capacity/api-performance
+Authorization: Bearer {{token}}
+
+### Persist an immutable capacity assessment (curator/admin)
+POST http://127.0.0.1:8000/operations/capacity/assessments
+Authorization: Bearer {{token}}
+
+### Preview retention candidates; no deletion (admin)
+POST http://127.0.0.1:8000/operations/retention/simulations
+Authorization: Bearer {{admin_token}}
+Content-Type: application/json
+
+{
+  "table_name": "biological_alert_outbox",
+  "older_than_days": 90,
+  "sample_limit": 100
+}
+
+### Read the immutable retention report
+GET http://127.0.0.1:8000/operations/retention/simulations/{{simulation_id}}
+Authorization: Bearer {{token}}

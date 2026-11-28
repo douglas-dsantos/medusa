@@ -1,0 +1,25 @@
+### Create an immutable synthetic profile-likelihood benchmark with V4.31 coverage pilot
+POST http://localhost:8000/biological-network/evidence-synthesis/profile-likelihood-benchmarks
+Content-Type: application/json
+Authorization: Bearer {{curator_token}}
+
+{
+  "benchmark_id": "PROFILE-COVERAGE-V431-DEMO",
+  "configuration": {
+    "profile_grid_points": 21,
+    "joint_grid_points": 9,
+    "coverage_study": {
+      "study_counts": [3, 10],
+      "true_tau_squared_values": [0.0, 0.2],
+      "replications": 10,
+      "bootstrap_replicates": 10,
+      "confidence_levels": [90, 95],
+      "true_rho": 0.35,
+      "seed": 20261111
+    }
+  }
+}
+
+### Retrieve the immutable benchmark
+GET http://localhost:8000/biological-network/evidence-synthesis/profile-likelihood-benchmarks/PROFILE-COVERAGE-V431-DEMO
+Authorization: Bearer {{viewer_token}}

@@ -1,0 +1,46 @@
+{
+  "application_version": "4.43.0",
+  "base_version": "4.42.0",
+  "selected_test_groups": [
+    {"group": "V4.43 predictable Catoni, V4.42 heavy-tail, V4.41 robust paired, V4.40 governance and V4.38 sharding", "passed": 51},
+    {"group": "V4.33-V4.37 predictive interval, benchmark, design and V4.39 precision modules", "passed": 63},
+    {"group": "Data Core, API and operations compatibility", "passed": 39}
+  ],
+  "selected_pytest_tests_collected": 153,
+  "selected_pytest_tests_passed": 153,
+  "full_historical_suite_executed_as_single_run": false,
+  "python_compileall_passed": true,
+  "api_import_version": "4.43.0",
+  "public_api_route_count": 241,
+  "public_api_route_change": false,
+  "database_schema_change": false,
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "alembic_check_no_new_operations": true,
+  "sqlite_fresh_upgrade_passed": true,
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "postgresql_live_validation_executed": false,
+  "rscript_available": false,
+  "external_r_validation_executed": false,
+  "non_iid_stress_pilot": {
+    "streams_per_scenario": 50,
+    "scenario_count": 4,
+    "total_streams": 200,
+    "max_time": 80,
+    "evaluation_times": [20, 40, 80],
+    "is_proof": false,
+    "result_file": "results/v443_non_iid_moment_stress_pilot.json"
+  },
+  "endpoint_sensitivity_example": {
+    "classification": "unit-test synthetic fixture only, not operating-characteristic evidence",
+    "result_file": "results/v443_endpoint_sensitivity_unit_fixture.json"
+  },
+  "reference_equation_checks": [
+    "p-Catoni wide influence function compared against public reference equation",
+    "p-Catoni default lambda schedule compared against public RCS_Generator tuning formula including cap at one"
+  ],
+  "external_reference_runtime_comparison_executed": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

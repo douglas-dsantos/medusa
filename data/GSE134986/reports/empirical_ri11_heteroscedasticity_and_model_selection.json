@@ -1,0 +1,4439 @@
+{
+  "analysis_mode": "historical-strict",
+  "api_catalog_extensions": {
+    "integrated_models_latest_extension": "4.100.0-RI11",
+    "supports_cross_arm_effect_scaling_audit": true,
+    "supports_hypothesis_discrimination": true,
+    "supports_joint_nuisance_frontier": true,
+    "supports_replicate_dispersion_audit": true,
+    "transcriptomics_latest_extension": "4.100.0-RI11"
+  },
+  "attenuation_engine_version": "0.5.0-ri11",
+  "bundle_source_sha256_unmodified": "1c17d8b952f4afdf01ed11b441998a0968a12d897ea8870cb31dd5ca064747cc",
+  "coupled_hypothesis_discrimination": {
+    "digest_valid": true,
+    "lineage_valid": true,
+    "report": {
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "In silico hypothesis discrimination establishes measurement separability only and does not select biological mechanisms on real data without paired time-series validation.",
+        "status": "blocked"
+      },
+      "controls": {
+        "dt": 0.05,
+        "duration": 5.0,
+        "max_nfev": 20,
+        "mc_seeds": [
+          7,
+          19
+        ],
+        "noise_sd": 0.015,
+        "sample_fractions": [
+          0.15,
+          0.5,
+          1.0
+        ]
+      },
+      "design_comparisons": [
+        {
+          "design_id": "transcript_only_stress",
+          "kl_noncentrality_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 0.0,
+              "H2_oma1_independent_bypass": 5.064,
+              "H3_basal_preshift_attenuation": 7.898
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 6.897,
+              "H2_oma1_independent_bypass": 0.0,
+              "H3_basal_preshift_attenuation": 15.174
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 490.742,
+              "H2_oma1_independent_bypass": 498.036,
+              "H3_basal_preshift_attenuation": 0.0
+            }
+          },
+          "label": "Transcript proxies only under stressed doses",
+          "max_theoretical_pairwise_confusion_error": 0.1303,
+          "mc_accuracy": 1.0,
+          "mc_confusion_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 2,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 2,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 2
+            }
+          },
+          "mc_median_delta_bic_margin": 7.362,
+          "mc_seed_count": 2,
+          "min_expected_delta_bic": 2.62,
+          "min_pairwise_noncentrality": 5.064,
+          "observation_count": 72,
+          "strong_bic_separability_unlocked": false
+        },
+        {
+          "design_id": "ri10_k2_minimal_stress",
+          "kl_noncentrality_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 0.0,
+              "H2_oma1_independent_bypass": 5.733,
+              "H3_basal_preshift_attenuation": 9.321
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 8.203,
+              "H2_oma1_independent_bypass": 0.0,
+              "H3_basal_preshift_attenuation": 17.934
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 573.205,
+              "H2_oma1_independent_bypass": 580.338,
+              "H3_basal_preshift_attenuation": 0.0
+            }
+          },
+          "label": "RI10 minimal k=2 budget (OCR/ATP + damage/mitophagy), stressed doses",
+          "max_theoretical_pairwise_confusion_error": 0.1156,
+          "mc_accuracy": 0.8333,
+          "mc_confusion_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 2,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 1,
+              "H2_oma1_independent_bypass": 1,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 2
+            }
+          },
+          "mc_median_delta_bic_margin": 14.009,
+          "mc_seed_count": 2,
+          "min_expected_delta_bic": 3.233,
+          "min_pairwise_noncentrality": 5.733,
+          "observation_count": 144,
+          "strong_bic_separability_unlocked": false
+        },
+        {
+          "design_id": "ri10_k2_plus_basal",
+          "kl_noncentrality_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 0.0,
+              "H2_oma1_independent_bypass": 7.831,
+              "H3_basal_preshift_attenuation": 14.878
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 15.243,
+              "H2_oma1_independent_bypass": 0.0,
+              "H3_basal_preshift_attenuation": 30.934
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 914.044,
+              "H2_oma1_independent_bypass": 922.818,
+              "H3_basal_preshift_attenuation": 0.0
+            }
+          },
+          "label": "RI10 k=2 budget + untreated t=0 basal anchor (stress=0.0)",
+          "max_theoretical_pairwise_confusion_error": 0.0809,
+          "mc_accuracy": 0.8333,
+          "mc_confusion_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 2,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 1,
+              "H2_oma1_independent_bypass": 1,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 2
+            }
+          },
+          "mc_median_delta_bic_margin": 12.58,
+          "mc_seed_count": 2,
+          "min_expected_delta_bic": 9.867,
+          "min_pairwise_noncentrality": 7.831,
+          "observation_count": 216,
+          "strong_bic_separability_unlocked": false
+        },
+        {
+          "design_id": "ri11_k3_proteostasis_plus_basal",
+          "kl_noncentrality_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 0.0,
+              "H2_oma1_independent_bypass": 7.872,
+              "H3_basal_preshift_attenuation": 20.215
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 15.325,
+              "H2_oma1_independent_bypass": 0.0,
+              "H3_basal_preshift_attenuation": 36.326
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 1258.222,
+              "H2_oma1_independent_bypass": 1266.828,
+              "H3_basal_preshift_attenuation": 0.0
+            }
+          },
+          "label": "RI11 k=3 budget (+ proteostasis/chaperone burden) + basal anchor",
+          "max_theoretical_pairwise_confusion_error": 0.0803,
+          "mc_accuracy": 1.0,
+          "mc_confusion_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 2,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 2,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 2
+            }
+          },
+          "mc_median_delta_bic_margin": 17.046,
+          "mc_seed_count": 2,
+          "min_expected_delta_bic": 9.662,
+          "min_pairwise_noncentrality": 7.872,
+          "observation_count": 288,
+          "strong_bic_separability_unlocked": true
+        },
+        {
+          "design_id": "multilayer_full_plus_basal",
+          "kl_noncentrality_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 0.0,
+              "H2_oma1_independent_bypass": 8.113,
+              "H3_basal_preshift_attenuation": 24.878
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 17.829,
+              "H2_oma1_independent_bypass": 0.0,
+              "H3_basal_preshift_attenuation": 44.276
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 1516.123,
+              "H2_oma1_independent_bypass": 1528.757,
+              "H3_basal_preshift_attenuation": 0.0
+            }
+          },
+          "label": "Full multilayer bioenergetic + proteostasis + translation + basal anchor",
+          "max_theoretical_pairwise_confusion_error": 0.0772,
+          "mc_accuracy": 1.0,
+          "mc_confusion_matrix": {
+            "H1_partial_oma1_leakage": {
+              "H1_partial_oma1_leakage": 2,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H2_oma1_independent_bypass": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 2,
+              "H3_basal_preshift_attenuation": 0
+            },
+            "H3_basal_preshift_attenuation": {
+              "H1_partial_oma1_leakage": 0,
+              "H2_oma1_independent_bypass": 0,
+              "H3_basal_preshift_attenuation": 2
+            }
+          },
+          "mc_median_delta_bic_margin": 19.548,
+          "mc_seed_count": 2,
+          "min_expected_delta_bic": 12.048,
+          "min_pairwise_noncentrality": 8.113,
+          "observation_count": 324,
+          "strong_bic_separability_unlocked": true
+        }
+      ],
+      "effective_inputs": {
+        "environmental_stress": 0.8,
+        "precursor_load": 0.45,
+        "protein_synthesis_load": 0.4
+      },
+      "hypotheses": [
+        {
+          "free_hypothesis_nuisances": [
+            "oma1_kd_efficacy_scale"
+          ],
+          "hypothesis_id": "H1_partial_oma1_leakage",
+          "mechanistic_meaning": "Linear OMA1->DELE1->HRI relay with uniform incomplete knockdown attenuation (~50% leakage)."
+        },
+        {
+          "free_hypothesis_nuisances": [
+            "oma1_direct_stress_scale",
+            "oma1_bypass_isr_activation_scale"
+          ],
+          "hypothesis_id": "H2_oma1_independent_bypass",
+          "mechanistic_meaning": "Near-complete direct OMA1 knockdown with an OMA1-independent parallel bypass feeding DELE1/HRI ISR activation."
+        },
+        {
+          "free_hypothesis_nuisances": [
+            "oma1_kd_efficacy_scale",
+            "dele1_basal_state_shift"
+          ],
+          "hypothesis_id": "H3_basal_preshift_attenuation",
+          "mechanistic_meaning": "Incomplete OMA1 attenuation paired with elevated untreated DELE1_KD basal stress/burden pre-shift."
+        }
+      ],
+      "integration_release": "4.100.0-RI11",
+      "kinetic_nuisance_parameters": [
+        "stress_to_isr_coupling",
+        "isr_activation_rate",
+        "damage_rate"
+      ],
+      "recommended_discrimination_design": "ri11_k3_proteostasis_plus_basal",
+      "schema": "medusa.biology.coupled_hypothesis_discrimination.v1",
+      "scientific_scope": {
+        "biological_validation_claimed": false,
+        "clinical_use_authorized": false,
+        "data_scope": "synthetic_only",
+        "parameter_calibration_performed": false,
+        "simulated_outputs_are_not_measurements": true
+      },
+      "warnings": []
+    },
+    "run_digest": "9d7c37e5b1f7e4d036739413c304ab374e098d671b42ac01c8fa9600bc2283cb",
+    "run_id": "BIO-RI11-GSE134986-HYPDISC"
+  },
+  "coupled_joint_nuisance_frontier": {
+    "digest_valid": true,
+    "lineage_valid": true,
+    "report": {
+      "analyzed_parameters": [
+        "stress_to_isr_coupling",
+        "isr_activation_rate",
+        "isr_deactivation_rate",
+        "mtupr_activation_rate",
+        "mtupr_deactivation_rate",
+        "damage_to_import_coupling",
+        "translation_activation_rate",
+        "proteostasis_induction_rate",
+        "damage_rate",
+        "energy_damage_sensitivity",
+        "mitophagy_activation_rate"
+      ],
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "Joint 11-parameter + nuisance frontier audit is in silico only and requires paired proteomics/bioenergetics measurements before any calibration.",
+        "status": "blocked"
+      },
+      "controls": {
+        "dt": 0.05,
+        "duration": 5.0,
+        "noise_sd": 0.015,
+        "nominal_dele1_basal_shift": 0.26,
+        "nominal_oma1_efficacy": 0.52,
+        "rel_se_threshold": 0.25,
+        "sample_fractions": [
+          0.15,
+          0.5,
+          1.0
+        ]
+      },
+      "design_frontier": [
+        {
+          "assay_count": 0,
+          "assay_ids": [],
+          "blinded_parameters_joint": [
+            "stress_to_isr_coupling",
+            "mtupr_activation_rate",
+            "mtupr_deactivation_rate",
+            "damage_to_import_coupling",
+            "translation_activation_rate",
+            "proteostasis_induction_rate",
+            "damage_rate",
+            "energy_damage_sensitivity",
+            "mitophagy_activation_rate"
+          ],
+          "condition_number_fixed_nuisance": 35890.39,
+          "condition_number_joint_nuisance": 39865.03,
+          "design_id": "transcript_only_stress",
+          "includes_basal_t0_anchor": false,
+          "label": "Transcript proxies only under stressed doses",
+          "nuisance_rel_se": {
+            "dele1_basal_state_shift": 0.0379,
+            "oma1_kd_efficacy_scale": 0.0651
+          },
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence"
+          ],
+          "parameter_table": {
+            "damage_rate": {
+              "nuisance_inflation_factor": 1.037,
+              "rel_se_fixed_nuisance": 3.5257,
+              "rel_se_joint_nuisance": 3.6562,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "damage_to_import_coupling": {
+              "nuisance_inflation_factor": 1.0397,
+              "rel_se_fixed_nuisance": 0.977,
+              "rel_se_joint_nuisance": 1.0158,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "energy_damage_sensitivity": {
+              "nuisance_inflation_factor": 1.015,
+              "rel_se_fixed_nuisance": 874.4647,
+              "rel_se_joint_nuisance": 887.6052,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "isr_activation_rate": {
+              "nuisance_inflation_factor": 1.1775,
+              "rel_se_fixed_nuisance": 0.2034,
+              "rel_se_joint_nuisance": 0.2395,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.2803,
+              "rel_se_fixed_nuisance": 0.1202,
+              "rel_se_joint_nuisance": 0.1539,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mitophagy_activation_rate": {
+              "nuisance_inflation_factor": 1.0066,
+              "rel_se_fixed_nuisance": 448.9965,
+              "rel_se_joint_nuisance": 451.977,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "mtupr_activation_rate": {
+              "nuisance_inflation_factor": 1.0002,
+              "rel_se_fixed_nuisance": 0.2805,
+              "rel_se_joint_nuisance": 0.2806,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "mtupr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.0004,
+              "rel_se_fixed_nuisance": 0.7007,
+              "rel_se_joint_nuisance": 0.701,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "proteostasis_induction_rate": {
+              "nuisance_inflation_factor": 1.0249,
+              "rel_se_fixed_nuisance": 121.6645,
+              "rel_se_joint_nuisance": 124.699,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "stress_to_isr_coupling": {
+              "nuisance_inflation_factor": 1.0932,
+              "rel_se_fixed_nuisance": 0.2873,
+              "rel_se_joint_nuisance": 0.314,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "translation_activation_rate": {
+              "nuisance_inflation_factor": 1.0424,
+              "rel_se_fixed_nuisance": 7.1097,
+              "rel_se_joint_nuisance": 7.4109,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            }
+          },
+          "sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_count": 72,
+          "stress_levels": [
+            0.25,
+            0.8
+          ],
+          "total_analyzed_parameters": 11,
+          "well_conditioned_fixed_count": 2,
+          "well_conditioned_joint_nuisance_count": 2
+        },
+        {
+          "assay_count": 2,
+          "assay_ids": [
+            "bioenergetics_ocr_atp",
+            "mitochondrial_damage_mitophagy"
+          ],
+          "blinded_parameters_joint": [
+            "stress_to_isr_coupling",
+            "mtupr_activation_rate",
+            "mtupr_deactivation_rate",
+            "translation_activation_rate",
+            "proteostasis_induction_rate"
+          ],
+          "condition_number_fixed_nuisance": 309.48,
+          "condition_number_joint_nuisance": 315.28,
+          "design_id": "ri10_k2_minimal_stress",
+          "includes_basal_t0_anchor": false,
+          "label": "RI10 minimal k=2 budget (OCR/ATP + damage/mitophagy), stressed doses",
+          "nuisance_rel_se": {
+            "dele1_basal_state_shift": 0.0332,
+            "oma1_kd_efficacy_scale": 0.0632
+          },
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence",
+            "energy_capacity",
+            "damaged_fraction",
+            "mitophagy_engagement"
+          ],
+          "parameter_table": {
+            "damage_rate": {
+              "nuisance_inflation_factor": 1.0011,
+              "rel_se_fixed_nuisance": 0.0577,
+              "rel_se_joint_nuisance": 0.0577,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "damage_to_import_coupling": {
+              "nuisance_inflation_factor": 1.0108,
+              "rel_se_fixed_nuisance": 0.2069,
+              "rel_se_joint_nuisance": 0.2091,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "energy_damage_sensitivity": {
+              "nuisance_inflation_factor": 1.0017,
+              "rel_se_fixed_nuisance": 0.0678,
+              "rel_se_joint_nuisance": 0.0679,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_activation_rate": {
+              "nuisance_inflation_factor": 1.1693,
+              "rel_se_fixed_nuisance": 0.1954,
+              "rel_se_joint_nuisance": 0.2285,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.2398,
+              "rel_se_fixed_nuisance": 0.1172,
+              "rel_se_joint_nuisance": 0.1453,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mitophagy_activation_rate": {
+              "nuisance_inflation_factor": 1.0025,
+              "rel_se_fixed_nuisance": 0.0281,
+              "rel_se_joint_nuisance": 0.0282,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_activation_rate": {
+              "nuisance_inflation_factor": 1.0021,
+              "rel_se_fixed_nuisance": 0.2622,
+              "rel_se_joint_nuisance": 0.2627,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "mtupr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.0066,
+              "rel_se_fixed_nuisance": 0.6075,
+              "rel_se_joint_nuisance": 0.6115,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "proteostasis_induction_rate": {
+              "nuisance_inflation_factor": 1.0009,
+              "rel_se_fixed_nuisance": 5.705,
+              "rel_se_joint_nuisance": 5.7101,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "stress_to_isr_coupling": {
+              "nuisance_inflation_factor": 1.0999,
+              "rel_se_fixed_nuisance": 0.2771,
+              "rel_se_joint_nuisance": 0.3048,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "translation_activation_rate": {
+              "nuisance_inflation_factor": 1.0237,
+              "rel_se_fixed_nuisance": 2.8802,
+              "rel_se_joint_nuisance": 2.9485,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            }
+          },
+          "sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_count": 144,
+          "stress_levels": [
+            0.25,
+            0.8
+          ],
+          "total_analyzed_parameters": 11,
+          "well_conditioned_fixed_count": 6,
+          "well_conditioned_joint_nuisance_count": 6
+        },
+        {
+          "assay_count": 2,
+          "assay_ids": [
+            "bioenergetics_ocr_atp",
+            "mitochondrial_damage_mitophagy"
+          ],
+          "blinded_parameters_joint": [
+            "mtupr_deactivation_rate",
+            "translation_activation_rate",
+            "proteostasis_induction_rate"
+          ],
+          "condition_number_fixed_nuisance": 256.46,
+          "condition_number_joint_nuisance": 268.52,
+          "design_id": "ri10_k2_plus_basal",
+          "includes_basal_t0_anchor": true,
+          "label": "RI10 k=2 budget + untreated t=0 basal anchor (stress=0.0)",
+          "nuisance_rel_se": {
+            "dele1_basal_state_shift": 0.0266,
+            "oma1_kd_efficacy_scale": 0.0571
+          },
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence",
+            "energy_capacity",
+            "damaged_fraction",
+            "mitophagy_engagement"
+          ],
+          "parameter_table": {
+            "damage_rate": {
+              "nuisance_inflation_factor": 1.0003,
+              "rel_se_fixed_nuisance": 0.0483,
+              "rel_se_joint_nuisance": 0.0483,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "damage_to_import_coupling": {
+              "nuisance_inflation_factor": 1.0076,
+              "rel_se_fixed_nuisance": 0.1809,
+              "rel_se_joint_nuisance": 0.1823,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "energy_damage_sensitivity": {
+              "nuisance_inflation_factor": 1.0031,
+              "rel_se_fixed_nuisance": 0.0592,
+              "rel_se_joint_nuisance": 0.0594,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_activation_rate": {
+              "nuisance_inflation_factor": 1.1382,
+              "rel_se_fixed_nuisance": 0.1216,
+              "rel_se_joint_nuisance": 0.1384,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.2319,
+              "rel_se_fixed_nuisance": 0.0882,
+              "rel_se_joint_nuisance": 0.1087,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mitophagy_activation_rate": {
+              "nuisance_inflation_factor": 1.0037,
+              "rel_se_fixed_nuisance": 0.0245,
+              "rel_se_joint_nuisance": 0.0246,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_activation_rate": {
+              "nuisance_inflation_factor": 1.0037,
+              "rel_se_fixed_nuisance": 0.224,
+              "rel_se_joint_nuisance": 0.2248,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.0082,
+              "rel_se_fixed_nuisance": 0.5067,
+              "rel_se_joint_nuisance": 0.5109,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "proteostasis_induction_rate": {
+              "nuisance_inflation_factor": 1.0009,
+              "rel_se_fixed_nuisance": 4.5977,
+              "rel_se_joint_nuisance": 4.602,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "stress_to_isr_coupling": {
+              "nuisance_inflation_factor": 1.0468,
+              "rel_se_fixed_nuisance": 0.1681,
+              "rel_se_joint_nuisance": 0.1759,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "translation_activation_rate": {
+              "nuisance_inflation_factor": 1.0217,
+              "rel_se_fixed_nuisance": 2.3285,
+              "rel_se_joint_nuisance": 2.3791,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            }
+          },
+          "sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_count": 216,
+          "stress_levels": [
+            0.0,
+            0.25,
+            0.8
+          ],
+          "total_analyzed_parameters": 11,
+          "well_conditioned_fixed_count": 8,
+          "well_conditioned_joint_nuisance_count": 8
+        },
+        {
+          "assay_count": 3,
+          "assay_ids": [
+            "bioenergetics_ocr_atp",
+            "mitochondrial_damage_mitophagy",
+            "proteostasis_chaperone_burden"
+          ],
+          "blinded_parameters_joint": [
+            "mtupr_deactivation_rate"
+          ],
+          "condition_number_fixed_nuisance": 29.91,
+          "condition_number_joint_nuisance": 33.51,
+          "design_id": "ri11_k3_proteostasis_plus_basal",
+          "includes_basal_t0_anchor": true,
+          "label": "RI11 k=3 budget (+ proteostasis/chaperone burden) + basal anchor",
+          "nuisance_rel_se": {
+            "dele1_basal_state_shift": 0.0207,
+            "oma1_kd_efficacy_scale": 0.0564
+          },
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence",
+            "energy_capacity",
+            "damaged_fraction",
+            "mitophagy_engagement",
+            "proteotoxic_burden",
+            "proteostasis_capacity"
+          ],
+          "parameter_table": {
+            "damage_rate": {
+              "nuisance_inflation_factor": 1.001,
+              "rel_se_fixed_nuisance": 0.024,
+              "rel_se_joint_nuisance": 0.024,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "damage_to_import_coupling": {
+              "nuisance_inflation_factor": 1.0037,
+              "rel_se_fixed_nuisance": 0.1306,
+              "rel_se_joint_nuisance": 0.1311,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "energy_damage_sensitivity": {
+              "nuisance_inflation_factor": 1.0015,
+              "rel_se_fixed_nuisance": 0.0585,
+              "rel_se_joint_nuisance": 0.0586,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_activation_rate": {
+              "nuisance_inflation_factor": 1.0855,
+              "rel_se_fixed_nuisance": 0.1042,
+              "rel_se_joint_nuisance": 0.1131,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.1511,
+              "rel_se_fixed_nuisance": 0.0874,
+              "rel_se_joint_nuisance": 0.1006,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mitophagy_activation_rate": {
+              "nuisance_inflation_factor": 1.0015,
+              "rel_se_fixed_nuisance": 0.0243,
+              "rel_se_joint_nuisance": 0.0243,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_activation_rate": {
+              "nuisance_inflation_factor": 1.0052,
+              "rel_se_fixed_nuisance": 0.2205,
+              "rel_se_joint_nuisance": 0.2217,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.007,
+              "rel_se_fixed_nuisance": 0.501,
+              "rel_se_joint_nuisance": 0.5046,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "proteostasis_induction_rate": {
+              "nuisance_inflation_factor": 1.0001,
+              "rel_se_fixed_nuisance": 0.0983,
+              "rel_se_joint_nuisance": 0.0983,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "stress_to_isr_coupling": {
+              "nuisance_inflation_factor": 1.0237,
+              "rel_se_fixed_nuisance": 0.1572,
+              "rel_se_joint_nuisance": 0.1609,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "translation_activation_rate": {
+              "nuisance_inflation_factor": 1.0204,
+              "rel_se_fixed_nuisance": 0.1224,
+              "rel_se_joint_nuisance": 0.1249,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            }
+          },
+          "sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_count": 288,
+          "stress_levels": [
+            0.0,
+            0.25,
+            0.8
+          ],
+          "total_analyzed_parameters": 11,
+          "well_conditioned_fixed_count": 10,
+          "well_conditioned_joint_nuisance_count": 10
+        },
+        {
+          "assay_count": 3,
+          "assay_ids": [
+            "bioenergetics_ocr_atp",
+            "mitochondrial_damage_mitophagy",
+            "translation_eif2a_attenuation"
+          ],
+          "blinded_parameters_joint": [
+            "mtupr_deactivation_rate",
+            "proteostasis_induction_rate"
+          ],
+          "condition_number_fixed_nuisance": 236.16,
+          "condition_number_joint_nuisance": 270.54,
+          "design_id": "ri11_k3_translation_plus_basal",
+          "includes_basal_t0_anchor": true,
+          "label": "RI11 k=3 budget (+ translation/eIF2alpha brake) + basal anchor",
+          "nuisance_rel_se": {
+            "dele1_basal_state_shift": 0.0251,
+            "oma1_kd_efficacy_scale": 0.0505
+          },
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence",
+            "energy_capacity",
+            "damaged_fraction",
+            "mitophagy_engagement",
+            "translation_brake"
+          ],
+          "parameter_table": {
+            "damage_rate": {
+              "nuisance_inflation_factor": 1.001,
+              "rel_se_fixed_nuisance": 0.0462,
+              "rel_se_joint_nuisance": 0.0462,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "damage_to_import_coupling": {
+              "nuisance_inflation_factor": 1.0044,
+              "rel_se_fixed_nuisance": 0.1346,
+              "rel_se_joint_nuisance": 0.1352,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "energy_damage_sensitivity": {
+              "nuisance_inflation_factor": 1.003,
+              "rel_se_fixed_nuisance": 0.0592,
+              "rel_se_joint_nuisance": 0.0594,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_activation_rate": {
+              "nuisance_inflation_factor": 1.1412,
+              "rel_se_fixed_nuisance": 0.0926,
+              "rel_se_joint_nuisance": 0.1056,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.2815,
+              "rel_se_fixed_nuisance": 0.0788,
+              "rel_se_joint_nuisance": 0.101,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mitophagy_activation_rate": {
+              "nuisance_inflation_factor": 1.0029,
+              "rel_se_fixed_nuisance": 0.0245,
+              "rel_se_joint_nuisance": 0.0246,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_activation_rate": {
+              "nuisance_inflation_factor": 1.0044,
+              "rel_se_fixed_nuisance": 0.2221,
+              "rel_se_joint_nuisance": 0.2231,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.0057,
+              "rel_se_fixed_nuisance": 0.505,
+              "rel_se_joint_nuisance": 0.5079,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "proteostasis_induction_rate": {
+              "nuisance_inflation_factor": 1.0035,
+              "rel_se_fixed_nuisance": 4.312,
+              "rel_se_joint_nuisance": 4.3271,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "stress_to_isr_coupling": {
+              "nuisance_inflation_factor": 1.0348,
+              "rel_se_fixed_nuisance": 0.1402,
+              "rel_se_joint_nuisance": 0.1451,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "translation_activation_rate": {
+              "nuisance_inflation_factor": 1.0106,
+              "rel_se_fixed_nuisance": 0.0258,
+              "rel_se_joint_nuisance": 0.0261,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            }
+          },
+          "sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_count": 252,
+          "stress_levels": [
+            0.0,
+            0.25,
+            0.8
+          ],
+          "total_analyzed_parameters": 11,
+          "well_conditioned_fixed_count": 9,
+          "well_conditioned_joint_nuisance_count": 9
+        },
+        {
+          "assay_count": 4,
+          "assay_ids": [
+            "bioenergetics_ocr_atp",
+            "mitochondrial_damage_mitophagy",
+            "proteostasis_chaperone_burden",
+            "translation_eif2a_attenuation"
+          ],
+          "blinded_parameters_joint": [
+            "mtupr_deactivation_rate"
+          ],
+          "condition_number_fixed_nuisance": 29.88,
+          "condition_number_joint_nuisance": 36.75,
+          "design_id": "multilayer_full_plus_basal",
+          "includes_basal_t0_anchor": true,
+          "label": "Full multilayer bioenergetic + proteostasis + translation + basal anchor",
+          "nuisance_rel_se": {
+            "dele1_basal_state_shift": 0.0197,
+            "oma1_kd_efficacy_scale": 0.0503
+          },
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "translation_brake",
+            "import_competence",
+            "proteotoxic_burden",
+            "proteostasis_capacity",
+            "damaged_fraction",
+            "energy_capacity",
+            "mitophagy_engagement"
+          ],
+          "parameter_table": {
+            "damage_rate": {
+              "nuisance_inflation_factor": 1.0008,
+              "rel_se_fixed_nuisance": 0.024,
+              "rel_se_joint_nuisance": 0.024,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "damage_to_import_coupling": {
+              "nuisance_inflation_factor": 1.0044,
+              "rel_se_fixed_nuisance": 0.1303,
+              "rel_se_joint_nuisance": 0.1309,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "energy_damage_sensitivity": {
+              "nuisance_inflation_factor": 1.0013,
+              "rel_se_fixed_nuisance": 0.0585,
+              "rel_se_joint_nuisance": 0.0586,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_activation_rate": {
+              "nuisance_inflation_factor": 1.0975,
+              "rel_se_fixed_nuisance": 0.0921,
+              "rel_se_joint_nuisance": 0.1011,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "isr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.1784,
+              "rel_se_fixed_nuisance": 0.0786,
+              "rel_se_joint_nuisance": 0.0926,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mitophagy_activation_rate": {
+              "nuisance_inflation_factor": 1.0013,
+              "rel_se_fixed_nuisance": 0.0243,
+              "rel_se_joint_nuisance": 0.0243,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_activation_rate": {
+              "nuisance_inflation_factor": 1.0043,
+              "rel_se_fixed_nuisance": 0.2201,
+              "rel_se_joint_nuisance": 0.221,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "mtupr_deactivation_rate": {
+              "nuisance_inflation_factor": 1.0056,
+              "rel_se_fixed_nuisance": 0.5001,
+              "rel_se_joint_nuisance": 0.5029,
+              "well_conditioned_fixed": false,
+              "well_conditioned_joint_nuisance": false
+            },
+            "proteostasis_induction_rate": {
+              "nuisance_inflation_factor": 1.0008,
+              "rel_se_fixed_nuisance": 0.0975,
+              "rel_se_joint_nuisance": 0.0976,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "stress_to_isr_coupling": {
+              "nuisance_inflation_factor": 1.0253,
+              "rel_se_fixed_nuisance": 0.1396,
+              "rel_se_joint_nuisance": 0.1431,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            },
+            "translation_activation_rate": {
+              "nuisance_inflation_factor": 1.0031,
+              "rel_se_fixed_nuisance": 0.0254,
+              "rel_se_joint_nuisance": 0.0255,
+              "well_conditioned_fixed": true,
+              "well_conditioned_joint_nuisance": true
+            }
+          },
+          "sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_count": 324,
+          "stress_levels": [
+            0.0,
+            0.25,
+            0.8
+          ],
+          "total_analyzed_parameters": 11,
+          "well_conditioned_fixed_count": 10,
+          "well_conditioned_joint_nuisance_count": 10
+        }
+      ],
+      "effective_inputs": {
+        "environmental_stress": 0.8,
+        "precursor_load": 0.45,
+        "protein_synthesis_load": 0.4
+      },
+      "integration_release": "4.100.0-RI11",
+      "joint_nuisance_parameters": [
+        "oma1_kd_efficacy_scale",
+        "dele1_basal_state_shift"
+      ],
+      "nonlinear_profile_confirmation": {
+        "ri10_k2_minimal_stress": {
+          "bounded_parameter_count": 2,
+          "design_id": "ri10_k2_minimal_stress",
+          "profiles": {
+            "energy_damage_sensitivity": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 67.031093,
+              "relative_ci95_width": 0.15498
+            },
+            "proteostasis_induction_rate": {
+              "classification": "practically_unidentifiable_flat",
+              "max_delta_chi2": 0.161992,
+              "relative_ci95_width": null
+            },
+            "stress_to_isr_coupling": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 56.214097,
+              "relative_ci95_width": 0.199343
+            },
+            "translation_activation_rate": {
+              "classification": "practically_unidentifiable_flat",
+              "max_delta_chi2": 1.923265,
+              "relative_ci95_width": null
+            }
+          },
+          "total_profiled": 4
+        },
+        "ri11_k3_proteostasis_plus_basal": {
+          "bounded_parameter_count": 4,
+          "design_id": "ri11_k3_proteostasis_plus_basal",
+          "profiles": {
+            "energy_damage_sensitivity": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 107.223827,
+              "relative_ci95_width": 0.128844
+            },
+            "proteostasis_induction_rate": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 26.893629,
+              "relative_ci95_width": 0.295195
+            },
+            "stress_to_isr_coupling": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 101.672811,
+              "relative_ci95_width": 0.254364
+            },
+            "translation_activation_rate": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 19.710954,
+              "relative_ci95_width": 0.42226
+            }
+          },
+          "total_profiled": 4
+        }
+      },
+      "recommended_frontier_unlock": {
+        "condition_number_improvement_vs_ri10_k2": 9.41,
+        "condition_number_joint_nuisance": 33.51,
+        "design_id": "ri11_k3_proteostasis_plus_basal",
+        "residual_unidentifiable_parameters_joint": [
+          "mtupr_deactivation_rate"
+        ],
+        "well_conditioned_joint_nuisance_count": 10
+      },
+      "schema": "medusa.biology.coupled_joint_nuisance_frontier.v1",
+      "scientific_scope": {
+        "biological_validation_claimed": false,
+        "clinical_use_authorized": false,
+        "data_scope": "synthetic_only",
+        "parameter_calibration_performed": false,
+        "simulated_outputs_are_not_measurements": true
+      },
+      "warnings": []
+    },
+    "run_digest": "54c70f88f90830cefc9210c10fe3fdb74c8511fd8adb29055af301a6aa8fd3e3",
+    "run_id": "BIO-RI11-GSE134986-FRONTIER"
+  },
+  "derived_gmt_summary": {
+    "derived_sets": {
+      "RI11_CONTROL_OLIGO_SIG_LFC1": 47,
+      "RI11_CORE_3KD_INTERACTION": 31,
+      "RI11_DELE1_HRI_EXCLUDING_OMA1": 57
+    }
+  },
+  "integration_release": "4.100.0-RI11",
+  "report_sha256": "54ddc2cbb234464481b7a0914f789e67db38409f9b0b8cdb3a8cecd328b49064",
+  "schema": "medusa.gse134986.empirical_ri11_heteroscedasticity_and_model_selection.v1",
+  "scientific_scope": {
+    "clinical_use_authorized": false,
+    "mechanistic_validation_claimed": false,
+    "parameter_calibration_performed": false,
+    "simulated_outputs_are_not_measurements": true,
+    "statistics_computed_by_medusa": false
+  },
+  "study": "GSE134986",
+  "transcriptomics_cross_arm_effect_scaling": {
+    "audit_digest": "3076ff65df2cb9ffbe1600265280724ea1d3bf4d08b4fb260763cbde975a6f84",
+    "audit_digest_valid": true,
+    "audit_id": "TXS-GSE134986-RI11",
+    "report": {
+      "arm_order": [
+        "OMA1_KD",
+        "DELE1_KD",
+        "HRI_KD"
+      ],
+      "baseline_contrast_id": "control_oligomycin_vs_untreated",
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "Cross-arm EIV effect scaling audits imported summary statistics and does not calibrate ODE parameters.",
+        "status": "blocked"
+      },
+      "engine_version": "0.5.0-ri11",
+      "limitations": [
+        "Errors-in-variables (York/Deming) regression and Cochran Q/I2 summarize imported DESeq2 log2FoldChange and lfcSE estimates only.",
+        "Uniform sub-unity scaling with near-zero I2 is compatible with incomplete perturbation efficacy or upstream buffering and cannot distinguish those mechanisms without protein/cleavage assays."
+      ],
+      "partitions": {
+        "DELE1_KD+HRI_KD_excluding_OMA1_KD": {
+          "gene_count": 57,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.93437,
+              "ci95_upper": 1.099322,
+              "cochran_q": 24.5414,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.026167,
+              "median_abs_wald_z_x": 4.235,
+              "median_abs_wald_z_y": 4.1714,
+              "median_lfcse_x": 0.163071,
+              "median_lfcse_y": 0.167338,
+              "pearson_r": 0.998193,
+              "q_per_df": 0.4382,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.016846,
+              "slope_se": 0.042079,
+              "spearman_rho": 0.939785,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 0.4003
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 1.472415,
+              "ci95_upper": 1.870587,
+              "cochran_q": 56.6138,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 1.08,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.015677,
+              "median_abs_wald_z_x": 2.453,
+              "median_abs_wald_z_y": 4.1714,
+              "median_lfcse_x": 0.164755,
+              "median_lfcse_y": 0.167338,
+              "pearson_r": 0.990733,
+              "q_per_df": 1.011,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.671501,
+              "slope_se": 0.101575,
+              "spearman_rho": 0.893052,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 6.6109
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.86717,
+              "ci95_upper": 1.020364,
+              "cochran_q": 24.5065,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.9745,
+              "median_abs_wald_z_x": 4.1714,
+              "median_abs_wald_z_y": 4.235,
+              "median_lfcse_x": 0.167338,
+              "median_lfcse_y": 0.163071,
+              "pearson_r": 0.998193,
+              "q_per_df": 0.4376,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.943767,
+              "slope_se": 0.03908,
+              "spearman_rho": 0.939785,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -1.4389
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.429363,
+              "ci95_upper": 1.818035,
+              "cochran_q": 49.3503,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.989777,
+              "median_abs_wald_z_x": 2.453,
+              "median_abs_wald_z_y": 4.235,
+              "median_lfcse_x": 0.164755,
+              "median_lfcse_y": 0.163071,
+              "pearson_r": 0.994123,
+              "q_per_df": 0.8813,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.623699,
+              "slope_se": 0.099151,
+              "spearman_rho": 0.926368,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 6.2904
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.432959,
+              "ci95_upper": 0.557,
+              "cochran_q": 51.1659,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.984565,
+              "median_abs_wald_z_x": 4.1714,
+              "median_abs_wald_z_y": 2.453,
+              "median_lfcse_x": 0.167338,
+              "median_lfcse_y": 0.164755,
+              "pearson_r": 0.990733,
+              "q_per_df": 0.9137,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.494979,
+              "slope_se": 0.031643,
+              "spearman_rho": 0.893052,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -15.9599
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.455206,
+              "ci95_upper": 0.585249,
+              "cochran_q": 45.2491,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.010328,
+              "median_abs_wald_z_x": 4.235,
+              "median_abs_wald_z_y": 2.453,
+              "median_lfcse_x": 0.163071,
+              "median_lfcse_y": 0.164755,
+              "pearson_r": 0.994123,
+              "q_per_df": 0.808,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.520228,
+              "slope_se": 0.033174,
+              "spearman_rho": 0.926368,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -14.4622
+            }
+          },
+          "partition_id": "DELE1_KD+HRI_KD_excluding_OMA1_KD"
+        },
+        "OMA1_KD+DELE1_KD_excluding_HRI_KD": {
+          "gene_count": 5,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.892721,
+              "ci95_upper": 1.951655,
+              "cochran_q": 0.6982,
+              "degrees_of_freedom": 4,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 5,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.011384,
+              "median_abs_wald_z_x": 3.0981,
+              "median_abs_wald_z_y": 3.6246,
+              "median_lfcse_x": 0.190445,
+              "median_lfcse_y": 0.192613,
+              "pearson_r": 0.989461,
+              "q_per_df": 0.1746,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.422188,
+              "slope_se": 0.270136,
+              "spearman_rho": 0.9,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 1.5629
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 0.770691,
+              "ci95_upper": 1.526694,
+              "cochran_q": 1.1774,
+              "degrees_of_freedom": 4,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 5,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.003144,
+              "median_abs_wald_z_x": 3.5228,
+              "median_abs_wald_z_y": 3.6246,
+              "median_lfcse_x": 0.192009,
+              "median_lfcse_y": 0.192613,
+              "pearson_r": 0.991473,
+              "q_per_df": 0.2943,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.148693,
+              "slope_se": 0.192858,
+              "spearman_rho": 0.9,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 0.771
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.429444,
+              "ci95_upper": 0.942292,
+              "cochran_q": 0.6924,
+              "degrees_of_freedom": 4,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 5,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.988744,
+              "median_abs_wald_z_x": 3.6246,
+              "median_abs_wald_z_y": 3.0981,
+              "median_lfcse_x": 0.192613,
+              "median_lfcse_y": 0.190445,
+              "pearson_r": 0.989461,
+              "q_per_df": 0.1731,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.685868,
+              "slope_se": 0.130829,
+              "spearman_rho": 0.9,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -2.4011
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 0.48629,
+              "ci95_upper": 1.119143,
+              "cochran_q": 0.5014,
+              "degrees_of_freedom": 4,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 5,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.991852,
+              "median_abs_wald_z_x": 3.5228,
+              "median_abs_wald_z_y": 3.0981,
+              "median_lfcse_x": 0.192009,
+              "median_lfcse_y": 0.190445,
+              "pearson_r": 0.998854,
+              "q_per_df": 0.1254,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.802716,
+              "slope_se": 0.161442,
+              "spearman_rho": 1.0,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -1.222
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.564637,
+              "ci95_upper": 1.12055,
+              "cochran_q": 1.1716,
+              "degrees_of_freedom": 4,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 5,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.996866,
+              "median_abs_wald_z_x": 3.6246,
+              "median_abs_wald_z_y": 3.5228,
+              "median_lfcse_x": 0.192613,
+              "median_lfcse_y": 0.192009,
+              "pearson_r": 0.991473,
+              "q_per_df": 0.2929,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.842594,
+              "slope_se": 0.141814,
+              "spearman_rho": 0.9,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -1.1099
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.740656,
+              "ci95_upper": 1.701358,
+              "cochran_q": 0.5034,
+              "degrees_of_freedom": 4,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 5,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.008215,
+              "median_abs_wald_z_x": 3.0981,
+              "median_abs_wald_z_y": 3.5228,
+              "median_lfcse_x": 0.190445,
+              "median_lfcse_y": 0.192009,
+              "pearson_r": 0.998854,
+              "q_per_df": 0.1259,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.221007,
+              "slope_se": 0.245077,
+              "spearman_rho": 1.0,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": 0.9018
+            }
+          },
+          "partition_id": "OMA1_KD+DELE1_KD_excluding_HRI_KD"
+        },
+        "OMA1_KD+HRI_KD_excluding_DELE1_KD": {
+          "gene_count": 11,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.361228,
+              "ci95_upper": 0.686095,
+              "cochran_q": 4.1866,
+              "degrees_of_freedom": 10,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 11,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.001881,
+              "median_abs_wald_z_x": 4.0888,
+              "median_abs_wald_z_y": 2.2112,
+              "median_lfcse_x": 0.115658,
+              "median_lfcse_y": 0.115876,
+              "pearson_r": 0.971887,
+              "q_per_df": 0.4187,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.523661,
+              "slope_se": 0.082874,
+              "spearman_rho": 0.745455,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -5.7477
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 0.357694,
+              "ci95_upper": 0.690095,
+              "cochran_q": 5.859,
+              "degrees_of_freedom": 10,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 11,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.99857,
+              "median_abs_wald_z_x": 3.8751,
+              "median_abs_wald_z_y": 2.2112,
+              "median_lfcse_x": 0.116042,
+              "median_lfcse_y": 0.115876,
+              "pearson_r": 0.97005,
+              "q_per_df": 0.5859,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.523894,
+              "slope_se": 0.084796,
+              "spearman_rho": 0.727273,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -5.6147
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 1.206486,
+              "ci95_upper": 2.250214,
+              "cochran_q": 4.4168,
+              "degrees_of_freedom": 10,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 11,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.998122,
+              "median_abs_wald_z_x": 2.2112,
+              "median_abs_wald_z_y": 4.0888,
+              "median_lfcse_x": 0.115876,
+              "median_lfcse_y": 0.115658,
+              "pearson_r": 0.971887,
+              "q_per_df": 0.4417,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.72835,
+              "slope_se": 0.266257,
+              "spearman_rho": 0.745455,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 2.7355
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 0.79562,
+              "ci95_upper": 1.211449,
+              "cochran_q": 3.5991,
+              "degrees_of_freedom": 10,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 11,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.996695,
+              "median_abs_wald_z_x": 3.8751,
+              "median_abs_wald_z_y": 4.0888,
+              "median_lfcse_x": 0.116042,
+              "median_lfcse_y": 0.115658,
+              "pearson_r": 0.990674,
+              "q_per_df": 0.3599,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.003535,
+              "slope_se": 0.106079,
+              "spearman_rho": 0.963636,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 0.0333
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 1.148818,
+              "ci95_upper": 2.16027,
+              "cochran_q": 6.3118,
+              "degrees_of_freedom": 10,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 11,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.001432,
+              "median_abs_wald_z_x": 2.2112,
+              "median_abs_wald_z_y": 3.8751,
+              "median_lfcse_x": 0.115876,
+              "median_lfcse_y": 0.116042,
+              "pearson_r": 0.97005,
+              "q_per_df": 0.6312,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.654544,
+              "slope_se": 0.258023,
+              "spearman_rho": 0.727273,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": 2.5368
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.759373,
+              "ci95_upper": 1.156525,
+              "cochran_q": 3.5954,
+              "degrees_of_freedom": 10,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 11,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.003316,
+              "median_abs_wald_z_x": 4.0888,
+              "median_abs_wald_z_y": 3.8751,
+              "median_lfcse_x": 0.115658,
+              "median_lfcse_y": 0.116042,
+              "pearson_r": 0.990674,
+              "q_per_df": 0.3595,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.957949,
+              "slope_se": 0.101314,
+              "spearman_rho": 0.963636,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -0.4151
+            }
+          },
+          "partition_id": "OMA1_KD+HRI_KD_excluding_DELE1_KD"
+        },
+        "all_arms_shared_significant": {
+          "gene_count": 31,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.83485,
+              "ci95_upper": 1.001893,
+              "cochran_q": 24.0151,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.000497,
+              "median_abs_wald_z_x": 5.5094,
+              "median_abs_wald_z_y": 4.8385,
+              "median_lfcse_x": 0.161786,
+              "median_lfcse_y": 0.161867,
+              "pearson_r": 0.97033,
+              "q_per_df": 0.8005,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.918371,
+              "slope_se": 0.042613,
+              "spearman_rho": 0.928226,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.9156
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 1.055204,
+              "ci95_upper": 1.299586,
+              "cochran_q": 20.5911,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.985174,
+              "median_abs_wald_z_x": 4.1902,
+              "median_abs_wald_z_y": 4.8385,
+              "median_lfcse_x": 0.164303,
+              "median_lfcse_y": 0.161867,
+              "pearson_r": 0.978051,
+              "q_per_df": 0.6864,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.177395,
+              "slope_se": 0.062342,
+              "spearman_rho": 0.947177,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 2.8455
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.941352,
+              "ci95_upper": 1.129353,
+              "cochran_q": 24.0988,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.999503,
+              "median_abs_wald_z_x": 4.8385,
+              "median_abs_wald_z_y": 5.5094,
+              "median_lfcse_x": 0.161867,
+              "median_lfcse_y": 0.161786,
+              "pearson_r": 0.97033,
+              "q_per_df": 0.8033,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.035353,
+              "slope_se": 0.047959,
+              "spearman_rho": 0.928226,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 0.7371
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.134011,
+              "ci95_upper": 1.38782,
+              "cochran_q": 16.298,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.984684,
+              "median_abs_wald_z_x": 4.1902,
+              "median_abs_wald_z_y": 5.5094,
+              "median_lfcse_x": 0.164303,
+              "median_lfcse_y": 0.161786,
+              "pearson_r": 0.98336,
+              "q_per_df": 0.5433,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.260915,
+              "slope_se": 0.064747,
+              "spearman_rho": 0.939516,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 4.0297
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.719192,
+              "ci95_upper": 0.886717,
+              "cochran_q": 20.3785,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.01505,
+              "median_abs_wald_z_x": 4.8385,
+              "median_abs_wald_z_y": 4.1902,
+              "median_lfcse_x": 0.161867,
+              "median_lfcse_y": 0.164303,
+              "pearson_r": 0.978051,
+              "q_per_df": 0.6793,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.802955,
+              "slope_se": 0.042736,
+              "spearman_rho": 0.947177,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -4.6108
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.683418,
+              "ci95_upper": 0.837271,
+              "cochran_q": 16.1317,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.015554,
+              "median_abs_wald_z_x": 5.5094,
+              "median_abs_wald_z_y": 4.1902,
+              "median_lfcse_x": 0.161786,
+              "median_lfcse_y": 0.164303,
+              "pearson_r": 0.98336,
+              "q_per_df": 0.5377,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.760344,
+              "slope_se": 0.039248,
+              "spearman_rho": 0.939516,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -6.1061
+            }
+          },
+          "partition_id": "all_arms_shared_significant"
+        },
+        "baseline_significant_universe": {
+          "gene_count": 659,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.888679,
+              "ci95_upper": 0.967403,
+              "cochran_q": 582.6238,
+              "degrees_of_freedom": 658,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 659,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.013441,
+              "median_abs_wald_z_x": 2.0906,
+              "median_abs_wald_z_y": 2.1898,
+              "median_lfcse_x": 0.176513,
+              "median_lfcse_y": 0.178885,
+              "pearson_r": 0.911594,
+              "q_per_df": 0.8854,
+              "same_sign_fraction": 0.904401,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.928041,
+              "slope_se": 0.020083,
+              "spearman_rho": 0.886576,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -3.5831
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 0.901015,
+              "ci95_upper": 0.992574,
+              "cochran_q": 1015.8575,
+              "degrees_of_freedom": 658,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 659,
+              "i2_percent": 35.23,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.009398,
+              "median_abs_wald_z_x": 1.9383,
+              "median_abs_wald_z_y": 2.1898,
+              "median_lfcse_x": 0.17722,
+              "median_lfcse_y": 0.178885,
+              "pearson_r": 0.776572,
+              "q_per_df": 1.5439,
+              "same_sign_fraction": 0.889226,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.946794,
+              "slope_se": 0.023357,
+              "spearman_rho": 0.797391,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -2.2779
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.810679,
+              "ci95_upper": 0.882808,
+              "cochran_q": 577.3705,
+              "degrees_of_freedom": 658,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 659,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.986737,
+              "median_abs_wald_z_x": 2.1898,
+              "median_abs_wald_z_y": 2.0906,
+              "median_lfcse_x": 0.178885,
+              "median_lfcse_y": 0.176513,
+              "pearson_r": 0.911594,
+              "q_per_df": 0.8775,
+              "same_sign_fraction": 0.904401,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.846744,
+              "slope_se": 0.0184,
+              "spearman_rho": 0.886576,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -8.329
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 0.984902,
+              "ci95_upper": 1.079978,
+              "cochran_q": 441.9164,
+              "degrees_of_freedom": 658,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 659,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.996011,
+              "median_abs_wald_z_x": 1.9383,
+              "median_abs_wald_z_y": 2.0906,
+              "median_lfcse_x": 0.17722,
+              "median_lfcse_y": 0.176513,
+              "pearson_r": 0.790063,
+              "q_per_df": 0.6716,
+              "same_sign_fraction": 0.963581,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.03244,
+              "slope_se": 0.024254,
+              "spearman_rho": 0.897511,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 1.3375
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.619837,
+              "ci95_upper": 0.685661,
+              "cochran_q": 932.3867,
+              "degrees_of_freedom": 658,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 659,
+              "i2_percent": 29.43,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.990689,
+              "median_abs_wald_z_x": 2.1898,
+              "median_abs_wald_z_y": 1.9383,
+              "median_lfcse_x": 0.178885,
+              "median_lfcse_y": 0.17722,
+              "pearson_r": 0.776572,
+              "q_per_df": 1.417,
+              "same_sign_fraction": 0.889226,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.652749,
+              "slope_se": 0.016792,
+              "spearman_rho": 0.797391,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -20.6799
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.742126,
+              "ci95_upper": 0.814953,
+              "cochran_q": 428.3322,
+              "degrees_of_freedom": 658,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 659,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.004005,
+              "median_abs_wald_z_x": 2.0906,
+              "median_abs_wald_z_y": 1.9383,
+              "median_lfcse_x": 0.176513,
+              "median_lfcse_y": 0.17722,
+              "pearson_r": 0.790063,
+              "q_per_df": 0.651,
+              "same_sign_fraction": 0.963581,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.778539,
+              "slope_se": 0.018578,
+              "spearman_rho": 0.897511,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -11.9203
+            }
+          },
+          "partition_id": "baseline_significant_universe"
+        },
+        "panel:ISR_ATF4_EXTENDED_CANDIDATE": {
+          "gene_count": 12,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.748691,
+              "ci95_upper": 1.056298,
+              "cochran_q": 18.8965,
+              "degrees_of_freedom": 11,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 12,
+              "i2_percent": 41.79,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.020952,
+              "median_abs_wald_z_x": 4.2566,
+              "median_abs_wald_z_y": 3.6314,
+              "median_lfcse_x": 0.222717,
+              "median_lfcse_y": 0.227384,
+              "pearson_r": 0.720124,
+              "q_per_df": 1.7179,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.902494,
+              "slope_se": 0.078471,
+              "spearman_rho": 0.713287,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.2426
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 1.05226,
+              "ci95_upper": 1.678896,
+              "cochran_q": 24.4065,
+              "degrees_of_freedom": 11,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 12,
+              "i2_percent": 54.93,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.050739,
+              "median_abs_wald_z_x": 3.0403,
+              "median_abs_wald_z_y": 3.6314,
+              "median_lfcse_x": 0.216404,
+              "median_lfcse_y": 0.227384,
+              "pearson_r": 0.744984,
+              "q_per_df": 2.2188,
+              "same_sign_fraction": 0.916667,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.365578,
+              "slope_se": 0.159856,
+              "spearman_rho": 0.545455,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 2.2869
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.805111,
+              "ci95_upper": 1.134324,
+              "cochran_q": 19.0623,
+              "degrees_of_freedom": 11,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 12,
+              "i2_percent": 42.29,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.979478,
+              "median_abs_wald_z_x": 3.6314,
+              "median_abs_wald_z_y": 4.2566,
+              "median_lfcse_x": 0.227384,
+              "median_lfcse_y": 0.222717,
+              "pearson_r": 0.720124,
+              "q_per_df": 1.7329,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.969717,
+              "slope_se": 0.083983,
+              "spearman_rho": 0.713287,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.3606
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.213592,
+              "ci95_upper": 1.887669,
+              "cochran_q": 9.2401,
+              "degrees_of_freedom": 11,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 12,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.029176,
+              "median_abs_wald_z_x": 3.0403,
+              "median_abs_wald_z_y": 4.2566,
+              "median_lfcse_x": 0.216404,
+              "median_lfcse_y": 0.222717,
+              "pearson_r": 0.930456,
+              "q_per_df": 0.84,
+              "same_sign_fraction": 0.916667,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.55063,
+              "slope_se": 0.171958,
+              "spearman_rho": 0.916084,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 3.2021
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.415962,
+              "ci95_upper": 0.682837,
+              "cochran_q": 21.751,
+              "degrees_of_freedom": 11,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 12,
+              "i2_percent": 49.43,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.951712,
+              "median_abs_wald_z_x": 3.6314,
+              "median_abs_wald_z_y": 3.0403,
+              "median_lfcse_x": 0.227384,
+              "median_lfcse_y": 0.216404,
+              "pearson_r": 0.744984,
+              "q_per_df": 1.9774,
+              "same_sign_fraction": 0.916667,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.5494,
+              "slope_se": 0.068081,
+              "spearman_rho": 0.545455,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -6.6186
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.449922,
+              "ci95_upper": 0.707754,
+              "cochran_q": 8.7908,
+              "degrees_of_freedom": 11,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 12,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.971652,
+              "median_abs_wald_z_x": 4.2566,
+              "median_abs_wald_z_y": 3.0403,
+              "median_lfcse_x": 0.222717,
+              "median_lfcse_y": 0.216404,
+              "pearson_r": 0.930456,
+              "q_per_df": 0.7992,
+              "same_sign_fraction": 0.916667,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.578838,
+              "slope_se": 0.065774,
+              "spearman_rho": 0.916084,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -6.4032
+            }
+          },
+          "partition_id": "panel:ISR_ATF4_EXTENDED_CANDIDATE"
+        },
+        "panel:ISR_ATF4_RESPONSE_CANDIDATE": {
+          "gene_count": 7,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.630813,
+              "ci95_upper": 1.076938,
+              "cochran_q": 8.7012,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 31.04,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.036323,
+              "median_abs_wald_z_x": 4.1048,
+              "median_abs_wald_z_y": 2.5494,
+              "median_lfcse_x": 0.35445,
+              "median_lfcse_y": 0.367324,
+              "pearson_r": 0.675586,
+              "q_per_df": 1.4502,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.853876,
+              "slope_se": 0.113807,
+              "spearman_rho": 0.321429,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.284
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 0.841404,
+              "ci95_upper": 1.677069,
+              "cochran_q": 9.2944,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 35.45,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.005492,
+              "median_abs_wald_z_x": 2.9923,
+              "median_abs_wald_z_y": 2.5494,
+              "median_lfcse_x": 0.365318,
+              "median_lfcse_y": 0.367324,
+              "pearson_r": 0.737681,
+              "q_per_df": 1.5491,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.259237,
+              "slope_se": 0.21318,
+              "spearman_rho": 0.428571,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 1.216
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.751957,
+              "ci95_upper": 1.277221,
+              "cochran_q": 8.8779,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 32.42,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.96495,
+              "median_abs_wald_z_x": 2.5494,
+              "median_abs_wald_z_y": 4.1048,
+              "median_lfcse_x": 0.367324,
+              "median_lfcse_y": 0.35445,
+              "pearson_r": 0.675586,
+              "q_per_df": 1.4796,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.014589,
+              "slope_se": 0.133996,
+              "spearman_rho": 0.321429,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 0.1089
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.018388,
+              "ci95_upper": 1.919907,
+              "cochran_q": 4.5222,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.97025,
+              "median_abs_wald_z_x": 2.9923,
+              "median_abs_wald_z_y": 4.1048,
+              "median_lfcse_x": 0.365318,
+              "median_lfcse_y": 0.35445,
+              "pearson_r": 0.902394,
+              "q_per_df": 0.7537,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.469147,
+              "slope_se": 0.229979,
+              "spearman_rho": 0.892857,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 2.04
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.412091,
+              "ci95_upper": 0.84319,
+              "cochran_q": 8.6904,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 30.96,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.994538,
+              "median_abs_wald_z_x": 2.5494,
+              "median_abs_wald_z_y": 2.9923,
+              "median_lfcse_x": 0.367324,
+              "median_lfcse_y": 0.365318,
+              "pearson_r": 0.737681,
+              "q_per_df": 1.4484,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.62764,
+              "slope_se": 0.109974,
+              "spearman_rho": 0.428571,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -3.3859
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.420213,
+              "ci95_upper": 0.804125,
+              "cochran_q": 4.3262,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.030662,
+              "median_abs_wald_z_x": 4.1048,
+              "median_abs_wald_z_y": 2.9923,
+              "median_lfcse_x": 0.35445,
+              "median_lfcse_y": 0.365318,
+              "pearson_r": 0.902394,
+              "q_per_df": 0.721,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.612169,
+              "slope_se": 0.097937,
+              "spearman_rho": 0.892857,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -3.96
+            }
+          },
+          "partition_id": "panel:ISR_ATF4_RESPONSE_CANDIDATE"
+        },
+        "panel:MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+          "gene_count": 4,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": -0.5549,
+              "ci95_upper": 1.163667,
+              "cochran_q": 2.0921,
+              "degrees_of_freedom": 3,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 4,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.741103,
+              "median_abs_wald_z_x": 0.6809,
+              "median_abs_wald_z_y": 0.5756,
+              "median_lfcse_x": 0.269383,
+              "median_lfcse_y": 0.199641,
+              "pearson_r": 0.818068,
+              "q_per_df": 0.6974,
+              "same_sign_fraction": 0.75,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.304384,
+              "slope_se": 0.43841,
+              "spearman_rho": 0.8,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.5867
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": -0.445147,
+              "ci95_upper": 1.435301,
+              "cochran_q": 0.478,
+              "degrees_of_freedom": 3,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 4,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.841348,
+              "median_abs_wald_z_x": 0.8624,
+              "median_abs_wald_z_y": 0.5756,
+              "median_lfcse_x": 0.237287,
+              "median_lfcse_y": 0.199641,
+              "pearson_r": 0.948309,
+              "q_per_df": 0.1593,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.495077,
+              "slope_se": 0.479706,
+              "spearman_rho": 0.8,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.0526
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": -0.766992,
+              "ci95_upper": 2.643877,
+              "cochran_q": 1.3903,
+              "degrees_of_freedom": 3,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 4,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.34934,
+              "median_abs_wald_z_x": 0.5756,
+              "median_abs_wald_z_y": 0.6809,
+              "median_lfcse_x": 0.199641,
+              "median_lfcse_y": 0.269383,
+              "pearson_r": 0.818068,
+              "q_per_df": 0.4634,
+              "same_sign_fraction": 0.75,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.938443,
+              "slope_se": 0.87012,
+              "spearman_rho": 0.8,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.0707
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": -0.392554,
+              "ci95_upper": 1.459827,
+              "cochran_q": 0.8851,
+              "degrees_of_freedom": 3,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 4,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.135265,
+              "median_abs_wald_z_x": 0.8624,
+              "median_abs_wald_z_y": 0.6809,
+              "median_lfcse_x": 0.237287,
+              "median_lfcse_y": 0.269383,
+              "pearson_r": 0.874859,
+              "q_per_df": 0.295,
+              "same_sign_fraction": 0.75,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.533637,
+              "slope_se": 0.472546,
+              "spearman_rho": 1.0,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.9869
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": -1.226607,
+              "ci95_upper": 3.688547,
+              "cochran_q": 0.5729,
+              "degrees_of_freedom": 3,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 4,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.188568,
+              "median_abs_wald_z_x": 0.5756,
+              "median_abs_wald_z_y": 0.8624,
+              "median_lfcse_x": 0.199641,
+              "median_lfcse_y": 0.237287,
+              "pearson_r": 0.948309,
+              "q_per_df": 0.191,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.23097,
+              "slope_se": 1.253866,
+              "spearman_rho": 0.8,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": 0.1842
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": -0.896174,
+              "ci95_upper": 1.935473,
+              "cochran_q": 2.1299,
+              "degrees_of_freedom": 3,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 4,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.880851,
+              "median_abs_wald_z_x": 0.6809,
+              "median_abs_wald_z_y": 0.8624,
+              "median_lfcse_x": 0.269383,
+              "median_lfcse_y": 0.237287,
+              "pearson_r": 0.874859,
+              "q_per_df": 0.71,
+              "same_sign_fraction": 0.75,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.519649,
+              "slope_se": 0.722359,
+              "spearman_rho": 1.0,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -0.665
+            }
+          },
+          "partition_id": "panel:MITO_IMPORT_ISR_CONTEXT_CANDIDATE"
+        },
+        "panel:MTUPR_PROTEOSTASIS_CANDIDATE": {
+          "gene_count": 7,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.599297,
+              "ci95_upper": 1.491356,
+              "cochran_q": 2.519,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.020677,
+              "median_abs_wald_z_x": 2.3399,
+              "median_abs_wald_z_y": 2.3226,
+              "median_lfcse_x": 0.266253,
+              "median_lfcse_y": 0.271758,
+              "pearson_r": 0.80212,
+              "q_per_df": 0.4198,
+              "same_sign_fraction": 0.857143,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.045327,
+              "slope_se": 0.227566,
+              "spearman_rho": 0.75,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 0.1992
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 0.472446,
+              "ci95_upper": 1.31482,
+              "cochran_q": 10.0133,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 40.08,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.007676,
+              "median_abs_wald_z_x": 1.9618,
+              "median_abs_wald_z_y": 2.3226,
+              "median_lfcse_x": 0.269688,
+              "median_lfcse_y": 0.271758,
+              "pearson_r": 0.428717,
+              "q_per_df": 1.6689,
+              "same_sign_fraction": 0.857143,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.893633,
+              "slope_se": 0.214891,
+              "spearman_rho": 0.25,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -0.495
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.48796,
+              "ci95_upper": 1.221181,
+              "cochran_q": 2.4912,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.979742,
+              "median_abs_wald_z_x": 2.3226,
+              "median_abs_wald_z_y": 2.3399,
+              "median_lfcse_x": 0.271758,
+              "median_lfcse_y": 0.266253,
+              "pearson_r": 0.80212,
+              "q_per_df": 0.4152,
+              "same_sign_fraction": 0.857143,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.854571,
+              "slope_se": 0.187046,
+              "spearman_rho": 0.75,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.7775
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 0.502797,
+              "ci95_upper": 1.358974,
+              "cochran_q": 3.4441,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.987263,
+              "median_abs_wald_z_x": 1.9618,
+              "median_abs_wald_z_y": 2.3399,
+              "median_lfcse_x": 0.269688,
+              "median_lfcse_y": 0.266253,
+              "pearson_r": 0.830101,
+              "q_per_df": 0.574,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.930886,
+              "slope_se": 0.218412,
+              "spearman_rho": 0.571429,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.3164
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.365884,
+              "ci95_upper": 1.051684,
+              "cochran_q": 9.497,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 36.82,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.992382,
+              "median_abs_wald_z_x": 2.3226,
+              "median_abs_wald_z_y": 1.9618,
+              "median_lfcse_x": 0.271758,
+              "median_lfcse_y": 0.269688,
+              "pearson_r": 0.428717,
+              "q_per_df": 1.5828,
+              "same_sign_fraction": 0.857143,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.708784,
+              "slope_se": 0.174949,
+              "spearman_rho": 0.25,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -1.6646
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.486997,
+              "ci95_upper": 1.319087,
+              "cochran_q": 3.4328,
+              "degrees_of_freedom": 6,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 7,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.012902,
+              "median_abs_wald_z_x": 2.3399,
+              "median_abs_wald_z_y": 1.9618,
+              "median_lfcse_x": 0.266253,
+              "median_lfcse_y": 0.269688,
+              "pearson_r": 0.830101,
+              "q_per_df": 0.5721,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.903042,
+              "slope_se": 0.212268,
+              "spearman_rho": 0.571429,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -0.4568
+            }
+          },
+          "partition_id": "panel:MTUPR_PROTEOSTASIS_CANDIDATE"
+        },
+        "panel:OXPHOS_NUCLEAR_REFERENCE_SET": {
+          "gene_count": 8,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.222632,
+              "ci95_upper": 1.122659,
+              "cochran_q": 6.7865,
+              "degrees_of_freedom": 7,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 8,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.004621,
+              "median_abs_wald_z_x": 0.6277,
+              "median_abs_wald_z_y": 1.5674,
+              "median_lfcse_x": 0.180991,
+              "median_lfcse_y": 0.181828,
+              "pearson_r": -0.134264,
+              "q_per_df": 0.9695,
+              "same_sign_fraction": 0.875,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.672646,
+              "slope_se": 0.229599,
+              "spearman_rho": 0.02381,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.4258
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 0.015093,
+              "ci95_upper": 0.966561,
+              "cochran_q": 13.8398,
+              "degrees_of_freedom": 7,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 8,
+              "i2_percent": 49.42,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.001189,
+              "median_abs_wald_z_x": 0.3408,
+              "median_abs_wald_z_y": 1.5674,
+              "median_lfcse_x": 0.181612,
+              "median_lfcse_y": 0.181828,
+              "pearson_r": 0.615921,
+              "q_per_df": 1.9771,
+              "same_sign_fraction": 0.625,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.490827,
+              "slope_se": 0.242721,
+              "spearman_rho": 0.309524,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -2.0978
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.291851,
+              "ci95_upper": 1.36856,
+              "cochran_q": 7.2111,
+              "degrees_of_freedom": 7,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 8,
+              "i2_percent": 2.93,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.9954,
+              "median_abs_wald_z_x": 1.5674,
+              "median_abs_wald_z_y": 0.6277,
+              "median_lfcse_x": 0.181828,
+              "median_lfcse_y": 0.180991,
+              "pearson_r": -0.134264,
+              "q_per_df": 1.0302,
+              "same_sign_fraction": 0.875,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.830206,
+              "slope_se": 0.274671,
+              "spearman_rho": 0.02381,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.6182
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 0.394179,
+              "ci95_upper": 1.599541,
+              "cochran_q": 3.3192,
+              "degrees_of_freedom": 7,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 8,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.996584,
+              "median_abs_wald_z_x": 0.3408,
+              "median_abs_wald_z_y": 0.6277,
+              "median_lfcse_x": 0.181612,
+              "median_lfcse_y": 0.180991,
+              "pearson_r": 0.509963,
+              "q_per_df": 0.4742,
+              "same_sign_fraction": 0.5,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.99686,
+              "slope_se": 0.30749,
+              "spearman_rho": 0.142857,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -0.0102
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.005859,
+              "ci95_upper": 0.922106,
+              "cochran_q": 13.3634,
+              "degrees_of_freedom": 7,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 8,
+              "i2_percent": 47.62,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.998812,
+              "median_abs_wald_z_x": 1.5674,
+              "median_abs_wald_z_y": 0.3408,
+              "median_lfcse_x": 0.181828,
+              "median_lfcse_y": 0.181612,
+              "pearson_r": 0.615921,
+              "q_per_df": 1.9091,
+              "same_sign_fraction": 0.625,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.463983,
+              "slope_se": 0.233736,
+              "spearman_rho": 0.309524,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -2.2933
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.293044,
+              "ci95_upper": 1.232596,
+              "cochran_q": 3.1894,
+              "degrees_of_freedom": 7,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 8,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.003428,
+              "median_abs_wald_z_x": 0.6277,
+              "median_abs_wald_z_y": 0.3408,
+              "median_lfcse_x": 0.180991,
+              "median_lfcse_y": 0.181612,
+              "pearson_r": 0.509963,
+              "q_per_df": 0.4556,
+              "same_sign_fraction": 0.5,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 0.76282,
+              "slope_se": 0.239682,
+              "spearman_rho": 0.142857,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -0.9896
+            }
+          },
+          "partition_id": "panel:OXPHOS_NUCLEAR_REFERENCE_SET"
+        },
+        "panel:RI11_CONTROL_OLIGO_SIG_LFC1": {
+          "gene_count": 47,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.826108,
+              "ci95_upper": 1.00157,
+              "cochran_q": 35.3827,
+              "degrees_of_freedom": 46,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 47,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.999919,
+              "median_abs_wald_z_x": 4.0714,
+              "median_abs_wald_z_y": 3.3377,
+              "median_lfcse_x": 0.348007,
+              "median_lfcse_y": 0.347979,
+              "pearson_r": 0.942315,
+              "q_per_df": 0.7692,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.913839,
+              "slope_se": 0.044761,
+              "spearman_rho": 0.785846,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.9249
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 1.151778,
+              "ci95_upper": 1.458238,
+              "cochran_q": 31.7843,
+              "degrees_of_freedom": 46,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 47,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.988733,
+              "median_abs_wald_z_x": 2.8598,
+              "median_abs_wald_z_y": 3.3377,
+              "median_lfcse_x": 0.351944,
+              "median_lfcse_y": 0.347979,
+              "pearson_r": 0.774444,
+              "q_per_df": 0.691,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.305008,
+              "slope_se": 0.078179,
+              "spearman_rho": 0.792784,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 3.9014
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.912219,
+              "ci95_upper": 1.105352,
+              "cochran_q": 35.5951,
+              "degrees_of_freedom": 46,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 47,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.000081,
+              "median_abs_wald_z_x": 3.3377,
+              "median_abs_wald_z_y": 4.0714,
+              "median_lfcse_x": 0.347979,
+              "median_lfcse_y": 0.348007,
+              "pearson_r": 0.942315,
+              "q_per_df": 0.7738,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.008785,
+              "slope_se": 0.049269,
+              "spearman_rho": 0.785846,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 0.1783
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.229946,
+              "ci95_upper": 1.546241,
+              "cochran_q": 27.5476,
+              "degrees_of_freedom": 46,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 47,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.988812,
+              "median_abs_wald_z_x": 2.8598,
+              "median_abs_wald_z_y": 4.0714,
+              "median_lfcse_x": 0.351944,
+              "median_lfcse_y": 0.348007,
+              "pearson_r": 0.766943,
+              "q_per_df": 0.5989,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.388094,
+              "slope_se": 0.080688,
+              "spearman_rho": 0.752891,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 4.8098
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.60579,
+              "ci95_upper": 0.769842,
+              "cochran_q": 30.8331,
+              "degrees_of_freedom": 46,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 47,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.011396,
+              "median_abs_wald_z_x": 3.3377,
+              "median_abs_wald_z_y": 2.8598,
+              "median_lfcse_x": 0.347979,
+              "median_lfcse_y": 0.351944,
+              "pearson_r": 0.774444,
+              "q_per_df": 0.6703,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.687816,
+              "slope_se": 0.04185,
+              "spearman_rho": 0.792784,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -7.4596
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.582753,
+              "ci95_upper": 0.735294,
+              "cochran_q": 26.7065,
+              "degrees_of_freedom": 46,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 47,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.011314,
+              "median_abs_wald_z_x": 4.0714,
+              "median_abs_wald_z_y": 2.8598,
+              "median_lfcse_x": 0.348007,
+              "median_lfcse_y": 0.351944,
+              "pearson_r": 0.766943,
+              "q_per_df": 0.5806,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.659024,
+              "slope_se": 0.038914,
+              "spearman_rho": 0.752891,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -8.7624
+            }
+          },
+          "partition_id": "panel:RI11_CONTROL_OLIGO_SIG_LFC1"
+        },
+        "panel:RI11_CORE_3KD_INTERACTION": {
+          "gene_count": 31,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.83485,
+              "ci95_upper": 1.001893,
+              "cochran_q": 24.0151,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.000497,
+              "median_abs_wald_z_x": 5.5094,
+              "median_abs_wald_z_y": 4.8385,
+              "median_lfcse_x": 0.161786,
+              "median_lfcse_y": 0.161867,
+              "pearson_r": 0.97033,
+              "q_per_df": 0.8005,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.918371,
+              "slope_se": 0.042613,
+              "spearman_rho": 0.928226,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": -1.9156
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 1.055204,
+              "ci95_upper": 1.299586,
+              "cochran_q": 20.5911,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.985174,
+              "median_abs_wald_z_x": 4.1902,
+              "median_abs_wald_z_y": 4.8385,
+              "median_lfcse_x": 0.164303,
+              "median_lfcse_y": 0.161867,
+              "pearson_r": 0.978051,
+              "q_per_df": 0.6864,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.177395,
+              "slope_se": 0.062342,
+              "spearman_rho": 0.947177,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 2.8455
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.941352,
+              "ci95_upper": 1.129353,
+              "cochran_q": 24.0988,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.999503,
+              "median_abs_wald_z_x": 4.8385,
+              "median_abs_wald_z_y": 5.5094,
+              "median_lfcse_x": 0.161867,
+              "median_lfcse_y": 0.161786,
+              "pearson_r": 0.97033,
+              "q_per_df": 0.8033,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.035353,
+              "slope_se": 0.047959,
+              "spearman_rho": 0.928226,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 0.7371
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.134011,
+              "ci95_upper": 1.38782,
+              "cochran_q": 16.298,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.984684,
+              "median_abs_wald_z_x": 4.1902,
+              "median_abs_wald_z_y": 5.5094,
+              "median_lfcse_x": 0.164303,
+              "median_lfcse_y": 0.161786,
+              "pearson_r": 0.98336,
+              "q_per_df": 0.5433,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.260915,
+              "slope_se": 0.064747,
+              "spearman_rho": 0.939516,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 4.0297
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.719192,
+              "ci95_upper": 0.886717,
+              "cochran_q": 20.3785,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.01505,
+              "median_abs_wald_z_x": 4.8385,
+              "median_abs_wald_z_y": 4.1902,
+              "median_lfcse_x": 0.161867,
+              "median_lfcse_y": 0.164303,
+              "pearson_r": 0.978051,
+              "q_per_df": 0.6793,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.802955,
+              "slope_se": 0.042736,
+              "spearman_rho": 0.947177,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -4.6108
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.683418,
+              "ci95_upper": 0.837271,
+              "cochran_q": 16.1317,
+              "degrees_of_freedom": 30,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 31,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.015554,
+              "median_abs_wald_z_x": 5.5094,
+              "median_abs_wald_z_y": 4.1902,
+              "median_lfcse_x": 0.161786,
+              "median_lfcse_y": 0.164303,
+              "pearson_r": 0.98336,
+              "q_per_df": 0.5377,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.760344,
+              "slope_se": 0.039248,
+              "spearman_rho": 0.939516,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -6.1061
+            }
+          },
+          "partition_id": "panel:RI11_CORE_3KD_INTERACTION"
+        },
+        "panel:RI11_DELE1_HRI_EXCLUDING_OMA1": {
+          "gene_count": 57,
+          "pairwise_eiv_scaling": {
+            "DELE1_KD__on__HRI_KD": {
+              "ci95_lower": 0.93437,
+              "ci95_upper": 1.099322,
+              "cochran_q": 24.5414,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.026167,
+              "median_abs_wald_z_x": 4.235,
+              "median_abs_wald_z_y": 4.1714,
+              "median_lfcse_x": 0.163071,
+              "median_lfcse_y": 0.167338,
+              "pearson_r": 0.998193,
+              "q_per_df": 0.4382,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 1.016846,
+              "slope_se": 0.042079,
+              "spearman_rho": 0.939785,
+              "x_arm": "HRI_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 0.4003
+            },
+            "DELE1_KD__on__OMA1_KD": {
+              "ci95_lower": 1.472415,
+              "ci95_upper": 1.870587,
+              "cochran_q": 56.6138,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 1.08,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.015677,
+              "median_abs_wald_z_x": 2.453,
+              "median_abs_wald_z_y": 4.1714,
+              "median_lfcse_x": 0.164755,
+              "median_lfcse_y": 0.167338,
+              "pearson_r": 0.990733,
+              "q_per_df": 1.011,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.671501,
+              "slope_se": 0.101575,
+              "spearman_rho": 0.893052,
+              "x_arm": "OMA1_KD",
+              "y_arm": "DELE1_KD",
+              "z_vs_unity": 6.6109
+            },
+            "HRI_KD__on__DELE1_KD": {
+              "ci95_lower": 0.86717,
+              "ci95_upper": 1.020364,
+              "cochran_q": 24.5065,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.9745,
+              "median_abs_wald_z_x": 4.1714,
+              "median_abs_wald_z_y": 4.235,
+              "median_lfcse_x": 0.167338,
+              "median_lfcse_y": 0.163071,
+              "pearson_r": 0.998193,
+              "q_per_df": 0.4376,
+              "same_sign_fraction": 1.0,
+              "scaling_classification": "unit_collinear_1to1",
+              "slope": 0.943767,
+              "slope_se": 0.03908,
+              "spearman_rho": 0.939785,
+              "x_arm": "DELE1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": -1.4389
+            },
+            "HRI_KD__on__OMA1_KD": {
+              "ci95_lower": 1.429363,
+              "ci95_upper": 1.818035,
+              "cochran_q": 49.3503,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.989777,
+              "median_abs_wald_z_x": 2.453,
+              "median_abs_wald_z_y": 4.235,
+              "median_lfcse_x": 0.164755,
+              "median_lfcse_y": 0.163071,
+              "pearson_r": 0.994123,
+              "q_per_df": 0.8813,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "divergent_or_amplified_scaling",
+              "slope": 1.623699,
+              "slope_se": 0.099151,
+              "spearman_rho": 0.926368,
+              "x_arm": "OMA1_KD",
+              "y_arm": "HRI_KD",
+              "z_vs_unity": 6.2904
+            },
+            "OMA1_KD__on__DELE1_KD": {
+              "ci95_lower": 0.432959,
+              "ci95_upper": 0.557,
+              "cochran_q": 51.1659,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 0.984565,
+              "median_abs_wald_z_x": 4.1714,
+              "median_abs_wald_z_y": 2.453,
+              "median_lfcse_x": 0.167338,
+              "median_lfcse_y": 0.164755,
+              "pearson_r": 0.990733,
+              "q_per_df": 0.9137,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.494979,
+              "slope_se": 0.031643,
+              "spearman_rho": 0.893052,
+              "x_arm": "DELE1_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -15.9599
+            },
+            "OMA1_KD__on__HRI_KD": {
+              "ci95_lower": 0.455206,
+              "ci95_upper": 0.585249,
+              "cochran_q": 45.2491,
+              "degrees_of_freedom": 56,
+              "eiv_status": "eiv_york_weighted",
+              "gene_count": 57,
+              "i2_percent": 0.0,
+              "lfcse_available": true,
+              "lfcse_ratio_y_over_x": 1.010328,
+              "median_abs_wald_z_x": 4.235,
+              "median_abs_wald_z_y": 2.453,
+              "median_lfcse_x": 0.163071,
+              "median_lfcse_y": 0.164755,
+              "pearson_r": 0.994123,
+              "q_per_df": 0.808,
+              "same_sign_fraction": 0.982456,
+              "scaling_classification": "homogeneous_partial_attenuation",
+              "slope": 0.520228,
+              "slope_se": 0.033174,
+              "spearman_rho": 0.926368,
+              "x_arm": "HRI_KD",
+              "y_arm": "OMA1_KD",
+              "z_vs_unity": -14.4622
+            }
+          },
+          "partition_id": "panel:RI11_DELE1_HRI_EXCLUDING_OMA1"
+        }
+      },
+      "schema": "medusa.transcriptomics.cross_arm_effect_scaling_audit.v1",
+      "scientific_scope": {
+        "clinical_use_authorized": false,
+        "mechanistic_validation_claimed": false,
+        "parameter_calibration_performed": false,
+        "statistics_computed_by_medusa": false
+      },
+      "shared_universe_gene_count": 12809,
+      "summary": {
+        "heterogeneous_divergence_findings": [],
+        "homogeneous_partial_attenuation_findings": [
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.01505,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "all_arms_shared_significant",
+            "slope": 0.802955,
+            "slope_se": 0.042736,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.015554,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "all_arms_shared_significant",
+            "slope": 0.760344,
+            "slope_se": 0.039248,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 659,
+            "i2_percent": 29.43,
+            "lfcse_ratio_y_over_x": 0.990689,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "baseline_significant_universe",
+            "slope": 0.652749,
+            "slope_se": 0.016792,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 659,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.986737,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "baseline_significant_universe",
+            "slope": 0.846744,
+            "slope_se": 0.0184,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 659,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.004005,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "baseline_significant_universe",
+            "slope": 0.778539,
+            "slope_se": 0.018578,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.984565,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "DELE1_KD+HRI_KD_excluding_OMA1_KD",
+            "slope": 0.494979,
+            "slope_se": 0.031643,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.010328,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "DELE1_KD+HRI_KD_excluding_OMA1_KD",
+            "slope": 0.520228,
+            "slope_se": 0.033174,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 11,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.99857,
+            "pair_key": "DELE1_KD__on__OMA1_KD",
+            "partition_id": "OMA1_KD+HRI_KD_excluding_DELE1_KD",
+            "slope": 0.523894,
+            "slope_se": 0.084796,
+            "x_arm": "OMA1_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 11,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.001881,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "OMA1_KD+HRI_KD_excluding_DELE1_KD",
+            "slope": 0.523661,
+            "slope_se": 0.082874,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 5,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.988744,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "OMA1_KD+DELE1_KD_excluding_HRI_KD",
+            "slope": 0.685868,
+            "slope_se": 0.130829,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 12,
+            "i2_percent": 49.43,
+            "lfcse_ratio_y_over_x": 0.951712,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "panel:ISR_ATF4_EXTENDED_CANDIDATE",
+            "slope": 0.5494,
+            "slope_se": 0.068081,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 12,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.971652,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "panel:ISR_ATF4_EXTENDED_CANDIDATE",
+            "slope": 0.578838,
+            "slope_se": 0.065774,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 30.96,
+            "lfcse_ratio_y_over_x": 0.994538,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "panel:ISR_ATF4_RESPONSE_CANDIDATE",
+            "slope": 0.62764,
+            "slope_se": 0.109974,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.030662,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "panel:ISR_ATF4_RESPONSE_CANDIDATE",
+            "slope": 0.612169,
+            "slope_se": 0.097937,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 8,
+            "i2_percent": 49.42,
+            "lfcse_ratio_y_over_x": 1.001189,
+            "pair_key": "DELE1_KD__on__OMA1_KD",
+            "partition_id": "panel:OXPHOS_NUCLEAR_REFERENCE_SET",
+            "slope": 0.490827,
+            "slope_se": 0.242721,
+            "x_arm": "OMA1_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 8,
+            "i2_percent": 47.62,
+            "lfcse_ratio_y_over_x": 0.998812,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "panel:OXPHOS_NUCLEAR_REFERENCE_SET",
+            "slope": 0.463983,
+            "slope_se": 0.233736,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 47,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.011396,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "panel:RI11_CONTROL_OLIGO_SIG_LFC1",
+            "slope": 0.687816,
+            "slope_se": 0.04185,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 47,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.011314,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "panel:RI11_CONTROL_OLIGO_SIG_LFC1",
+            "slope": 0.659024,
+            "slope_se": 0.038914,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.01505,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "panel:RI11_CORE_3KD_INTERACTION",
+            "slope": 0.802955,
+            "slope_se": 0.042736,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.015554,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "panel:RI11_CORE_3KD_INTERACTION",
+            "slope": 0.760344,
+            "slope_se": 0.039248,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.984565,
+            "pair_key": "OMA1_KD__on__DELE1_KD",
+            "partition_id": "panel:RI11_DELE1_HRI_EXCLUDING_OMA1",
+            "slope": 0.494979,
+            "slope_se": 0.031643,
+            "x_arm": "DELE1_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.010328,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "panel:RI11_DELE1_HRI_EXCLUDING_OMA1",
+            "slope": 0.520228,
+            "slope_se": 0.033174,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          }
+        ],
+        "unit_collinear_1to1_findings": [
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.999503,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "all_arms_shared_significant",
+            "slope": 1.035353,
+            "slope_se": 0.047959,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.000497,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "all_arms_shared_significant",
+            "slope": 0.918371,
+            "slope_se": 0.042613,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 659,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.996011,
+            "pair_key": "HRI_KD__on__OMA1_KD",
+            "partition_id": "baseline_significant_universe",
+            "slope": 1.03244,
+            "slope_se": 0.024254,
+            "x_arm": "OMA1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.9745,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "DELE1_KD+HRI_KD_excluding_OMA1_KD",
+            "slope": 0.943767,
+            "slope_se": 0.03908,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.026167,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "DELE1_KD+HRI_KD_excluding_OMA1_KD",
+            "slope": 1.016846,
+            "slope_se": 0.042079,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 11,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.996695,
+            "pair_key": "HRI_KD__on__OMA1_KD",
+            "partition_id": "OMA1_KD+HRI_KD_excluding_DELE1_KD",
+            "slope": 1.003535,
+            "slope_se": 0.106079,
+            "x_arm": "OMA1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 11,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.003316,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "OMA1_KD+HRI_KD_excluding_DELE1_KD",
+            "slope": 0.957949,
+            "slope_se": 0.101314,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 5,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.003144,
+            "pair_key": "DELE1_KD__on__OMA1_KD",
+            "partition_id": "OMA1_KD+DELE1_KD_excluding_HRI_KD",
+            "slope": 1.148693,
+            "slope_se": 0.192858,
+            "x_arm": "OMA1_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 12,
+            "i2_percent": 42.29,
+            "lfcse_ratio_y_over_x": 0.979478,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:ISR_ATF4_EXTENDED_CANDIDATE",
+            "slope": 0.969717,
+            "slope_se": 0.083983,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 12,
+            "i2_percent": 41.79,
+            "lfcse_ratio_y_over_x": 1.020952,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "panel:ISR_ATF4_EXTENDED_CANDIDATE",
+            "slope": 0.902494,
+            "slope_se": 0.078471,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 32.42,
+            "lfcse_ratio_y_over_x": 0.96495,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:ISR_ATF4_RESPONSE_CANDIDATE",
+            "slope": 1.014589,
+            "slope_se": 0.133996,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 31.04,
+            "lfcse_ratio_y_over_x": 1.036323,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "panel:ISR_ATF4_RESPONSE_CANDIDATE",
+            "slope": 0.853876,
+            "slope_se": 0.113807,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 4,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.34934,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+            "slope": 0.938443,
+            "slope_se": 0.87012,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 40.08,
+            "lfcse_ratio_y_over_x": 1.007676,
+            "pair_key": "DELE1_KD__on__OMA1_KD",
+            "partition_id": "panel:MTUPR_PROTEOSTASIS_CANDIDATE",
+            "slope": 0.893633,
+            "slope_se": 0.214891,
+            "x_arm": "OMA1_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.987263,
+            "pair_key": "HRI_KD__on__OMA1_KD",
+            "partition_id": "panel:MTUPR_PROTEOSTASIS_CANDIDATE",
+            "slope": 0.930886,
+            "slope_se": 0.218412,
+            "x_arm": "OMA1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.979742,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:MTUPR_PROTEOSTASIS_CANDIDATE",
+            "slope": 0.854571,
+            "slope_se": 0.187046,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.012902,
+            "pair_key": "OMA1_KD__on__HRI_KD",
+            "partition_id": "panel:MTUPR_PROTEOSTASIS_CANDIDATE",
+            "slope": 0.903042,
+            "slope_se": 0.212268,
+            "x_arm": "HRI_KD",
+            "y_arm": "OMA1_KD"
+          },
+          {
+            "gene_count": 7,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.020677,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "panel:MTUPR_PROTEOSTASIS_CANDIDATE",
+            "slope": 1.045327,
+            "slope_se": 0.227566,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 8,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.996584,
+            "pair_key": "HRI_KD__on__OMA1_KD",
+            "partition_id": "panel:OXPHOS_NUCLEAR_REFERENCE_SET",
+            "slope": 0.99686,
+            "slope_se": 0.30749,
+            "x_arm": "OMA1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 47,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.000081,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:RI11_CONTROL_OLIGO_SIG_LFC1",
+            "slope": 1.008785,
+            "slope_se": 0.049269,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 47,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.999919,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "panel:RI11_CONTROL_OLIGO_SIG_LFC1",
+            "slope": 0.913839,
+            "slope_se": 0.044761,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.999503,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:RI11_CORE_3KD_INTERACTION",
+            "slope": 1.035353,
+            "slope_se": 0.047959,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 31,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.000497,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "panel:RI11_CORE_3KD_INTERACTION",
+            "slope": 0.918371,
+            "slope_se": 0.042613,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 0.9745,
+            "pair_key": "HRI_KD__on__DELE1_KD",
+            "partition_id": "panel:RI11_DELE1_HRI_EXCLUDING_OMA1",
+            "slope": 0.943767,
+            "slope_se": 0.03908,
+            "x_arm": "DELE1_KD",
+            "y_arm": "HRI_KD"
+          },
+          {
+            "gene_count": 57,
+            "i2_percent": 0.0,
+            "lfcse_ratio_y_over_x": 1.026167,
+            "pair_key": "DELE1_KD__on__HRI_KD",
+            "partition_id": "panel:RI11_DELE1_HRI_EXCLUDING_OMA1",
+            "slope": 1.016846,
+            "slope_se": 0.042079,
+            "x_arm": "HRI_KD",
+            "y_arm": "DELE1_KD"
+          }
+        ]
+      },
+      "thresholds": {
+        "absolute_log2_fold_change_threshold": 0.0,
+        "fdr_threshold": 0.05
+      }
+    }
+  },
+  "transcriptomics_replicate_dispersion": {
+    "audit_digest": "d21c242f1e1bcf3587c3e974f58286a649c7cca5902029f9b179ca2473da6e2c",
+    "audit_digest_valid": true,
+    "audit_id": "TXV-GSE134986-RI11",
+    "deseq2_within_genotype_crosscheck": {
+      "CONTROL": {
+        "expressed_gene_count": 8735,
+        "oligomycin_median_log2_sd": 0.15388,
+        "untreated_median_log2_sd": 0.146268,
+        "untreated_var_ratio_vs_control_untreated": 1.0,
+        "untreated_vs_oligomycin_var_ratio": 0.9035
+      },
+      "DELE1_KD": {
+        "expressed_gene_count": 8808,
+        "oligomycin_median_log2_sd": 0.145426,
+        "untreated_median_log2_sd": 0.23345,
+        "untreated_var_ratio_vs_control_untreated": 2.5474,
+        "untreated_vs_oligomycin_var_ratio": 2.5769
+      },
+      "HRI_KD": {
+        "expressed_gene_count": 9061,
+        "oligomycin_median_log2_sd": 0.14913,
+        "untreated_median_log2_sd": 0.191862,
+        "untreated_var_ratio_vs_control_untreated": 1.7206,
+        "untreated_vs_oligomycin_var_ratio": 1.6552
+      },
+      "OMA1_KD": {
+        "expressed_gene_count": 8860,
+        "oligomycin_median_log2_sd": 0.146401,
+        "untreated_median_log2_sd": 0.161458,
+        "untreated_var_ratio_vs_control_untreated": 1.2185,
+        "untreated_vs_oligomycin_var_ratio": 1.2163
+      }
+    },
+    "report": {
+      "calibration_gate": {
+        "eligible_for_parameter_calibration": false,
+        "reason": "Descriptive replicate-dispersion audit cannot calibrate dynamical parameters or replace external count-model dispersion.",
+        "status": "blocked"
+      },
+      "condition_count": 10,
+      "conditions": {
+        "CONTROL__DOX_0": {
+          "condition": "CONTROL__DOX_0",
+          "df_replicate": 1,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 2,
+          "fraction_genes_exceeding_ref_p90": 0.163772,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.198246,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.221734,
+          "median_variance_ratio_vs_reference": 0.990009,
+          "median_within_condition_sd": 0.142902,
+          "p90_variance_ratio_vs_reference": 1.610214,
+          "p90_within_condition_sd": 0.420489,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.08343,
+              "variance_ratio_vs_reference": 0.608352
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.08343,
+              "variance_ratio_vs_reference": 0.246256
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.059671,
+              "variance_ratio_vs_reference": 0.230388
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.080861,
+              "variance_ratio_vs_reference": 0.13346
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.207893,
+              "variance_ratio_vs_reference": 2.576997
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.131375,
+              "variance_ratio_vs_reference": 0.864086
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.076234,
+              "variance_ratio_vs_reference": 0.800133
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.115194,
+              "variance_ratio_vs_reference": 1.516116
+            }
+          },
+          "sample_count": 2
+        },
+        "CONTROL__DOX_50": {
+          "condition": "CONTROL__DOX_50",
+          "df_replicate": 1,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 2,
+          "fraction_genes_exceeding_ref_p90": 0.103595,
+          "heteroscedasticity_flag": "reduced_dispersion_low_df",
+          "iqr_within_condition_sd": 0.157561,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.176229,
+          "median_variance_ratio_vs_reference": 0.683799,
+          "median_within_condition_sd": 0.118763,
+          "p90_variance_ratio_vs_reference": 1.025612,
+          "p90_within_condition_sd": 0.335586,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.242061,
+              "variance_ratio_vs_reference": 5.121096
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.387687,
+              "variance_ratio_vs_reference": 5.317512
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.005442,
+              "variance_ratio_vs_reference": 0.001916
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.11459,
+              "variance_ratio_vs_reference": 0.268015
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.105308,
+              "variance_ratio_vs_reference": 0.661232
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.191238,
+              "variance_ratio_vs_reference": 1.830959
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.137605,
+              "variance_ratio_vs_reference": 2.606917
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.117324,
+              "variance_ratio_vs_reference": 1.572701
+            }
+          },
+          "sample_count": 2
+        },
+        "CONTROL__OLIGOMYCIN": {
+          "condition": "CONTROL__OLIGOMYCIN",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.10649,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.143128,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.183792,
+          "median_variance_ratio_vs_reference": 1.097525,
+          "median_within_condition_sd": 0.150461,
+          "p90_variance_ratio_vs_reference": 1.043147,
+          "p90_within_condition_sd": 0.338443,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.092485,
+              "variance_ratio_vs_reference": 0.747578
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.105241,
+              "variance_ratio_vs_reference": 0.391843
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.063071,
+              "variance_ratio_vs_reference": 0.257395
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.224978,
+              "variance_ratio_vs_reference": 1.033114
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.128576,
+              "variance_ratio_vs_reference": 0.98572
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.128316,
+              "variance_ratio_vs_reference": 0.824314
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.08051,
+              "variance_ratio_vs_reference": 0.89241
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.077443,
+              "variance_ratio_vs_reference": 0.685226
+            }
+          },
+          "sample_count": 3
+        },
+        "CONTROL__UNTREATED": {
+          "condition": "CONTROL__UNTREATED",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.100091,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.144587,
+          "is_reference": true,
+          "mean_within_condition_sd": 0.183242,
+          "median_variance_ratio_vs_reference": 1.0,
+          "median_within_condition_sd": 0.143621,
+          "p90_variance_ratio_vs_reference": 1.0,
+          "p90_within_condition_sd": 0.33137,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.106965,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.168123,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.124318,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.221343,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.129504,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.14133,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.085225,
+              "variance_ratio_vs_reference": 1.0
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.093554,
+              "variance_ratio_vs_reference": 1.0
+            }
+          },
+          "sample_count": 3
+        },
+        "DELE1_KD__OLIGOMYCIN": {
+          "condition": "DELE1_KD__OLIGOMYCIN",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.097806,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.14077,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.180418,
+          "median_variance_ratio_vs_reference": 1.002748,
+          "median_within_condition_sd": 0.143818,
+          "p90_variance_ratio_vs_reference": 0.984938,
+          "p90_within_condition_sd": 0.328865,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.122869,
+              "variance_ratio_vs_reference": 1.319465
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.132081,
+              "variance_ratio_vs_reference": 0.6172
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.119519,
+              "variance_ratio_vs_reference": 0.924292
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.088216,
+              "variance_ratio_vs_reference": 0.158841
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.119201,
+              "variance_ratio_vs_reference": 0.847221
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.197523,
+              "variance_ratio_vs_reference": 1.95328
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.074823,
+              "variance_ratio_vs_reference": 0.770784
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.092583,
+              "variance_ratio_vs_reference": 0.979339
+            }
+          },
+          "sample_count": 3
+        },
+        "DELE1_KD__UNTREATED": {
+          "condition": "DELE1_KD__UNTREATED",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.368373,
+          "heteroscedasticity_flag": "elevated_dispersion",
+          "iqr_within_condition_sd": 0.261189,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.32864,
+          "median_variance_ratio_vs_reference": 3.284214,
+          "median_within_condition_sd": 0.260276,
+          "p90_variance_ratio_vs_reference": 3.443438,
+          "p90_within_condition_sd": 0.614906,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.483931,
+              "variance_ratio_vs_reference": 20.468166
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.483931,
+              "variance_ratio_vs_reference": 8.285365
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.349648,
+              "variance_ratio_vs_reference": 7.910369
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.345963,
+              "variance_ratio_vs_reference": 2.443021
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.1143,
+              "variance_ratio_vs_reference": 0.778983
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.333994,
+              "variance_ratio_vs_reference": 5.584787
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.234383,
+              "variance_ratio_vs_reference": 7.563362
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.195666,
+              "variance_ratio_vs_reference": 4.374257
+            }
+          },
+          "sample_count": 3
+        },
+        "HRI_KD__OLIGOMYCIN": {
+          "condition": "HRI_KD__OLIGOMYCIN",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.091865,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.139463,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.18121,
+          "median_variance_ratio_vs_reference": 1.035093,
+          "median_within_condition_sd": 0.146119,
+          "p90_variance_ratio_vs_reference": 0.954306,
+          "p90_within_condition_sd": 0.32371,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.149397,
+              "variance_ratio_vs_reference": 1.950735
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.09516,
+              "variance_ratio_vs_reference": 0.32037
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.087038,
+              "variance_ratio_vs_reference": 0.490176
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.142024,
+              "variance_ratio_vs_reference": 0.41171
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.092173,
+              "variance_ratio_vs_reference": 0.50657
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.236919,
+              "variance_ratio_vs_reference": 2.810138
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.073722,
+              "variance_ratio_vs_reference": 0.748256
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.11232,
+              "variance_ratio_vs_reference": 1.441413
+            }
+          },
+          "sample_count": 3
+        },
+        "HRI_KD__UNTREATED": {
+          "condition": "HRI_KD__UNTREATED",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.210542,
+          "heteroscedasticity_flag": "elevated_dispersion",
+          "iqr_within_condition_sd": 0.191754,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.238986,
+          "median_variance_ratio_vs_reference": 1.798081,
+          "median_within_condition_sd": 0.192585,
+          "p90_variance_ratio_vs_reference": 1.756302,
+          "p90_within_condition_sd": 0.439149,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.2292,
+              "variance_ratio_vs_reference": 4.59137
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.235307,
+              "variance_ratio_vs_reference": 1.958921
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.184464,
+              "variance_ratio_vs_reference": 2.201691
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.129924,
+              "variance_ratio_vs_reference": 0.344546
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.133376,
+              "variance_ratio_vs_reference": 1.060694
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.17617,
+              "variance_ratio_vs_reference": 1.553787
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.14222,
+              "variance_ratio_vs_reference": 2.784723
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.133131,
+              "variance_ratio_vs_reference": 2.025009
+            }
+          },
+          "sample_count": 3
+        },
+        "OMA1_KD__OLIGOMYCIN": {
+          "condition": "OMA1_KD__OLIGOMYCIN",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.096283,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.1402,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.181115,
+          "median_variance_ratio_vs_reference": 0.989125,
+          "median_within_condition_sd": 0.142838,
+          "p90_variance_ratio_vs_reference": 0.972771,
+          "p90_within_condition_sd": 0.326827,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.121969,
+              "variance_ratio_vs_reference": 1.300199
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.148228,
+              "variance_ratio_vs_reference": 0.777334
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.184128,
+              "variance_ratio_vs_reference": 2.193686
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.603156,
+              "variance_ratio_vs_reference": 7.425515
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.098059,
+              "variance_ratio_vs_reference": 0.573337
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.196091,
+              "variance_ratio_vs_reference": 1.925058
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.075786,
+              "variance_ratio_vs_reference": 0.790741
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.105499,
+              "variance_ratio_vs_reference": 1.271643
+            }
+          },
+          "sample_count": 3
+        },
+        "OMA1_KD__UNTREATED": {
+          "condition": "OMA1_KD__UNTREATED",
+          "df_replicate": 2,
+          "dispersion_status": "computed",
+          "distinct_biological_replicates": 3,
+          "fraction_genes_exceeding_ref_p90": 0.112584,
+          "heteroscedasticity_flag": "comparable_to_reference",
+          "iqr_within_condition_sd": 0.144929,
+          "is_reference": false,
+          "mean_within_condition_sd": 0.189255,
+          "median_variance_ratio_vs_reference": 1.161123,
+          "median_within_condition_sd": 0.154759,
+          "p90_variance_ratio_vs_reference": 1.081435,
+          "p90_within_condition_sd": 0.344598,
+          "panel_dispersion": {
+            "ISR_ATF4_EXTENDED_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.129676,
+              "variance_ratio_vs_reference": 1.469703
+            },
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "matched_expressed_genes": 2,
+              "median_within_condition_sd": 0.113405,
+              "variance_ratio_vs_reference": 0.454998
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "matched_expressed_genes": 3,
+              "median_within_condition_sd": 0.207098,
+              "variance_ratio_vs_reference": 2.775141
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "matched_expressed_genes": 6,
+              "median_within_condition_sd": 0.137256,
+              "variance_ratio_vs_reference": 0.384527
+            },
+            "OXPHOS_NUCLEAR_REFERENCE_SET": {
+              "matched_expressed_genes": 8,
+              "median_within_condition_sd": 0.157274,
+              "variance_ratio_vs_reference": 1.474857
+            },
+            "RI11_CONTROL_OLIGO_SIG_LFC1": {
+              "matched_expressed_genes": 31,
+              "median_within_condition_sd": 0.197251,
+              "variance_ratio_vs_reference": 1.947906
+            },
+            "RI11_CORE_3KD_INTERACTION": {
+              "matched_expressed_genes": 30,
+              "median_within_condition_sd": 0.087773,
+              "variance_ratio_vs_reference": 1.060672
+            },
+            "RI11_DELE1_HRI_EXCLUDING_OMA1": {
+              "matched_expressed_genes": 54,
+              "median_within_condition_sd": 0.112985,
+              "variance_ratio_vs_reference": 1.458529
+            }
+          },
+          "sample_count": 3
+        }
+      },
+      "data_level": "log2_normalized",
+      "dispersion_scale": "native_log2_normalized",
+      "elevated_dispersion_conditions": [
+        "DELE1_KD__UNTREATED",
+        "HRI_KD__UNTREATED"
+      ],
+      "engine_version": "0.5.0-ri11",
+      "expressed_gene_count": 6564,
+      "heteroscedastic_variance_ratio_threshold": 1.5,
+      "limitations": [
+        "Within-condition replicate standard deviations summarize descriptive variability in the imported matrix.",
+        "Condition-wise heteroscedasticity flags do not refit dispersion parameters or perform differential testing in MEDUSA."
+      ],
+      "max_median_variance_ratio_vs_reference": 3.284214,
+      "max_variance_ratio_condition": "DELE1_KD__UNTREATED",
+      "min_global_mean": 5.0,
+      "reference_condition": "CONTROL__UNTREATED",
+      "schema": "medusa.transcriptomics.replicate_dispersion_audit.v1",
+      "scientific_scope": {
+        "clinical_use_authorized": false,
+        "descriptive_replicate_qc_only": true,
+        "mechanistic_validation_claimed": false,
+        "parameter_calibration_performed": false,
+        "statistics_computed_by_medusa": false
+      },
+      "total_gene_count": 15461
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "study_accession": "GSE134986",
+  "bioproject_accession": "PRJNA557038",
+  "sra_study_accession": "SRP216602",
+  "publication": {
+    "title": "Mitochondrial stress is relayed to the cytosol by an OMA1-DELE1-HRI pathway",
+    "journal": "Nature",
+    "year": 2020,
+    "doi": "10.1038/s41586-020-2078-2",
+    "pmcid": "PMC7147832"
+  },
+  "organism": "Homo sapiens",
+  "cell_model": "HEK293T",
+  "assay": "3'-Tag RNA-seq",
+  "expected_gsm_count": 28,
+  "factorial_sample_count": 24,
+  "separate_dox_sample_count": 4,
+  "factorial_design": {
+    "perturbations": [
+      "control",
+      "DELE1_KD",
+      "HRI_KD",
+      "OMA1_KD"
+    ],
+    "conditions": [
+      "untreated",
+      "oligomycin"
+    ],
+    "biological_replicates_per_cell": 3
+  },
+  "separate_dox_design": {
+    "conditions": [
+      "dox_0",
+      "dox_50"
+    ],
+    "biological_replicates_per_cell": 2
+  },
+  "expected_sample_titles": {
+    "GSM3983149": "WT_untreated_1",
+    "GSM3983150": "WT_untreated_2",
+    "GSM3983151": "WT_untreated_3",
+    "GSM3983152": "WT_oligomycin_1",
+    "GSM3983153": "WT_oligomycin_2",
+    "GSM3983154": "WT_oligomycin_3",
+    "GSM3983155": "DELE1_KD_untreated_1",
+    "GSM3983156": "DELE1_KD_untreated_2",
+    "GSM3983157": "DELE1_KD_untreated_3",
+    "GSM3983158": "DELE1_KD_oligomycin_1",
+    "GSM3983159": "DELE1_KD_oligomycin_2",
+    "GSM3983160": "DELE1_KD_oligomycin_3",
+    "GSM3983161": "HRI_KD_untreated_1",
+    "GSM3983162": "HRI_KD_untreated_2",
+    "GSM3983163": "HRI_KD_untreated_3",
+    "GSM3983164": "HRI_KD_oligomycin_1",
+    "GSM3983165": "HRI_KD_oligomycin_2",
+    "GSM3983166": "HRI_KD_oligomycin_3",
+    "GSM3983167": "OMA1_KD_untreated_1",
+    "GSM3983168": "OMA1_KD_untreated_2",
+    "GSM3983169": "OMA1_KD_untreated_3",
+    "GSM3983170": "OMA1_KD_oligomycin_1",
+    "GSM3983171": "OMA1_KD_oligomycin_2",
+    "GSM3983172": "OMA1_KD_oligomycin_3",
+    "GSM3983173": "WT_DOX_0_1",
+    "GSM3983174": "WT_DOX_0_2",
+    "GSM3983175": "WT_DOX_50_1",
+    "GSM3983176": "WT_DOX_50_2"
+  },
+  "data_sources": {
+    "geo_family_soft": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134986/soft/GSE134986_family.soft.gz",
+    "geo_normalized_matrix_1": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134986/suppl/GSE134986_XG_normalized_counts1.csv.gz",
+    "geo_normalized_matrix_2": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134986/suppl/GSE134986_XG_normalized_counts2.csv.gz",
+    "ena_filereport": "https://www.ebi.ac.uk/ena/portal/api/filereport",
+    "primary_publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147832/"
+  },
+  "data_access_statement": "The publication reports no restrictions on availability of the deposited RNA-seq data. MEDUSA Data Core approval and provenance fields are still required before non-synthetic import.",
+  "control_caveat": "WT is a GEO title label; GSM3983150 is described as a non-targeting control. Preserve per-sample reported perturbation characteristics and do not infer wild-type status from the title alone.",
+  "library_protocol_note": "The article methods state 3′ Tag-seq; a specific commercial kit name is not asserted in this manifest."
+}

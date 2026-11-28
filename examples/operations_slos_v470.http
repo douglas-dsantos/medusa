@@ -1,0 +1,50 @@
+### Read SLO targets (viewer+)
+GET http://127.0.0.1:8000/operations/slo/policy
+Authorization: Bearer {{MEDUSA_VIEWER_TOKEN}}
+
+### Update operational targets (admin only)
+PUT http://127.0.0.1:8000/operations/slo/policy
+Authorization: Bearer {{MEDUSA_ADMIN_TOKEN}}
+Content-Type: application/json
+
+{
+  "window_hours": 24,
+  "promotion_success_target": 0.95,
+  "p95_duration_target_seconds": 300,
+  "backup_max_age_hours": 24,
+  "enabled": true
+}
+
+### Current SLO report
+GET http://127.0.0.1:8000/operations/slo/report
+Authorization: Bearer {{MEDUSA_VIEWER_TOKEN}}
+
+### Prometheus text exposition
+GET http://127.0.0.1:8000/operations/metrics/prometheus
+Authorization: Bearer {{MEDUSA_VIEWER_TOKEN}}
+
+### Create a daily local backup policy (admin only)
+POST http://127.0.0.1:8000/operations/backup-policies
+Authorization: Bearer {{MEDUSA_ADMIN_TOKEN}}
+Content-Type: application/json
+
+{
+  "policy_id": "daily-local",
+  "interval_hours": 24,
+  "retention_count": 14,
+  "backup_dir": "./backups/daily",
+  "enabled": true,
+  "run_immediately": true
+}
+
+### List backup policies
+GET http://127.0.0.1:8000/operations/backup-policies
+Authorization: Bearer {{MEDUSA_CURATOR_TOKEN}}
+
+### Queue current operational alerts (curator+)
+POST http://127.0.0.1:8000/operations/alerts/enqueue
+Authorization: Bearer {{MEDUSA_CURATOR_TOKEN}}
+
+### Inspect queued alerts
+GET http://127.0.0.1:8000/operations/alerts/outbox?status=pending
+Authorization: Bearer {{MEDUSA_CURATOR_TOKEN}}

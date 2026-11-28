@@ -1,0 +1,54 @@
+### List design-specific appraisal profiles
+GET {{baseUrl}}/biological-network/appraisal/profiles?study_design=interventional_experimental
+Authorization: Bearer {{curatorToken}}
+
+### Capture an external RoB 2 result (manual reviewer entry only)
+POST {{baseUrl}}/biological-network/evidence/{{evidenceId}}/appraisals
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "assessment_id": "APPRAISAL-ROB2-EXAMPLE",
+  "profile_code": "randomized_parallel_trial_rob2_capture",
+  "target_result": "Effect estimate for the prespecified outcome at week 12",
+  "framework_version": "2019-08-22",
+  "external_tool_variant": "individually_randomized_parallel",
+  "domains": [
+    {
+      "domain_code": "reviewer_domain_1",
+      "domain_label": "Reviewer-entered external domain 1",
+      "judgement": "low_concern",
+      "external_judgement": "Low risk",
+      "rationale": "Reviewer justification based on the external instrument and source record."
+    },
+    {
+      "domain_code": "reviewer_domain_2",
+      "domain_label": "Reviewer-entered external domain 2",
+      "judgement": "unclear",
+      "external_judgement": "Some information missing",
+      "rationale": "The source report does not provide enough information for a clear judgement."
+    }
+  ],
+  "limitations": ["Example only; not an actual study assessment."]
+}
+
+### Compare independent appraisers
+POST {{baseUrl}}/biological-network/appraisal-comparisons
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "comparison_id": "APPRAISAL-COMPARISON-EXAMPLE",
+  "assessment_ids": ["APPRAISAL-ROB2-EXAMPLE", "APPRAISAL-ROB2-SECOND-REVIEW"]
+}
+
+### Sensitivity scenarios for unknown domains
+POST {{baseUrl}}/biological-network/appraisal-sensitivities
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "sensitivity_id": "APPRAISAL-SENSITIVITY-EXAMPLE",
+  "assessment_id": "APPRAISAL-ROB2-EXAMPLE",
+  "requested_scenarios": ["exclude_unknown", "optimistic_bound", "pessimistic_bound"]
+}

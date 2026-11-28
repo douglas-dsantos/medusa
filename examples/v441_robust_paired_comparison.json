@@ -1,0 +1,9 @@
+{
+  "baseline_method": "pcd_full",
+  "alpha": 0.05,
+  "metrics": ["crps", "interval_width"],
+  "trim_proportion": 0.2,
+  "bootstrap_reps": 2000,
+  "seed": 20261108,
+  "multiplicity_adjustment": true
+}

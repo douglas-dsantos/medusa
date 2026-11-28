@@ -1,0 +1,1790 @@
+[
+  {
+    "elapsed_seconds": 9.16,
+    "label": "boundary_n3",
+    "report": {
+      "benchmark": "joint_nuisance_parametric_bootstrap_confidence_set_inversion_for_tau_squared",
+      "clinical_use_authorized": false,
+      "configuration": {
+        "bootstrap_replicates": 10,
+        "candidate_tau_grid": [
+          0.0,
+          0.2
+        ],
+        "confidence_levels": [
+          90,
+          95
+        ],
+        "effects_per_study": 3,
+        "replications": 10,
+        "seed": 43211,
+        "study_counts": [
+          3
+        ],
+        "true_rho": 0.35,
+        "true_tau_squared_values": [
+          0.0
+        ]
+      },
+      "estimated_model_fit_units": 530,
+      "method_definitions": {
+        "asymptotic_profile_lr": "A two-parameter profile REML likelihood-ratio statistic is evaluated at each candidate tau-squared; rho is profiled as a nuisance parameter. Interior candidates use chi-square(1); the zero-boundary comparator uses the one-component 50:50 mixture reference.",
+        "candidate_specific_bootstrap_lr_test_inversion": "For every candidate tau-squared, rho is estimated under that constrained null; synthetic samples are generated at the constrained fit and each sample is refit under both the constrained null and unrestricted joint model. Accepted candidates form a finite-grid confidence set.",
+        "joint_plugin_percentile_interval": "Parametric samples are generated from the unrestricted joint plug-in fit; both tau-squared and rho are re-estimated in every bootstrap sample, and percentile quantiles of tau-squared form the comparator interval."
+      },
+      "method_version": "1.0.0",
+      "production_pooling_authorized": false,
+      "scenarios": [
+        {
+          "candidate_specific_lr_critical_value_summary": {
+            "0.0": {
+              "90": {
+                "maximum": 3.092315370011473,
+                "median": 1.1536905948030487,
+                "minimum": 0.17891203383463505,
+                "valid_calibrations": 9
+              },
+              "95": {
+                "maximum": 3.092315370011473,
+                "median": 1.1536905948030487,
+                "minimum": 0.17891203383463505,
+                "valid_calibrations": 9
+              }
+            },
+            "0.2": {
+              "90": {
+                "maximum": 8.324775767192161,
+                "median": 3.0159410619009046,
+                "minimum": 1.805287740415368,
+                "valid_calibrations": 10
+              },
+              "95": {
+                "maximum": 8.324775767192161,
+                "median": 3.0159410619009046,
+                "minimum": 1.805287740415368,
+                "valid_calibrations": 10
+              }
+            }
+          },
+          "candidate_tau_grid": [
+            0.0,
+            0.2
+          ],
+          "coverage_by_method_and_confidence_level": {
+            "asymptotic_profile_lr": {
+              "90": {
+                "coverage_monte_carlo_se": 0.0,
+                "coverage_probability": 1.0,
+                "outer_or_method_fit_failures": 0,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 10
+              },
+              "95": {
+                "coverage_monte_carlo_se": 0.0,
+                "coverage_probability": 1.0,
+                "outer_or_method_fit_failures": 0,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 10
+              }
+            },
+            "candidate_specific_bootstrap_lr_test_inversion": {
+              "90": {
+                "coverage_monte_carlo_se": 0.10475656017578484,
+                "coverage_probability": 0.8888888888888888,
+                "outer_or_method_fit_failures": 1,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 9
+              },
+              "95": {
+                "coverage_monte_carlo_se": 0.10475656017578484,
+                "coverage_probability": 0.8888888888888888,
+                "outer_or_method_fit_failures": 1,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 9
+              }
+            },
+            "joint_plugin_percentile_interval": {
+              "90": {
+                "coverage_monte_carlo_se": 0.0,
+                "coverage_probability": 1.0,
+                "outer_or_method_fit_failures": 1,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 9
+              },
+              "95": {
+                "coverage_monte_carlo_se": 0.0,
+                "coverage_probability": 1.0,
+                "outer_or_method_fit_failures": 1,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 9
+              }
+            }
+          },
+          "grid_approximated_confidence_sets": [
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 1
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 1
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 2
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 2
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 3
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 3
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 4
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 4
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.0
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 5
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 5
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 6
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 6
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 7
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 7
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 8
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 8
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 9
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 9
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.0
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "insufficient_valid_bootstrap_replicates",
+                  "valid_replicates": 9
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 10
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.0
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "insufficient_valid_bootstrap_replicates",
+                  "valid_replicates": 9
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 10
+            }
+          ],
+          "inner_candidate_and_bootstrap_fit_failures": 1,
+          "joint_unrestricted_fit_boundary_counts": {
+            "rho_lower": 1,
+            "rho_upper": 0,
+            "tau_zero": 7
+          },
+          "mean_valid_candidate_bootstrap_replications_per_candidate": 9.95,
+          "mean_valid_percentile_bootstrap_replications": 9.9,
+          "outer_fit_failures": 0,
+          "percentile_bootstrap_fit_failures": 1,
+          "requested_outer_replications": 10,
+          "scenario": {
+            "cluster_size_design": "balanced",
+            "effects_per_study": 3,
+            "n_studies": 3,
+            "rho_handling": "jointly_estimated_nuisance_parameter",
+            "standard_error_design": "fixed_heterogeneous",
+            "true_rho": 0.35,
+            "true_tau_squared": 0.0
+          },
+          "status": "synthetic_joint_nuisance_pilot",
+          "valid_outer_replications": 10
+        }
+      ],
+      "schema": "medusa.synthetic-joint-nuisance-bootstrap-intervals.v1",
+      "synthetic_only": true,
+      "uncertainty_and_limitations": [
+        "The inverted bootstrap confidence set is a finite-grid approximation. Reported lower and upper values are accepted grid points; no interpolation or continuous endpoint solver is claimed.",
+        "Candidate-specific bootstrap calibrates using a plug-in estimate of nuisance rho under each candidate. It is not an exact finite-sample nuisance-parameter elimination procedure and does not guarantee nominal coverage.",
+        "The current pilot uses a bounded number of outer replications and inner bootstrap draws. Monte Carlo standard errors quantify outer simulation error only; they do not include uncertainty from finite inner bootstrap calibration.",
+        "The asymptotic 50:50 mixture comparator at tau-squared zero is conditional on usual single variance-component boundary regularity assumptions. Weak identification, covariance-boundary behavior, and very small numbers of studies can invalidate simple reference approximations.",
+        "The percentile interval is a plug-in comparator and can perform poorly near the tau-squared boundary.",
+        "Only normal synthetic outcomes, a fixed heterogeneous standard-error design, a study-level moderator, random study intercept, and compound-symmetric within-study covariance are represented.",
+        "All data are synthetic. No clinical inference, patient-data processing, production evidence pooling, or treatment-related use is supported or authorized."
+      ]
+    }
+  },
+  {
+    "elapsed_seconds": 11.6,
+    "label": "positive_n5",
+    "report": {
+      "benchmark": "joint_nuisance_parametric_bootstrap_confidence_set_inversion_for_tau_squared",
+      "clinical_use_authorized": false,
+      "configuration": {
+        "bootstrap_replicates": 10,
+        "candidate_tau_grid": [
+          0.0,
+          0.2
+        ],
+        "confidence_levels": [
+          90,
+          95
+        ],
+        "effects_per_study": 3,
+        "replications": 10,
+        "seed": 43212,
+        "study_counts": [
+          5
+        ],
+        "true_rho": 0.35,
+        "true_tau_squared_values": [
+          0.2
+        ]
+      },
+      "estimated_model_fit_units": 530,
+      "method_definitions": {
+        "asymptotic_profile_lr": "A two-parameter profile REML likelihood-ratio statistic is evaluated at each candidate tau-squared; rho is profiled as a nuisance parameter. Interior candidates use chi-square(1); the zero-boundary comparator uses the one-component 50:50 mixture reference.",
+        "candidate_specific_bootstrap_lr_test_inversion": "For every candidate tau-squared, rho is estimated under that constrained null; synthetic samples are generated at the constrained fit and each sample is refit under both the constrained null and unrestricted joint model. Accepted candidates form a finite-grid confidence set.",
+        "joint_plugin_percentile_interval": "Parametric samples are generated from the unrestricted joint plug-in fit; both tau-squared and rho are re-estimated in every bootstrap sample, and percentile quantiles of tau-squared form the comparator interval."
+      },
+      "method_version": "1.0.0",
+      "production_pooling_authorized": false,
+      "scenarios": [
+        {
+          "candidate_specific_lr_critical_value_summary": {
+            "0.0": {
+              "90": {
+                "maximum": 6.5156494393431075,
+                "median": 1.6544906764367457,
+                "minimum": 0.4840354469420802,
+                "valid_calibrations": 10
+              },
+              "95": {
+                "maximum": 6.5156494393431075,
+                "median": 1.6544906764367457,
+                "minimum": 0.4840354469420802,
+                "valid_calibrations": 10
+              }
+            },
+            "0.2": {
+              "90": {
+                "maximum": 4.906430230437664,
+                "median": 3.787069770813341,
+                "minimum": 2.924172668715663,
+                "valid_calibrations": 10
+              },
+              "95": {
+                "maximum": 4.906430230437664,
+                "median": 3.787069770813341,
+                "minimum": 2.924172668715663,
+                "valid_calibrations": 10
+              }
+            }
+          },
+          "candidate_tau_grid": [
+            0.0,
+            0.2
+          ],
+          "coverage_by_method_and_confidence_level": {
+            "asymptotic_profile_lr": {
+              "90": {
+                "coverage_monte_carlo_se": 0.09486832980505137,
+                "coverage_probability": 0.9,
+                "outer_or_method_fit_failures": 0,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 10
+              },
+              "95": {
+                "coverage_monte_carlo_se": 0.0,
+                "coverage_probability": 1.0,
+                "outer_or_method_fit_failures": 0,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 10
+              }
+            },
+            "candidate_specific_bootstrap_lr_test_inversion": {
+              "90": {
+                "coverage_monte_carlo_se": 0.09486832980505137,
+                "coverage_probability": 0.9,
+                "outer_or_method_fit_failures": 0,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 10
+              },
+              "95": {
+                "coverage_monte_carlo_se": 0.09486832980505137,
+                "coverage_probability": 0.9,
+                "outer_or_method_fit_failures": 0,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 10
+              }
+            },
+            "joint_plugin_percentile_interval": {
+              "90": {
+                "coverage_monte_carlo_se": 0.16563466499998442,
+                "coverage_probability": 0.5555555555555556,
+                "outer_or_method_fit_failures": 1,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 9
+              },
+              "95": {
+                "coverage_monte_carlo_se": 0.16563466499998442,
+                "coverage_probability": 0.5555555555555556,
+                "outer_or_method_fit_failures": 1,
+                "requested_outer_replications": 10,
+                "valid_outer_replications": 9
+              }
+            }
+          },
+          "grid_approximated_confidence_sets": [
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 1
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 1
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 2
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 2
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 3
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 3
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.0
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.0
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 4
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.0
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 4
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 5
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 5
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 6
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 2,
+                  "lower_grid_value": 0.0,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 6
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 7
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 7
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 8
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 8
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 9
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 9
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 90,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 10
+            },
+            {
+              "asymptotic_profile_lr_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "bootstrap_candidate_validity": [
+                {
+                  "candidate_tau_squared": 0.0,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                },
+                {
+                  "candidate_tau_squared": 0.2,
+                  "requested_replicates": 10,
+                  "status": "calibrated",
+                  "valid_replicates": 10
+                }
+              ],
+              "bootstrap_lr_inverted_set": [
+                {
+                  "candidate_count": 1,
+                  "lower_grid_value": 0.2,
+                  "upper_grid_value": 0.2
+                }
+              ],
+              "confidence_level": 95,
+              "grid": [
+                0.0,
+                0.2
+              ],
+              "grid_resolution_warning": "Finite candidate grid; endpoints are reported as accepted grid values without interpolation. Candidates without a valid bootstrap calibration are omitted, not interpreted as rejected.",
+              "outer_replication": 10
+            }
+          ],
+          "inner_candidate_and_bootstrap_fit_failures": 0,
+          "joint_unrestricted_fit_boundary_counts": {
+            "rho_lower": 1,
+            "rho_upper": 0,
+            "tau_zero": 1
+          },
+          "mean_valid_candidate_bootstrap_replications_per_candidate": 10.0,
+          "mean_valid_percentile_bootstrap_replications": 9.9,
+          "outer_fit_failures": 0,
+          "percentile_bootstrap_fit_failures": 1,
+          "requested_outer_replications": 10,
+          "scenario": {
+            "cluster_size_design": "balanced",
+            "effects_per_study": 3,
+            "n_studies": 5,
+            "rho_handling": "jointly_estimated_nuisance_parameter",
+            "standard_error_design": "fixed_heterogeneous",
+            "true_rho": 0.35,
+            "true_tau_squared": 0.2
+          },
+          "status": "synthetic_joint_nuisance_pilot",
+          "valid_outer_replications": 10
+        }
+      ],
+      "schema": "medusa.synthetic-joint-nuisance-bootstrap-intervals.v1",
+      "synthetic_only": true,
+      "uncertainty_and_limitations": [
+        "The inverted bootstrap confidence set is a finite-grid approximation. Reported lower and upper values are accepted grid points; no interpolation or continuous endpoint solver is claimed.",
+        "Candidate-specific bootstrap calibrates using a plug-in estimate of nuisance rho under each candidate. It is not an exact finite-sample nuisance-parameter elimination procedure and does not guarantee nominal coverage.",
+        "The current pilot uses a bounded number of outer replications and inner bootstrap draws. Monte Carlo standard errors quantify outer simulation error only; they do not include uncertainty from finite inner bootstrap calibration.",
+        "The asymptotic 50:50 mixture comparator at tau-squared zero is conditional on usual single variance-component boundary regularity assumptions. Weak identification, covariance-boundary behavior, and very small numbers of studies can invalidate simple reference approximations.",
+        "The percentile interval is a plug-in comparator and can perform poorly near the tau-squared boundary.",
+        "Only normal synthetic outcomes, a fixed heterogeneous standard-error design, a study-level moderator, random study intercept, and compound-symmetric within-study covariance are represented.",
+        "All data are synthetic. No clinical inference, patient-data processing, production evidence pooling, or treatment-related use is supported or authorized."
+      ]
+    }
+  }
+]

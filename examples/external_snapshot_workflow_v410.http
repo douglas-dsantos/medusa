@@ -1,0 +1,43 @@
+### 1. Authenticate first and set the Bearer token for your environment.
+
+### 2. Fetch a source record (example HGNC query).
+POST http://127.0.0.1:8000/external-references/lookups
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "source_catalog": "hgnc",
+  "query_type": "symbol",
+  "query_value": "TP53",
+  "force_refresh": true
+}
+
+### 3. Create the V4.0.0 staging bridge using the returned fetch_id.
+POST http://127.0.0.1:8000/external-references/staging-bridges
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "bridge_id": "BRIDGE-TP53-001",
+  "fetch_id": "{{fetch_id}}",
+  "import_id": "IMPORT-TP53-001",
+  "notes": "Research curation only; source terms require independent review."
+}
+
+### 4. Orchestrate digest-bound mapping drafts.
+POST http://127.0.0.1:8000/external-references/staging-bridges/BRIDGE-TP53-001/workflow-runs
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "workflow_id": "WFLOW-TP53-001"
+}
+
+### 5. Inspect the immutable workflow report and mapping proposals.
+GET http://127.0.0.1:8000/external-references/workflow-runs/WFLOW-TP53-001
+Authorization: Bearer {{token}}
+
+GET http://127.0.0.1:8000/biological-network/imports/IMPORT-TP53-001/mappings
+Authorization: Bearer {{token}}
+
+### 6. An independent curator must review mappings and source terms before any promotion.

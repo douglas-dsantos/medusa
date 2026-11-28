@@ -1,0 +1,30 @@
+### Create a synthetic dependence-aware inference benchmark
+POST http://127.0.0.1:8000/biological-network/evidence-synthesis/dependence-inference-benchmarks
+Content-Type: application/json
+Authorization: Bearer <CURATOR_TOKEN>
+
+{
+  "benchmark_id": "DEP-INF-DEMO-001",
+  "configuration": {
+    "number_of_studies": 12,
+    "replications": 1000,
+    "effects_per_study": 3,
+    "cluster_size_design": "unbalanced",
+    "true_mean": 0.0,
+    "true_tau_squared": 0.25,
+    "true_within_cluster_correlation": 0.60,
+    "working_within_cluster_correlation": 0.10,
+    "working_tau_squared": 0.25,
+    "study_effect_distribution": "normal",
+    "sampling_distribution": "student_t",
+    "sampling_t_df": 5,
+    "within_study_se_design": "heterogeneous",
+    "min_within_study_se": 0.20,
+    "max_within_study_se": 0.90,
+    "seed": 20261107
+  }
+}
+
+### Retrieve an immutable result
+GET http://127.0.0.1:8000/biological-network/evidence-synthesis/dependence-inference-benchmarks/DEP-INF-DEMO-001
+Authorization: Bearer <VIEWER_TOKEN>

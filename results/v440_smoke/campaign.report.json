@@ -1,0 +1,1022 @@
+{
+  "schema": "medusa.v439.predictive-precision-report.v1",
+  "application_version": "4.40.0",
+  "method_version": "1.1.0",
+  "status": "maximum_replications_reached_without_precision",
+  "configuration": {
+    "study_counts": [
+      3
+    ],
+    "sample_size_designs": [
+      "balanced_50"
+    ],
+    "true_tau_squared_values": [
+      0.2
+    ],
+    "random_effect_distributions": [
+      "normal"
+    ],
+    "true_mu": 0.0,
+    "population_variance": 10.0,
+    "outer_replications": 10,
+    "replications_per_batch": 1,
+    "pcd_predictive_draws": 1000,
+    "classical_predictive_draws": 1000,
+    "nagashima_bootstrap_draws": 1000,
+    "nagashima_grid_size": 25,
+    "confidence_levels": [
+      95
+    ],
+    "seed": 20261108,
+    "score_target_draws": 64,
+    "rank_pit_ensemble_size": 20,
+    "scenario_count": 1,
+    "total_requested_outer_datasets": 10,
+    "estimated_draw_units_per_dataset": 16440,
+    "estimated_draw_units_per_batch": 16440,
+    "estimated_draw_units_total": 164400,
+    "published_design_coverage": {
+      "study_count_grid": [
+        3,
+        4,
+        5,
+        7,
+        10,
+        15,
+        20,
+        30,
+        100
+      ],
+      "sample_size_designs": [
+        "balanced_30",
+        "balanced_50",
+        "balanced_100",
+        "balanced_200",
+        "balanced_500",
+        "balanced_1000",
+        "balanced_2000",
+        "mixed_50_100_500"
+      ],
+      "true_tau_squared_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "random_effect_distributions": [
+        "normal",
+        "skew_normal_0_5",
+        "skew_normal_0_75",
+        "skew_normal_0_99",
+        "bimodal",
+        "uniform"
+      ],
+      "note": "The six published DGP families are parameterized from the authors' public Base_parameters.R: normal, skew-normal at skewness 0.50/0.75/0.99, EnvStats-style equal-weight bimodal mixture, and uniform. The MEDUSA two-arm generator follows Sim_Cont_Many.R. A campaign is an exact factorial reproduction only when all published K, N, tau-squared and distribution levels plus method-specific outer/bootstrap budgets are matched; the included 72-scenario template is a subset."
+    }
+  },
+  "configuration_sha256": "91fde3f3cb0d85549d45ac85bba49c958daa64dad6c135b232134dbd4b6e858b",
+  "precision_configuration": {
+    "minimum_replications": 10,
+    "target_half_width": 0.25,
+    "familywise_alpha": 0.05,
+    "max_batches_per_invocation": 1,
+    "max_invocations_per_call": 1,
+    "stopping_metric": "mean_conditional_coverage_by_scenario_method_confidence_level",
+    "stopping_bound": "two-sided empirical-Bernstein fixed-look bounds with alpha spending over every n and Bonferroni over all endpoints",
+    "assumption": "independent outer replications within each fixed scenario; each conditional coverage value is bounded in [0,1]",
+    "continuous_metrics_stop_rule": false
+  },
+  "precision_configuration_sha256": "4abc3edadcb32509fb1e9a3881505b2e6b91c4ba64d4076cb265b364888d3dad",
+  "familywise_endpoint_count": null,
+  "campaign_context": null,
+  "checkpoint_file": "campaign.checkpoint.json",
+  "checkpoint_path": "/mnt/data/work_v440/MEDUSA_V4_39_0/results/v440_smoke/campaign.checkpoint.json",
+  "checkpoint_sha256": "0ad3e6397ab810b46793e168ebef9ca0e1bef43b0ed95e8ec7fd6bb93afc9a83",
+  "underlying_campaign_status": "complete",
+  "completed_outer_datasets": 10,
+  "maximum_outer_datasets": 10,
+  "precision_assessment": {
+    "schema": "medusa.v439.precision-assessment.v1",
+    "status": "precision_not_yet_reached",
+    "precision_reached": false,
+    "precision_configuration": {
+      "minimum_replications": 10,
+      "target_half_width": 0.25,
+      "familywise_alpha": 0.05,
+      "max_batches_per_invocation": 1,
+      "max_invocations_per_call": 1,
+      "stopping_metric": "mean_conditional_coverage_by_scenario_method_confidence_level",
+      "stopping_bound": "two-sided empirical-Bernstein fixed-look bounds with alpha spending over every n and Bonferroni over all endpoints",
+      "assumption": "independent outer replications within each fixed scenario; each conditional coverage value is bounded in [0,1]",
+      "continuous_metrics_stop_rule": false
+    },
+    "familywise_endpoint_count": 10,
+    "actual_endpoint_count": 10,
+    "endpoints_met": 0,
+    "endpoints_not_met": 10,
+    "endpoints": [
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "nagashima_parametric_bootstrap",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.8824183767448531,
+        "sample_variance": 0.08467502035975034,
+        "mcse": 0.09201903083588217,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.8824183767448531,
+        "uncapped_empirical_bernstein_radius": 3.5028036339619235,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "pcd_full",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.8819568434419864,
+        "sample_variance": 0.04120959385005349,
+        "mcse": 0.06419469904131765,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.8819568434419864,
+        "uncapped_empirical_bernstein_radius": 3.367705214995233,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "pcd_fixed",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.8167763183399922,
+        "sample_variance": 0.05925032098915411,
+        "mcse": 0.07697423009628229,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.8167763183399922,
+        "uncapped_empirical_bernstein_radius": 3.4297550228184246,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "hts_dl_t_k_minus_2",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 1.0,
+        "sample_variance": 0.0,
+        "mcse": 0.0,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 1.0,
+        "uncapped_empirical_bernstein_radius": 3.0560139078847164,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "hts_reml_t_k_minus_2",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 1.0,
+        "sample_variance": 0.0,
+        "mcse": 0.0,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 1.0,
+        "uncapped_empirical_bernstein_radius": 3.0560139078847164,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "hts_hksj_reml_t_k_minus_2",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.9224584748865304,
+        "sample_variance": 0.05968443527600767,
+        "mcse": 0.0772557022335618,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.9224584748865304,
+        "uncapped_empirical_bernstein_radius": 3.431121684235863,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "hts_dl_t_k_minus_1",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.9993065513481966,
+        "sample_variance": 1.7261398094838904e-06,
+        "mcse": 0.00041546838742362703,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.9993065513481966,
+        "uncapped_empirical_bernstein_radius": 3.0580311754577885,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "hts_hksj_reml_t_k_minus_1",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.7923934953360398,
+        "sample_variance": 0.12440914363394498,
+        "mcse": 0.11153884688033357,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.7923934953360398,
+        "uncapped_empirical_bernstein_radius": 3.597580259887624,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "hts_dl_z",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.8532724189021887,
+        "sample_variance": 0.04138225523474531,
+        "mcse": 0.06432904105825402,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.8532724189021887,
+        "uncapped_empirical_bernstein_radius": 3.368357499988918,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      },
+      {
+        "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+        "method": "wang_lee_ensemble",
+        "confidence_level": 95,
+        "n": 10,
+        "mean": 0.4085355631977077,
+        "sample_variance": 0.16642228689889865,
+        "mcse": 0.12900476227601004,
+        "lower": 0.0,
+        "upper": 1.0,
+        "half_width": 0.5914644368022923,
+        "uncapped_empirical_bernstein_radius": 3.68238436491281,
+        "look_alpha_joint": 3.039635509270133e-05,
+        "log_term": 11.787482216126763,
+        "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+        "minimum_replications_met": true,
+        "target_half_width_met": false,
+        "scenario_failure_gate_met": true,
+        "coverage_accounting_gate_met": true,
+        "scenario_completed_replications": 10,
+        "scenario_valid_replications": 10,
+        "scenario_failures": 0,
+        "precision_met": false,
+        "target_half_width": 0.25
+      }
+    ],
+    "descriptive_metrics_by_scenario": {
+      "k3_balanced_50_tau2_0.2_normal": {
+        "conditional_coverage": {
+          "nagashima_parametric_bootstrap": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "nagashima_parametric_bootstrap",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.8824183767448531,
+              "sample_variance": 0.08467502035975034,
+              "mcse": 0.09201903083588217,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.8824183767448531,
+              "uncapped_empirical_bernstein_radius": 3.5028036339619235,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "pcd_full": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "pcd_full",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.8819568434419864,
+              "sample_variance": 0.04120959385005349,
+              "mcse": 0.06419469904131765,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.8819568434419864,
+              "uncapped_empirical_bernstein_radius": 3.367705214995233,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "pcd_fixed": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "pcd_fixed",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.8167763183399922,
+              "sample_variance": 0.05925032098915411,
+              "mcse": 0.07697423009628229,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.8167763183399922,
+              "uncapped_empirical_bernstein_radius": 3.4297550228184246,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "hts_dl_t_k_minus_2": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "hts_dl_t_k_minus_2",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 1.0,
+              "sample_variance": 0.0,
+              "mcse": 0.0,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 1.0,
+              "uncapped_empirical_bernstein_radius": 3.0560139078847164,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "hts_reml_t_k_minus_2": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "hts_reml_t_k_minus_2",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 1.0,
+              "sample_variance": 0.0,
+              "mcse": 0.0,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 1.0,
+              "uncapped_empirical_bernstein_radius": 3.0560139078847164,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "hts_hksj_reml_t_k_minus_2",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.9224584748865304,
+              "sample_variance": 0.05968443527600767,
+              "mcse": 0.0772557022335618,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.9224584748865304,
+              "uncapped_empirical_bernstein_radius": 3.431121684235863,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "hts_dl_t_k_minus_1": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "hts_dl_t_k_minus_1",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.9993065513481966,
+              "sample_variance": 1.7261398094838904e-06,
+              "mcse": 0.00041546838742362703,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.9993065513481966,
+              "uncapped_empirical_bernstein_radius": 3.0580311754577885,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "hts_hksj_reml_t_k_minus_1",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.7923934953360398,
+              "sample_variance": 0.12440914363394498,
+              "mcse": 0.11153884688033357,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.7923934953360398,
+              "uncapped_empirical_bernstein_radius": 3.597580259887624,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "hts_dl_z": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "hts_dl_z",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.8532724189021887,
+              "sample_variance": 0.04138225523474531,
+              "mcse": 0.06432904105825402,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.8532724189021887,
+              "uncapped_empirical_bernstein_radius": 3.368357499988918,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          },
+          "wang_lee_ensemble": {
+            "95": {
+              "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+              "method": "wang_lee_ensemble",
+              "confidence_level": 95,
+              "n": 10,
+              "mean": 0.4085355631977077,
+              "sample_variance": 0.16642228689889865,
+              "mcse": 0.12900476227601004,
+              "lower": 0.0,
+              "upper": 1.0,
+              "half_width": 0.5914644368022923,
+              "uncapped_empirical_bernstein_radius": 3.68238436491281,
+              "look_alpha_joint": 3.039635509270133e-05,
+              "log_term": 11.787482216126763,
+              "bound": "Maurer-Pontil empirical Bernstein, two-sided; union-bound alpha spending over n and endpoints",
+              "minimum_replications_met": true,
+              "target_half_width_met": false,
+              "scenario_failure_gate_met": true,
+              "coverage_accounting_gate_met": true,
+              "scenario_completed_replications": 10,
+              "scenario_valid_replications": 10,
+              "scenario_failures": 0,
+              "precision_met": false,
+              "target_half_width": 0.25
+            }
+          }
+        },
+        "interval_width": {
+          "nagashima_parametric_bootstrap": {
+            "95": {
+              "n": 10,
+              "mean": 9.189592947426558,
+              "sample_sd": 5.789814830677646,
+              "outer_mcse": 1.8309002095563485,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "pcd_full": {
+            "95": {
+              "n": 10,
+              "mean": 8.336863506351323,
+              "sample_sd": 5.027614860914003,
+              "outer_mcse": 1.5898714158598903,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "pcd_fixed": {
+            "95": {
+              "n": 10,
+              "mean": 3.5413683231538022,
+              "sample_sd": 2.0762101346027317,
+              "outer_mcse": 0.6565552926469402,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "hts_dl_t_k_minus_2": {
+            "95": {
+              "n": 10,
+              "mean": 23.43535458568634,
+              "sample_sd": 12.964160438086461,
+              "outer_mcse": 4.099627493619952,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "hts_reml_t_k_minus_2": {
+            "95": {
+              "n": 10,
+              "mean": 23.346522157709142,
+              "sample_sd": 12.535450459117929,
+              "outer_mcse": 3.9640574947016076,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "95": {
+              "n": 10,
+              "mean": 20.082251150200342,
+              "sample_sd": 15.834536315896138,
+              "outer_mcse": 5.007320045088327,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "hts_dl_t_k_minus_1": {
+            "95": {
+              "n": 10,
+              "mean": 7.935823046646959,
+              "sample_sd": 4.390003266595859,
+              "outer_mcse": 1.3882409258022295,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "95": {
+              "n": 10,
+              "mean": 6.800374661437833,
+              "sample_sd": 5.361987494970802,
+              "outer_mcse": 1.6956093269448378,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "hts_dl_z": {
+            "95": {
+              "n": 10,
+              "mean": 3.614962288629009,
+              "sample_sd": 1.9997542992604214,
+              "outer_mcse": 0.6323778346376902,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          },
+          "wang_lee_ensemble": {
+            "95": {
+              "n": 10,
+              "mean": 0.9566201504370984,
+              "sample_sd": 1.0407600913462534,
+              "outer_mcse": 0.32911723864590586,
+              "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule"
+            }
+          }
+        },
+        "crps": {
+          "nagashima_parametric_bootstrap": {
+            "n": 10,
+            "mean": 0.6126779229311503,
+            "sample_sd": 0.20547280574781773,
+            "outer_mcse": 0.0649762063388441,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.02547681923409296,
+            "inner_mcse_n": 10
+          },
+          "pcd_full": {
+            "n": 10,
+            "mean": 0.5535237346587117,
+            "sample_sd": 0.1941051098345808,
+            "outer_mcse": 0.06138142525544244,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.026479116147590354,
+            "inner_mcse_n": 10
+          },
+          "pcd_fixed": {
+            "n": 10,
+            "mean": 0.520960478092948,
+            "sample_sd": 0.22599085502733074,
+            "outer_mcse": 0.07146458322552789,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.029097252572133626,
+            "inner_mcse_n": 10
+          },
+          "hts_dl_t_k_minus_2": {
+            "n": 10,
+            "mean": 0.6277954147838583,
+            "sample_sd": 0.19411039491268933,
+            "outer_mcse": 0.06138309654388593,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.021225609332755094,
+            "inner_mcse_n": 10
+          },
+          "hts_reml_t_k_minus_2": {
+            "n": 10,
+            "mean": 0.6414089078210339,
+            "sample_sd": 0.1990765260046384,
+            "outer_mcse": 0.06295352508483974,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.021501911604738605,
+            "inner_mcse_n": 10
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "n": 10,
+            "mean": 0.6693701621822317,
+            "sample_sd": 0.22963232723474805,
+            "outer_mcse": 0.07261611784669186,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.026062143704018197,
+            "inner_mcse_n": 10
+          },
+          "hts_dl_t_k_minus_1": {
+            "n": 10,
+            "mean": 0.5466807988906273,
+            "sample_sd": 0.1912145691640409,
+            "outer_mcse": 0.06046735603661679,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.024811157704707255,
+            "inner_mcse_n": 10
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "n": 10,
+            "mean": 0.5876099663369083,
+            "sample_sd": 0.2378788849286791,
+            "outer_mcse": 0.07522390836357264,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.02832482728594222,
+            "inner_mcse_n": 10
+          },
+          "hts_dl_z": {
+            "n": 10,
+            "mean": 0.5108011082417578,
+            "sample_sd": 0.21520434795548463,
+            "outer_mcse": 0.06805359019107317,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.02828117979062449,
+            "inner_mcse_n": 10
+          },
+          "wang_lee_ensemble": {
+            "n": 10,
+            "mean": 0.6049855704897085,
+            "sample_sd": 0.3132378783851657,
+            "outer_mcse": 0.09905451451359491,
+            "uncertainty_note": "conventional outer-replication MCSE; descriptive fixed-look quantity, not used by the sequential stopping rule",
+            "mean_inner_monte_carlo_error": 0.03585737841636883,
+            "inner_mcse_n": 10
+          }
+        },
+        "paired_crps_vs_pcd_full": {
+          "nagashima_parametric_bootstrap": {
+            "n": 10,
+            "mean_difference": 0.059154188272438415,
+            "sample_sd": 0.04683032594973459,
+            "outer_mcse": 0.014809049356924923,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "pcd_full": {
+            "n": 10,
+            "mean_difference": 0.0,
+            "sample_sd": 0.0,
+            "outer_mcse": 0.0,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "pcd_fixed": {
+            "n": 10,
+            "mean_difference": -0.03256325656576387,
+            "sample_sd": 0.05489711729692741,
+            "outer_mcse": 0.017359992763571665,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "hts_dl_t_k_minus_2": {
+            "n": 10,
+            "mean_difference": 0.07427168012514652,
+            "sample_sd": 0.12922338773547082,
+            "outer_mcse": 0.04086402322071559,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "hts_reml_t_k_minus_2": {
+            "n": 10,
+            "mean_difference": 0.08788517316232207,
+            "sample_sd": 0.12147917922726358,
+            "outer_mcse": 0.038415089464596625,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "n": 10,
+            "mean_difference": 0.11584642752351984,
+            "sample_sd": 0.11643858530955256,
+            "outer_mcse": 0.03682111371060081,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "hts_dl_t_k_minus_1": {
+            "n": 10,
+            "mean_difference": -0.00684293576808454,
+            "sample_sd": 0.051400384134239974,
+            "outer_mcse": 0.016254228647178025,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "n": 10,
+            "mean_difference": 0.034086231678196535,
+            "sample_sd": 0.06349491349972715,
+            "outer_mcse": 0.02007885464945108,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "hts_dl_z": {
+            "n": 10,
+            "mean_difference": -0.04272262641695401,
+            "sample_sd": 0.05917005098804652,
+            "outer_mcse": 0.018711213039052346,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          },
+          "wang_lee_ensemble": {
+            "n": 10,
+            "mean_difference": 0.051461835830996706,
+            "sample_sd": 0.17527330972460325,
+            "outer_mcse": 0.0554262871765886,
+            "reference_method": "pcd_full",
+            "interpretation": "paired descriptive difference; positive means worse CRPS than PCD-full; no multiplicity-adjusted inferential claim"
+          }
+        }
+      }
+    },
+    "interpretation": "Precision gate applies only to mean conditional coverage in [0,1]. CRPS, interval width and paired CRPS differences have descriptive outer MCSEs only and do not determine stopping. Any scenario fit failure or inconsistency between completed, valid and failed outer replications blocks precision promotion for that scenario.",
+    "statistical_guarantee": "Assuming independent outer replications within each scenario, the two-sided empirical-Bernstein bounds are valid at each n; allocating alpha proportional to 1/n^2, across both tails and all declared endpoints gives a simultaneous familywise guarantee over every look and endpoint. This is conservative and does not validate the predictive methods themselves.",
+    "synthetic_only": true,
+    "clinical_use_authorized": false,
+    "production_pooling_authorized": false
+  },
+  "performance": {
+    "invocations_total": 1,
+    "batches_run_this_invocation": 10,
+    "batch_history": [
+      {
+        "batch_number": 1,
+        "wall_seconds": 0.04641809700001431,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 21.543321778135187,
+        "checkpoint_flushes_total": 1,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 2,
+        "wall_seconds": 0.043525146999968456,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 22.975223955032817,
+        "checkpoint_flushes_total": 2,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 3,
+        "wall_seconds": 0.04400448499995946,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 22.724956331176728,
+        "checkpoint_flushes_total": 3,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 4,
+        "wall_seconds": 0.04156864599997334,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 24.05659303891306,
+        "checkpoint_flushes_total": 4,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 5,
+        "wall_seconds": 0.046537450999949215,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 21.48806989882388,
+        "checkpoint_flushes_total": 5,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 6,
+        "wall_seconds": 0.041865000000029795,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 23.88630120624121,
+        "checkpoint_flushes_total": 6,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 7,
+        "wall_seconds": 0.04672872800006189,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 21.400111725674954,
+        "checkpoint_flushes_total": 7,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 8,
+        "wall_seconds": 0.044537182999988545,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 22.45314886665053,
+        "checkpoint_flushes_total": 8,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 9,
+        "wall_seconds": 0.042050888000062514,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 23.780710647501984,
+        "checkpoint_flushes_total": 9,
+        "campaign_status": "in_progress"
+      },
+      {
+        "batch_number": 10,
+        "wall_seconds": 0.046035119000066516,
+        "completed_outer_datasets_delta": 1,
+        "datasets_per_second": 21.722546215174443,
+        "checkpoint_flushes_total": 10,
+        "campaign_status": "complete"
+      }
+    ],
+    "total_recorded_wall_seconds": 0.44327074400007405,
+    "datasets_in_recorded_batches": 10,
+    "aggregate_datasets_per_second": 22.559575914620545,
+    "python_version": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "logical_cpu_count": 3,
+    "peak_rss_mb": null,
+    "resource_note": "peak RSS is not collected in this portable release; wall time and throughput are recorded per batch"
+  },
+  "reproducibility": {
+    "scenario_seeds": "inherited from V4.37 deterministic scenario/replication seed derivation",
+    "outer_replication_order": "scenario and replication indices are deterministic; one writer per checkpoint required",
+    "checkpoint_flush": "inherited V4.37 atomic JSON checkpoint after each scenario batch"
+  },
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

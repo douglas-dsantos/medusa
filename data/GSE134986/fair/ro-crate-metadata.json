@@ -1,0 +1,1229 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "creator": {
+        "@id": "#medusa-platform"
+      },
+      "datePublished": "2026-11-14T00:00:00+00:00",
+      "description": "FAIR RO-Crate 1.1 + W3C PROV-O package covering GSE134986 metadata, reference manifests, Salmon quantification provenance, DESeq2 analysis modes (historical-strict, modern-reanalysis), and RI5-RI15 attenuation/design reports. Cell-line HEK293T data only; does not authorize MQC/mtUPR calibration or clinical use.",
+      "hasPart": [
+        {
+          "@id": "analysis/historical-strict/ANALYSIS_BOUNDARIES.txt"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_baseline_DELE1_KD_vs_control.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_baseline_HRI_KD_vs_control.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_baseline_OMA1_KD_vs_control.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_interaction_DELE1_KD.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_interaction_HRI_KD.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_interaction_OMA1_KD.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_oligomycin_effect_DELE1_KD.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_oligomycin_effect_HRI_KD.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_oligomycin_effect_OMA1_KD.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/factorial_results_names.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/replication_run_summary.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/runner_environment.json"
+        },
+        {
+          "@id": "analysis/historical-strict/sessionInfo.txt"
+        },
+        {
+          "@id": "analysis/historical-strict/software_versions.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_1_dox50_vs_dox0.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_1_dox50_vs_dox0_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_2_control_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_5_oma1_kd_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_6_dele1_kd_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_7_hri_kd_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/historical-strict/supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/ANALYSIS_BOUNDARIES.txt"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_baseline_DELE1_KD_vs_control.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_baseline_HRI_KD_vs_control.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_baseline_OMA1_KD_vs_control.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_interaction_DELE1_KD.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_interaction_HRI_KD.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_interaction_OMA1_KD.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_oligomycin_effect_DELE1_KD.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_oligomycin_effect_HRI_KD.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_oligomycin_effect_OMA1_KD.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/factorial_results_names.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/replication_run_summary.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/runner_environment.json"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/sessionInfo.txt"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/software_versions.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_1_dox50_vs_dox0.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_1_dox50_vs_dox0_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_2_control_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_5_oma1_kd_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_6_dele1_kd_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_7_hri_kd_oligomycin_vs_untreated.csv"
+        },
+        {
+          "@id": "analysis/modern-reanalysis/supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv"
+        },
+        {
+          "@id": "api_bundles/api_bundle_manifest.json"
+        },
+        {
+          "@id": "metadata/reconciliation_report.json"
+        },
+        {
+          "@id": "metadata/runs_manifest.tsv"
+        },
+        {
+          "@id": "metadata/sample_manifest.csv"
+        },
+        {
+          "@id": "processed/combined_matrix_manifest.json"
+        },
+        {
+          "@id": "processed/processed_file_manifest.json"
+        },
+        {
+          "@id": "published_reference/1556365_SuppTable1.csv"
+        },
+        {
+          "@id": "published_reference/1556365_SuppTable2.csv"
+        },
+        {
+          "@id": "published_reference/1556365_SuppTable5.csv"
+        },
+        {
+          "@id": "published_reference/1556365_SuppTable6.csv"
+        },
+        {
+          "@id": "published_reference/1556365_SuppTable7.csv"
+        },
+        {
+          "@id": "published_reference/comparison_report.json"
+        },
+        {
+          "@id": "published_reference/comparison_report_modern.json"
+        },
+        {
+          "@id": "published_reference/supplementary_manifest.json"
+        },
+        {
+          "@id": "quant/salmon/quant_manifest.json"
+        },
+        {
+          "@id": "reference/ensembl_97/reference_manifest.json"
+        },
+        {
+          "@id": "reference/ensembl_97/salmon_index_version.json"
+        },
+        {
+          "@id": "reports/deseq2_attenuation_summary_historical-strict.json"
+        },
+        {
+          "@id": "reports/deseq2_attenuation_summary_modern-reanalysis.json"
+        },
+        {
+          "@id": "reports/empirical_ri10_basal_epistasis_and_budget.json"
+        },
+        {
+          "@id": "reports/empirical_ri11_heteroscedasticity_and_model_selection.json"
+        },
+        {
+          "@id": "reports/empirical_ri12_heteroscedasticity_and_washout.json"
+        },
+        {
+          "@id": "reports/empirical_ri13_correlated_eiv_and_gls_washout.json"
+        },
+        {
+          "@id": "reports/empirical_ri14_bifurcation_and_robust_gls.json"
+        },
+        {
+          "@id": "reports/empirical_ri15_vif_and_mc_verification.json"
+        },
+        {
+          "@id": "reports/empirical_ri6_audit_summary.json"
+        },
+        {
+          "@id": "reports/empirical_ri7_concordance_and_identifiability.json"
+        },
+        {
+          "@id": "reports/empirical_ri8_pathway_core_and_practical_identifiability.json"
+        },
+        {
+          "@id": "reports/empirical_ri9_specificity_and_design.json"
+        },
+        {
+          "@id": "reports/mode_comparison_historical-strict_vs_modern-reanalysis.json"
+        },
+        {
+          "@id": "reports/research_dossier.json"
+        },
+        {
+          "@id": "reports/ri10_basal_stress_panels.gmt"
+        },
+        {
+          "@id": "reports/ri11_scaling_panels.gmt"
+        },
+        {
+          "@id": "reports/ri12_orthogonal_strata_panels.gmt"
+        },
+        {
+          "@id": "reports/ri13_orthogonal_strata_panels.gmt"
+        },
+        {
+          "@id": "reports/ri14_orthogonal_strata_panels.gmt"
+        },
+        {
+          "@id": "reports/ri15_orthogonal_strata_panels.gmt"
+        },
+        {
+          "@id": "reports/ri9_specificity_panels.gmt"
+        },
+        {
+          "@id": "prov_o.jsonld"
+        },
+        {
+          "@id": "prov_o.ttl"
+        }
+      ],
+      "license": {
+        "@id": "https://spdx.org/licenses/CC-BY-4.0"
+      },
+      "medusaAccessCondition": "public_authorized_with_gated_raw_and_pmc_pow",
+      "medusaAlembicHead": "0044_multiomics_bioinformatics_registry",
+      "medusaBioProject": "PRJNA557038",
+      "medusaCalibrationGateStatus": "blocked",
+      "medusaClinicalUseAuthorized": false,
+      "medusaCoreVersion": "4.63.0",
+      "medusaEpistemologicalCategories": [
+        "observed",
+        "derived",
+        "estimated"
+      ],
+      "medusaIntegrationRelease": "4.104.0-RI15",
+      "medusaModesIncluded": [
+        "historical-strict",
+        "modern-reanalysis"
+      ],
+      "medusaProvDigest": "b7da1f4faa5e3a8b7a08b7a681c3cfd5d12eab731f30bf13b7dcf3056a5b0457",
+      "medusaSraStudy": "SRP216602",
+      "medusaStudy": "GSE134986",
+      "name": "MEDUSA GSE134986 Reproducibility & Interpretive Attenuation RO-Crate"
+    },
+    {
+      "@id": "#medusa-platform",
+      "@type": "SoftwareApplication",
+      "description": "Modular research platform for evidence synthesis, bioinformatics, and exploratory modeling. Clinical use is not authorized.",
+      "name": "MEDUSA Research Platform",
+      "softwareVersion": "4.63.0 (4.104.0-RI15)"
+    },
+    {
+      "@id": "analysis/historical-strict/ANALYSIS_BOUNDARIES.txt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 283,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ANALYSIS_BOUNDARIES.txt",
+      "sha256": "e3ba834a4f2af9e40a18ea578b79379361d4bed45b84f13f22357a782db8446d"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_baseline_DELE1_KD_vs_control.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2436270,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_baseline_DELE1_KD_vs_control.csv",
+      "sha256": "a67740a7c70aa69fa26c77f9acad9b2ef148267647c9aa946d74dcba52f9031b"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_baseline_HRI_KD_vs_control.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2577675,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_baseline_HRI_KD_vs_control.csv",
+      "sha256": "d3986dfa9c342a4613075b62ca16482fb7a7976accfcb62ae6ed96d811139ff8"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_baseline_OMA1_KD_vs_control.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2364809,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_baseline_OMA1_KD_vs_control.csv",
+      "sha256": "19490b99b3427c60ae164fb82dfbab97aa7f391556b9a4995d4b3db0d1d0373e"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_interaction_DELE1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2319045,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_interaction_DELE1_KD.csv",
+      "sha256": "1f0262a0d57786c8643b0b003661ecce2e2c8db33fcb871ddf4c144d8c3eb9ef"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_interaction_HRI_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2338377,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_interaction_HRI_KD.csv",
+      "sha256": "a2508dcbd5e4b2230284cb156d338957c29808332d603ecb81558f8dd9afd869"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_interaction_OMA1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2267564,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_interaction_OMA1_KD.csv",
+      "sha256": "c2ffe2c994244021583842277edf392755dfeb86ac6777f18a7ac87332878b83"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_oligomycin_effect_DELE1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2443048,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_oligomycin_effect_DELE1_KD.csv",
+      "sha256": "17230912f63ac6c510cbd2ad25f7bbf2b6633afc6d02c769ef1d5a42a494a06f"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_oligomycin_effect_HRI_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2298029,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_oligomycin_effect_HRI_KD.csv",
+      "sha256": "69916bb5a55c73f17fe44c3ea016f18e7cf8b2af325ebb360413ce3de9d1c65e"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_oligomycin_effect_OMA1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2407251,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_oligomycin_effect_OMA1_KD.csv",
+      "sha256": "5cae37d8c24ed518a8829768856a278cfede45e8f1cbb49db3c3506ca3c901ac"
+    },
+    {
+      "@id": "analysis/historical-strict/factorial_results_names.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 290,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_results_names.csv",
+      "sha256": "56ea0e658f7ca34f46141d0cc754d252f41602ad29eeea6f7e029ea1fad55530"
+    },
+    {
+      "@id": "analysis/historical-strict/replication_run_summary.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 416,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "replication_run_summary.csv",
+      "sha256": "0391bbc95b54545e6168121d62f43603f6e35e604f435f98eef4679e078d6e6a"
+    },
+    {
+      "@id": "analysis/historical-strict/runner_environment.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 398,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "runner_environment.json",
+      "sha256": "1ae92c9f2153c79585f9ae734c8851d2aaa24e45eab3aab15237ce65c11f5a2c"
+    },
+    {
+      "@id": "analysis/historical-strict/sessionInfo.txt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2719,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "sessionInfo.txt",
+      "sha256": "2c214c6d1998ff49ec545b9028acf6ad7b241dbfa1c96a69b028a662b046cc2e"
+    },
+    {
+      "@id": "analysis/historical-strict/software_versions.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 49,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "software_versions.csv",
+      "sha256": "87c8e35d3713c487b8ae7b3b7c18107f0c4ea0bdc8eb1e29faf4001ae49dfbc0"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_1_dox50_vs_dox0.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1590787,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_1_dox50_vs_dox0.csv",
+      "sha256": "2b094eb1b94b7da2a08e9135445bfce8f2df2cc2f2cc58713bb64ca04fb41da9"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_1_dox50_vs_dox0_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1022707,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_1_dox50_vs_dox0_normalized_counts.csv",
+      "sha256": "f4a717d417d6ba5a8806ed921bfc26bc78a57dbd099a6b470ae9b11af37a9e07"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_2_control_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2016481,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_2_control_oligomycin_vs_untreated.csv",
+      "sha256": "1ef0c2e8a8bf3084d07f500c4dcfdec8f9b3806a1b134aea1ea6a683bd5cd2ec"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1563824,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "2b45fbf7b70af0dde98bf5a34183971828fb2a787db84b84be637d47db8fa032"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_5_oma1_kd_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1935290,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_5_oma1_kd_oligomycin_vs_untreated.csv",
+      "sha256": "e1caccd461d776d7dbf392ad34c1e5d17477474d4bd3bf431628fe8d46ec653b"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1581932,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "748bef5399ac2393ac3174e029f88414ab82cae458c91af1257f33f556b941a3"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_6_dele1_kd_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2049899,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_6_dele1_kd_oligomycin_vs_untreated.csv",
+      "sha256": "c2e6e0c41dc4fcd33846cc34447bd96ae75dacb2bdc0e489e181eb35d99f56cf"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1583918,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "ef0f33cb1d0d139eed87f021be022a1e7613cca56500bf726b3881a4be7c1c81"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_7_hri_kd_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1964201,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_7_hri_kd_oligomycin_vs_untreated.csv",
+      "sha256": "a4ea4f83b7df5aef48fa1972a9e3a379dd638ffca58d3e48743b2bb447cb079c"
+    },
+    {
+      "@id": "analysis/historical-strict/supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1596219,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "40fc2d90d8e69189a23ddfc05fe78c1ff677d54a3145fcf662b44e4a567e6b88"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/ANALYSIS_BOUNDARIES.txt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 283,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ANALYSIS_BOUNDARIES.txt",
+      "sha256": "e3ba834a4f2af9e40a18ea578b79379361d4bed45b84f13f22357a782db8446d"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_baseline_DELE1_KD_vs_control.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2436519,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_baseline_DELE1_KD_vs_control.csv",
+      "sha256": "3632c0c7c1baca739df30bef5c84270bc347bd95e28710f25cd0b71d3e4c9881"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_baseline_HRI_KD_vs_control.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2577472,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_baseline_HRI_KD_vs_control.csv",
+      "sha256": "927d4e1b40a64b9254a87b966eea01596a92441d54b8784d3c9e8e560a743e80"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_baseline_OMA1_KD_vs_control.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2365148,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_baseline_OMA1_KD_vs_control.csv",
+      "sha256": "c8474e8e0d0e4f4041f4bbd373f574eae115010cc318d9b9adb30aff3b6829ec"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_interaction_DELE1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2318893,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_interaction_DELE1_KD.csv",
+      "sha256": "d39a47c145fad7a9b9547d79519e6c33b8125a66061d9a52317ef1dfb89521f7"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_interaction_HRI_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2338675,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_interaction_HRI_KD.csv",
+      "sha256": "3af93dde94a30a9c2cbb6e141cf6a4ac78d5e1e512883db74cff80ad9cd8903b"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_interaction_OMA1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2267636,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_interaction_OMA1_KD.csv",
+      "sha256": "5c77ef438fd820f15830b86ce7594a06c2fb4cab79cd391bbbc877b16196e957"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_oligomycin_effect_DELE1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2443017,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_oligomycin_effect_DELE1_KD.csv",
+      "sha256": "ebb6bf52f01f76bb817749cbf24b8e250b6a006ff129dbbce860515986fe20a0"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_oligomycin_effect_HRI_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2297854,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_oligomycin_effect_HRI_KD.csv",
+      "sha256": "922988585ff0ecd5c4e1c1285f454ef293697761d5d052ed79159d4fd32b5e67"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_oligomycin_effect_OMA1_KD.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2407511,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_oligomycin_effect_OMA1_KD.csv",
+      "sha256": "3c45e3ce01fae6c149206afc85e556d34d563be6de5a5ab19ace1bd8e1374a08"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/factorial_results_names.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 290,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "factorial_results_names.csv",
+      "sha256": "56ea0e658f7ca34f46141d0cc754d252f41602ad29eeea6f7e029ea1fad55530"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/replication_run_summary.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 416,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "replication_run_summary.csv",
+      "sha256": "b0146fec79aa663fe959a626e9a859a3c5036ef83fc470cb98131793dc6f99c1"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/runner_environment.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 385,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "runner_environment.json",
+      "sha256": "889e5d9de671b0a1c56ce84f39fdd884a992bcaf49a6d39b07dc47d689177c37"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/sessionInfo.txt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1817,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "sessionInfo.txt",
+      "sha256": "195dd3a6d12c2ef49e095894c535dc3c2d78c97e9183827f925dab0755339935"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/software_versions.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 50,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "software_versions.csv",
+      "sha256": "11de23fbfba82ef3304109bcbab233ebfa01b367e8bea45d70a500626d3e0293"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_1_dox50_vs_dox0.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1590813,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_1_dox50_vs_dox0.csv",
+      "sha256": "91127422632b691b82838608ffb7284e017ff11fe821771215ce7bc43e5156c3"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_1_dox50_vs_dox0_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1022707,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_1_dox50_vs_dox0_normalized_counts.csv",
+      "sha256": "f4a717d417d6ba5a8806ed921bfc26bc78a57dbd099a6b470ae9b11af37a9e07"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_2_control_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2016626,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_2_control_oligomycin_vs_untreated.csv",
+      "sha256": "faaf38b33cb9194a01e2963ccb44d8a4a09fd67195e347522a1b613f30accd46"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1563824,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "2b45fbf7b70af0dde98bf5a34183971828fb2a787db84b84be637d47db8fa032"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_5_oma1_kd_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1935357,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_5_oma1_kd_oligomycin_vs_untreated.csv",
+      "sha256": "3bdb6088bd7085b811c42684a06b0e9e52e9cadad72794bb9f67baf970f2f6ea"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1581932,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "748bef5399ac2393ac3174e029f88414ab82cae458c91af1257f33f556b941a3"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_6_dele1_kd_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2049715,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_6_dele1_kd_oligomycin_vs_untreated.csv",
+      "sha256": "b8f40b4b226b52d0d44243243b3fec303fc134e3a3af4a7e54d8a316b0c4637b"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1583918,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "ef0f33cb1d0d139eed87f021be022a1e7613cca56500bf726b3881a4be7c1c81"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_7_hri_kd_oligomycin_vs_untreated.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1964432,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_7_hri_kd_oligomycin_vs_untreated.csv",
+      "sha256": "1d68bb2d09ac66f61d1670e4dfbe46302e8445783f0e76a6ec1b47440c3cd4e5"
+    },
+    {
+      "@id": "analysis/modern-reanalysis/supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1596219,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "estimated",
+      "name": "supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv",
+      "sha256": "40fc2d90d8e69189a23ddfc05fe78c1ff677d54a3145fcf662b44e4a567e6b88"
+    },
+    {
+      "@id": "api_bundles/api_bundle_manifest.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 5969,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "api_bundle_manifest.json",
+      "sha256": "3179ee88aa725a5223715e64f92c504bae19b7ed45ce66d0067d1e14e54f133e"
+    },
+    {
+      "@id": "metadata/reconciliation_report.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1302,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "observed",
+      "name": "reconciliation_report.json",
+      "sha256": "ad35de738ab54c0a146ef577be69ebd603db7f3b54d61758bb0532004e9bf1e4"
+    },
+    {
+      "@id": "metadata/runs_manifest.tsv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 8078,
+      "encodingFormat": "text/tab-separated-values",
+      "epistemologicalStatus": "observed",
+      "name": "runs_manifest.tsv",
+      "sha256": "fbbd3800a495001155e16c9dbe031b84d1f553a80f9597ec38124b1f5aaa1a00"
+    },
+    {
+      "@id": "metadata/sample_manifest.csv",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 6466,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "observed",
+      "name": "sample_manifest.csv",
+      "sha256": "501a2385963c060ce26b8658b4c5fb4d68aed3c4c02f1b359c8e6428652be639"
+    },
+    {
+      "@id": "processed/combined_matrix_manifest.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 909,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "derived",
+      "name": "combined_matrix_manifest.json",
+      "sha256": "816f2d644040580ad31b507f157dd4e81674d61c6027889197e300c1d706ab73"
+    },
+    {
+      "@id": "processed/processed_file_manifest.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 917,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "derived",
+      "name": "processed_file_manifest.json",
+      "sha256": "f28c0853d192f1a4a9ba8362c8d9360e481ab85c7eca6b9a2ec639b8d859c5eb"
+    },
+    {
+      "@id": "published_reference/1556365_SuppTable1.csv",
+      "@type": "File",
+      "accessCondition": "verified_published_csv",
+      "contentSize": 1196732,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "observed",
+      "name": "1556365_SuppTable1.csv",
+      "sha256": "763333f3f8a56216d7d8411a0b2b4795b574d69fc516ce69c97a7dd3e24f00fa"
+    },
+    {
+      "@id": "published_reference/1556365_SuppTable2.csv",
+      "@type": "File",
+      "accessCondition": "verified_published_csv",
+      "contentSize": 1404112,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "observed",
+      "name": "1556365_SuppTable2.csv",
+      "sha256": "72e2b1651db77b412e861e1ab21180b6285ee431684ba79f3fd4f91e43cb962e"
+    },
+    {
+      "@id": "published_reference/1556365_SuppTable5.csv",
+      "@type": "File",
+      "accessCondition": "verified_published_csv",
+      "contentSize": 1937486,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "observed",
+      "name": "1556365_SuppTable5.csv",
+      "sha256": "d5258eff9a56d3321fbb0e81a054574408224280dee92c24ce264a1695fb14e0"
+    },
+    {
+      "@id": "published_reference/1556365_SuppTable6.csv",
+      "@type": "File",
+      "accessCondition": "verified_published_csv",
+      "contentSize": 1928186,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "observed",
+      "name": "1556365_SuppTable6.csv",
+      "sha256": "e05e23efbb84df3f1991342fe48c955a23446bbd6556e36b13460dabf630bee5"
+    },
+    {
+      "@id": "published_reference/1556365_SuppTable7.csv",
+      "@type": "File",
+      "accessCondition": "verified_published_csv",
+      "contentSize": 1874472,
+      "encodingFormat": "text/csv",
+      "epistemologicalStatus": "observed",
+      "name": "1556365_SuppTable7.csv",
+      "sha256": "eac7cd6f57c938df3d28f84b859a98d6895d63857aaf349b1e77a6e3d54b2c4d"
+    },
+    {
+      "@id": "published_reference/comparison_report.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 5093,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "comparison_report.json",
+      "sha256": "08dfc6dac75f3162fc4fbd5fed7eedc9de027b75cd2beaf3c95fddf05859e636"
+    },
+    {
+      "@id": "published_reference/comparison_report_modern.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 5091,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "comparison_report_modern.json",
+      "sha256": "1b09c2fada702968b5cfa0714eb0ac2c4fa08b41aa147328a00302f24ca78990"
+    },
+    {
+      "@id": "published_reference/supplementary_manifest.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1821,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "supplementary_manifest.json",
+      "sha256": "e290d82953df26f6d14623c2377e0bf4ff730297b1958068392926031ac08d49"
+    },
+    {
+      "@id": "quant/salmon/quant_manifest.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 34617,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "derived",
+      "name": "quant_manifest.json",
+      "sha256": "b10386b4be3f595ddc2d0c098e062a63ca4bb36c40a00bc0633d76e4ce8ac8d8"
+    },
+    {
+      "@id": "reference/ensembl_97/reference_manifest.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1447,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "observed",
+      "name": "reference_manifest.json",
+      "sha256": "b946358f9b9588bb0b25f2da9d7236e15d36e0b9da0b4f804d1498e9bb4f95d0"
+    },
+    {
+      "@id": "reference/ensembl_97/salmon_index_version.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 2342,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "observed",
+      "name": "salmon_index_version.json",
+      "sha256": "81a1756e61b9a569276e1f8668bb1de0ecbb1289546adec8b9a5b851da8c6e3f"
+    },
+    {
+      "@id": "reports/deseq2_attenuation_summary_historical-strict.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 49021,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "deseq2_attenuation_summary_historical-strict.json",
+      "sha256": "6d45ba927f31037b3e541394680979dff928f3efa0abe7a064fa2cf8f2167942"
+    },
+    {
+      "@id": "reports/deseq2_attenuation_summary_modern-reanalysis.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 51193,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "deseq2_attenuation_summary_modern-reanalysis.json",
+      "sha256": "cba0668e2491d61df581567a81e0ad0cce7524558574b75e2983172ab65f8c4d"
+    },
+    {
+      "@id": "reports/empirical_ri10_basal_epistasis_and_budget.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 117911,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri10_basal_epistasis_and_budget.json",
+      "sha256": "d36133a06c56cf1669508b257c4e163278a940d5cd2efa80d23cc306c26587d7"
+    },
+    {
+      "@id": "reports/empirical_ri11_heteroscedasticity_and_model_selection.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 171041,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri11_heteroscedasticity_and_model_selection.json",
+      "sha256": "4bde8922c560ebad9b69d5bf7396798a2883c701146d2b3148eb6914744581c0"
+    },
+    {
+      "@id": "reports/empirical_ri12_heteroscedasticity_and_washout.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 320242,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri12_heteroscedasticity_and_washout.json",
+      "sha256": "1b27fd682f573fa5448484a07783f7ddbebf509aa736864c6d2e09aa551557f0"
+    },
+    {
+      "@id": "reports/empirical_ri13_correlated_eiv_and_gls_washout.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 512283,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri13_correlated_eiv_and_gls_washout.json",
+      "sha256": "5f3f1dea75a467e6517c3963b3f2997d20a5ac85f7214712ab6dbcf16eea9e22"
+    },
+    {
+      "@id": "reports/empirical_ri14_bifurcation_and_robust_gls.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1325820,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri14_bifurcation_and_robust_gls.json",
+      "sha256": "c35a59a28ea9a251e5389a9c766f143c9a69e49b1e4c960f40808d0623130b71"
+    },
+    {
+      "@id": "reports/empirical_ri15_vif_and_mc_verification.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 300496,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri15_vif_and_mc_verification.json",
+      "sha256": "c5a824850fdffb3a97502377188527eddfa8de0393b3b224fb0c3ad504e0a878"
+    },
+    {
+      "@id": "reports/empirical_ri6_audit_summary.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 16724,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri6_audit_summary.json",
+      "sha256": "2c38170a2990d633d12bdbc22c042dabd0adb6dad79b9563b7890e9e0f81649b"
+    },
+    {
+      "@id": "reports/empirical_ri7_concordance_and_identifiability.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 55157,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri7_concordance_and_identifiability.json",
+      "sha256": "176c58d0ab714a7e028e3187224476b433616af4505aab4820da566c900cda70"
+    },
+    {
+      "@id": "reports/empirical_ri8_pathway_core_and_practical_identifiability.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 77634,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri8_pathway_core_and_practical_identifiability.json",
+      "sha256": "c5ef044b8687f51cb887ee8ab36820fd47681d0242d6c70945287cc30b3ab702"
+    },
+    {
+      "@id": "reports/empirical_ri9_specificity_and_design.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 118471,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "empirical_ri9_specificity_and_design.json",
+      "sha256": "5ae4b3b99acd2143e005229793293487b774bef92db77907ff7e43fb9712145d"
+    },
+    {
+      "@id": "reports/mode_comparison_historical-strict_vs_modern-reanalysis.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 10040,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "mode_comparison_historical-strict_vs_modern-reanalysis.json",
+      "sha256": "029e820a5880397b6359e984e4db5cc8353ce9c916999ae4bce65501cf940558"
+    },
+    {
+      "@id": "reports/research_dossier.json",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 7350,
+      "encodingFormat": "application/json",
+      "epistemologicalStatus": "estimated",
+      "name": "research_dossier.json",
+      "sha256": "6539b29321f5152aeeeb11bb5fad20b8196a7c2aadb511e98ad7bb5b420a1a0b"
+    },
+    {
+      "@id": "reports/ri10_basal_stress_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 6054,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri10_basal_stress_panels.gmt",
+      "sha256": "e10a34e88312255ac784ce2bdc3baedfb1e6721b520bd0ec354453acfc4133e6"
+    },
+    {
+      "@id": "reports/ri11_scaling_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 1806,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri11_scaling_panels.gmt",
+      "sha256": "88d93cf0e52081e900e51322e1e184c6f25ead7ec28b6ef82c75bdc3d7486bc6"
+    },
+    {
+      "@id": "reports/ri12_orthogonal_strata_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 9132,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri12_orthogonal_strata_panels.gmt",
+      "sha256": "543ff7006402c6bff8afba93106d26d32da2968bdf5a3fad77c31116ba3c8410"
+    },
+    {
+      "@id": "reports/ri13_orthogonal_strata_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 9132,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri13_orthogonal_strata_panels.gmt",
+      "sha256": "543ff7006402c6bff8afba93106d26d32da2968bdf5a3fad77c31116ba3c8410"
+    },
+    {
+      "@id": "reports/ri14_orthogonal_strata_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 4779,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri14_orthogonal_strata_panels.gmt",
+      "sha256": "785af57e090fb072472ff089b8cf043496d4e0d9d513a17c52d159253cbcc496"
+    },
+    {
+      "@id": "reports/ri15_orthogonal_strata_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 4779,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri15_orthogonal_strata_panels.gmt",
+      "sha256": "785af57e090fb072472ff089b8cf043496d4e0d9d513a17c52d159253cbcc496"
+    },
+    {
+      "@id": "reports/ri9_specificity_panels.gmt",
+      "@type": "File",
+      "accessCondition": "public_authorized",
+      "contentSize": 3689,
+      "encodingFormat": "text/plain",
+      "epistemologicalStatus": "estimated",
+      "name": "ri9_specificity_panels.gmt",
+      "sha256": "39d73e32ab15436c066773b4275c0846abf97b8651098f8d834fa740ffa7a943"
+    },
+    {
+      "@id": "prov_o.jsonld",
+      "@type": "File",
+      "about": {
+        "@id": "./"
+      },
+      "contentSize": 53586,
+      "encodingFormat": "application/ld+json",
+      "epistemologicalStatus": "derived",
+      "name": "W3C PROV-O JSON-LD Provenance Graph",
+      "sha256": "b7da1f4faa5e3a8b7a08b7a681c3cfd5d12eab731f30bf13b7dcf3056a5b0457"
+    },
+    {
+      "@id": "prov_o.ttl",
+      "@type": "File",
+      "about": {
+        "@id": "./"
+      },
+      "contentSize": 44463,
+      "encodingFormat": "text/turtle",
+      "epistemologicalStatus": "derived",
+      "name": "W3C PROV-O Turtle Provenance Graph"
+    }
+  ]
+}

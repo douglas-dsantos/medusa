@@ -1,0 +1,27 @@
+{
+  "plan_id": "MEDUSA-RI4-GSE134986-AP-v1",
+  "workflow_release": "4.93.0-RI4",
+  "study_accession": "GSE134986",
+  "publication_doi": "10.1038/s41586-020-2078-2",
+  "status": "predeclared",
+  "primary_contrasts": [
+    {"supplementary_table": 1, "contrast_id": "control_dox50_vs_dox0", "stratum": "control", "numerator": "dox_50", "denominator": "dox_0", "n_numerator": 2, "n_denominator": 2, "role": "paper_linked_reproduction"},
+    {"supplementary_table": 2, "contrast_id": "control_oligomycin_vs_untreated", "stratum": "control", "numerator": "oligomycin", "denominator": "untreated", "n_numerator": 3, "n_denominator": 3, "role": "paper_linked_reproduction"},
+    {"supplementary_table": 5, "contrast_id": "oma1_kd_oligomycin_vs_untreated", "stratum": "OMA1_KD", "numerator": "oligomycin", "denominator": "untreated", "n_numerator": 3, "n_denominator": 3, "role": "paper_linked_reproduction"},
+    {"supplementary_table": 6, "contrast_id": "dele1_kd_oligomycin_vs_untreated", "stratum": "DELE1_KD", "numerator": "oligomycin", "denominator": "untreated", "n_numerator": 3, "n_denominator": 3, "role": "paper_linked_reproduction"},
+    {"supplementary_table": 7, "contrast_id": "hri_kd_oligomycin_vs_untreated", "stratum": "HRI_KD", "numerator": "oligomycin", "denominator": "untreated", "n_numerator": 3, "n_denominator": 3, "role": "paper_linked_reproduction"}
+  ],
+  "secondary_reanalysis": {
+    "design_formula": "~ perturbation + condition + perturbation:condition",
+    "sample_count": 24,
+    "perturbation_levels": ["control", "DELE1_KD", "HRI_KD", "OMA1_KD"],
+    "condition_levels": ["untreated", "oligomycin"],
+    "biological_replicates_per_cell": 3,
+    "role": "secondary_factorial_reanalysis_not_identical_to_primary_paper_contrasts"
+  },
+  "dox_samples_excluded_from_factorial": true,
+  "multiple_testing": "Benjamini-Hochberg",
+  "deseq2_results_alpha_for_independent_filtering": 0.1,
+  "model_calibration_authorized": false,
+  "clinical_use_authorized": false
+}

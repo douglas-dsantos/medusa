@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "reference_implementation": "independent_full_dense_CR2_matrix_equations",
+  "fixture_clusters": 6,
+  "fixture_coefficients": [
+    "intercept",
+    "moderator"
+  ],
+  "production_coefficients": [
+    0.9908816896228978,
+    0.24506389659116024
+  ],
+  "reference_coefficients": [
+    0.9908816896228978,
+    0.24506389659116024
+  ],
+  "production_CR2_covariance": [
+    [
+      0.017257062267609286,
+      0.01176387543268758
+    ],
+    [
+      0.01176387543268758,
+      0.027237161001162122
+    ]
+  ],
+  "reference_CR2_covariance": [
+    [
+      0.01725706226760929,
+      0.01176387543268758
+    ],
+    [
+      0.01176387543268758,
+      0.02723716100116212
+    ]
+  ],
+  "production_satterthwaite_df": [
+    3.592016288530506,
+    2.217842797749706
+  ],
+  "reference_satterthwaite_df": [
+    3.592016288530508,
+    2.217842797749707
+  ],
+  "maximum_absolute_coefficient_difference": 0.0,
+  "maximum_absolute_covariance_difference": 3.469446951953614e-18,
+  "maximum_absolute_df_difference": 2.220446049250313e-15,
+  "tolerance": 1e-10,
+  "clubSandwich_external_validation": {
+    "status": "not_executed",
+    "package_version_target": "0.7.0",
+    "rscript_path": null,
+    "reason": "Independent R/clubSandwich execution is not available in this release environment; a pinned R script is included for external execution."
+  },
+  "software": {
+    "statsmodels": "0.14.6"
+  }
+}

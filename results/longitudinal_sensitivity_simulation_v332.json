@@ -1,0 +1,96 @@
+{
+  "not_evidence_of": [
+    "biological validity",
+    "clinical accuracy",
+    "causality",
+    "biological aging",
+    "rejuvenation"
+  ],
+  "repetitions": 200,
+  "scenarios": [
+    {
+      "between_repetition_sd_per_day": 0.000798717511392554,
+      "descriptive_difference_from_reference_per_day": 6.197675525908795e-05,
+      "mean_eligible_subjects": 60.0,
+      "median_of_repetition_medians_per_day": 0.010061976755259088,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "balanced_linear"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0008744854226052189,
+      "descriptive_difference_from_reference_per_day": 3.726754194737121e-05,
+      "mean_eligible_subjects": 60.0,
+      "median_of_repetition_medians_per_day": 0.010037267541947371,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "irregular_visits"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0019809497972133497,
+      "descriptive_difference_from_reference_per_day": -3.215608418104428e-05,
+      "mean_eligible_subjects": 60.0,
+      "median_of_repetition_medians_per_day": 0.009967843915818956,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "high_noise"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0008228212984110615,
+      "descriptive_difference_from_reference_per_day": 0.0005819874873761958,
+      "mean_eligible_subjects": 60.0,
+      "median_of_repetition_medians_per_day": 0.010581987487376196,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "isolated_outliers"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0009713354226510143,
+      "descriptive_difference_from_reference_per_day": 3.9262505474306486e-05,
+      "mean_eligible_subjects": 60.0,
+      "median_of_repetition_medians_per_day": 0.010039262505474307,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "autocorrelated_residuals"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0007279260111231613,
+      "descriptive_difference_from_reference_per_day": null,
+      "mean_eligible_subjects": 60.0,
+      "median_of_repetition_medians_per_day": 0.015627492453657067,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "nonlinear_trajectory"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0008598932196474151,
+      "descriptive_difference_from_reference_per_day": -9.283973008296365e-05,
+      "mean_eligible_subjects": 59.04,
+      "median_of_repetition_medians_per_day": 0.009907160269917037,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "mcar_missing_visits"
+    },
+    {
+      "between_repetition_sd_per_day": 0.0008802372938696133,
+      "descriptive_difference_from_reference_per_day": -0.0013989422336595277,
+      "mean_eligible_subjects": 37.84,
+      "median_of_repetition_medians_per_day": 0.008601057766340472,
+      "note": "Nonlinear trajectories do not have one constant true slope; other scenarios use a generated random-slope distribution centered at 0.01 units/day.",
+      "reference_population_median_slope_per_day": 0.01,
+      "repetitions_completed": 200,
+      "scenario": "informative_dropout"
+    }
+  ],
+  "scope": "software-method stress testing with generated values only",
+  "seed": 2026,
+  "simulation_name": "MEDUSA_V3.3.2_longitudinal_OLS_sensitivity",
+  "subjects_per_repetition": 60
+}

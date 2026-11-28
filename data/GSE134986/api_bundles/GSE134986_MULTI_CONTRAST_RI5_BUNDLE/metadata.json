@@ -1,0 +1,85 @@
+{
+  "analysis_id": "TX-GSE134986-RI5-MULTI-HISTORICAL_STRICT",
+  "dataset_id": "GSE134986",
+  "study_accession": "GSE134986",
+  "organism": "Homo sapiens",
+  "tissue": "HEK293T cultured cell-line model (not intact tissue)",
+  "cell_type": "HEK293T",
+  "assay": "3'-Tag RNA-seq",
+  "library_protocol": "3'-Tag-seq; commercial kit not specified in study methods",
+  "data_level": "log2_normalized",
+  "quantification_method": "salmon",
+  "quantification_version": "salmon 0.14.1",
+  "genome_assembly": "GRCh38",
+  "annotation_release": "Ensembl 97",
+  "normalization_method": "GEO submitter-provided normalized counts",
+  "transformation_method": "log2(x + 1), applied by MEDUSA RI4",
+  "reference_condition": "CONTROL__UNTREATED",
+  "contrasts": [
+    {
+      "contrast_id": "control_dox50_vs_dox0",
+      "numerator_condition": "CONTROL__DOX_50",
+      "denominator_condition": "CONTROL__DOX_0",
+      "question": "Control-stratum HEK293T doxycycline 50 ug/mL versus 0 ug/mL; two biological replicates per group."
+    },
+    {
+      "contrast_id": "control_oligomycin_vs_untreated",
+      "numerator_condition": "CONTROL__OLIGOMYCIN",
+      "denominator_condition": "CONTROL__UNTREATED",
+      "question": "Non-targeting control HEK293T oligomycin 1.25 ng/mL for 16 h versus untreated; three biological replicates per group."
+    },
+    {
+      "contrast_id": "oma1_kd_oligomycin_vs_untreated",
+      "numerator_condition": "OMA1_KD__OLIGOMYCIN",
+      "denominator_condition": "OMA1_KD__UNTREATED",
+      "question": "OMA1-KD HEK293T oligomycin versus untreated; three biological replicates per group."
+    },
+    {
+      "contrast_id": "dele1_kd_oligomycin_vs_untreated",
+      "numerator_condition": "DELE1_KD__OLIGOMYCIN",
+      "denominator_condition": "DELE1_KD__UNTREATED",
+      "question": "DELE1-KD HEK293T oligomycin versus untreated; three biological replicates per group."
+    },
+    {
+      "contrast_id": "hri_kd_oligomycin_vs_untreated",
+      "numerator_condition": "HRI_KD__OLIGOMYCIN",
+      "denominator_condition": "HRI_KD__UNTREATED",
+      "question": "HRI-KD HEK293T oligomycin versus untreated; three biological replicates per group."
+    },
+    {
+      "contrast_id": "factorial_interaction_OMA1_KD",
+      "numerator_condition": "OMA1_KD__OLIGOMYCIN",
+      "denominator_condition": "CONTROL__OLIGOMYCIN",
+      "question": "Secondary factorial interaction contrast (OMA1_KD x oligomycin) relative to control oligomycin shift."
+    },
+    {
+      "contrast_id": "factorial_interaction_DELE1_KD",
+      "numerator_condition": "DELE1_KD__OLIGOMYCIN",
+      "denominator_condition": "CONTROL__OLIGOMYCIN",
+      "question": "Secondary factorial interaction contrast (DELE1_KD x oligomycin) relative to control oligomycin shift."
+    },
+    {
+      "contrast_id": "factorial_interaction_HRI_KD",
+      "numerator_condition": "HRI_KD__OLIGOMYCIN",
+      "denominator_condition": "CONTROL__OLIGOMYCIN",
+      "question": "Secondary factorial interaction contrast (HRI_KD x oligomycin) relative to control oligomycin shift."
+    }
+  ],
+  "differential_method": "DESeq2",
+  "differential_method_version": "1.20.0",
+  "differential_design_formula": "~ condition (per-stratum pairwise) + ~ perturbation + condition + perturbation:condition (secondary factorial interaction)",
+  "multiple_testing_method": "Benjamini-Hochberg",
+  "fdr_threshold": 0.05,
+  "absolute_log2_fold_change_threshold": 0.0,
+  "analysis_plan_status": "predeclared",
+  "analysis_plan_reference": "docs/gse134986/contrast_plan_v1.json",
+  "gene_set_library_name": "medusa_candidate_mitochondrial_isr_panels",
+  "gene_set_library_version": "4.95.0-RI6",
+  "gene_set_license_reference": "Internal candidate pathway panel (CC0); exploratory only",
+  "model_version_ids": [
+    "MEDUSA-BIO-MQC-MTUPR-ISR-1.0.0"
+  ],
+  "evidence_claim_ids": [],
+  "variable_context_codes": [],
+  "allow_unmatched_differential_gene_ids": true
+}

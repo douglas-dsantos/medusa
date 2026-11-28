@@ -1,0 +1,48 @@
+{
+  "schema": "medusa.v439.monte-carlo-precision-plan.v1",
+  "application_version": "4.39.0",
+  "configuration_sha256": "b77fb1f000fae8fb10ac36c786fabf93b48132ae92991fdfb9a7fa1baf27e95a",
+  "precision_configuration": {
+    "minimum_replications": 100,
+    "target_half_width": 0.05,
+    "familywise_alpha": 0.05,
+    "max_batches_per_invocation": 4,
+    "max_invocations_per_call": 1,
+    "stopping_metric": "mean_conditional_coverage_by_scenario_method_confidence_level",
+    "stopping_bound": "two-sided empirical-Bernstein fixed-look bounds with alpha spending over every n and Bonferroni over all endpoints",
+    "assumption": "independent outer replications within each fixed scenario; each conditional coverage value is bounded in [0,1]",
+    "continuous_metrics_stop_rule": false
+  },
+  "scenario_count": 72,
+  "methods": [
+    "nagashima_parametric_bootstrap",
+    "pcd_full",
+    "pcd_fixed",
+    "hts_dl_t_k_minus_2",
+    "hts_reml_t_k_minus_2",
+    "hts_hksj_reml_t_k_minus_2",
+    "hts_dl_t_k_minus_1",
+    "hts_hksj_reml_t_k_minus_1",
+    "hts_dl_z",
+    "wang_lee_ensemble"
+  ],
+  "confidence_levels": [
+    95
+  ],
+  "monitored_endpoint_count": 720,
+  "max_outer_replications_per_scenario": 10000,
+  "minimum_required_by_precision_setting": 100,
+  "worst_case_empirical_bernstein_planning_replications_per_endpoint": 8441,
+  "fixed_look_normal_approx_planning_replications_per_endpoint": 1583,
+  "planned_total_outer_datasets_at_worst_case_eb_bound": 607752,
+  "max_total_outer_datasets": 720000,
+  "estimated_draw_units_per_dataset": 16440,
+  "estimated_draw_units_per_batch": 2367360,
+  "estimated_total_draw_units_at_worst_case_precision": 9991442880,
+  "estimated_total_draw_units_at_configured_cap": 11836800000,
+  "precision_feasible_with_configured_cap": true,
+  "planning_note": "Worst-case EB count is conservative and uses a time-uniform alpha-spending bound; normal approximation is fixed-look planning only and must not be used as the sequential stopping guarantee.",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

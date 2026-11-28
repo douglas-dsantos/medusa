@@ -1,0 +1,82 @@
+{
+  "application_version": "4.43.0",
+  "assumption_scope": "independent but non-identically distributed observations with common mean zero and known time-varying conditional moment bounds",
+  "clinical_use_authorized": false,
+  "max_time": 80,
+  "production_pooling_authorized": false,
+  "scenarios": [
+    {
+      "empirical_false_signal_rate_on_monitored_grid": 0.0,
+      "evaluation_times": [
+        20,
+        40,
+        80
+      ],
+      "false_directional_signals": 0,
+      "interpretation": "not a proof of all-time validity; empirical diagnostic for selected times only",
+      "monte_carlo_se": 0.0,
+      "scenario": "normal_heteroscedastic",
+      "streams": 50,
+      "wilson_95_interval": [
+        6.938893903907228e-18,
+        0.07134759913335872
+      ]
+    },
+    {
+      "empirical_false_signal_rate_on_monitored_grid": 0.0,
+      "evaluation_times": [
+        20,
+        40,
+        80
+      ],
+      "false_directional_signals": 0,
+      "interpretation": "not a proof of all-time validity; empirical diagnostic for selected times only",
+      "monte_carlo_se": 0.0,
+      "scenario": "student_t3_heteroscedastic",
+      "streams": 50,
+      "wilson_95_interval": [
+        6.938893903907228e-18,
+        0.07134759913335872
+      ]
+    },
+    {
+      "empirical_false_signal_rate_on_monitored_grid": 0.02,
+      "evaluation_times": [
+        20,
+        40,
+        80
+      ],
+      "false_directional_signals": 1,
+      "interpretation": "not a proof of all-time validity; empirical diagnostic for selected times only",
+      "monte_carlo_se": 0.01979898987322333,
+      "scenario": "centered_exponential_heteroscedastic",
+      "streams": 50,
+      "wilson_95_interval": [
+        0.003539259271646236,
+        0.10495443589637815
+      ]
+    },
+    {
+      "empirical_false_signal_rate_on_monitored_grid": 0.0,
+      "evaluation_times": [
+        20,
+        40,
+        80
+      ],
+      "false_directional_signals": 0,
+      "interpretation": "not a proof of all-time validity; empirical diagnostic for selected times only",
+      "monte_carlo_se": 0.0,
+      "scenario": "student_t1_6_heteroscedastic_p13",
+      "streams": 50,
+      "wilson_95_interval": [
+        6.938893903907228e-18,
+        0.07134759913335872
+      ]
+    }
+  ],
+  "schema": "medusa.v443.non_iid_predictable_moment_null_stress.v1",
+  "seed": 20261109,
+  "streams_per_scenario": 50,
+  "synthetic_only": true,
+  "total_streams": 200
+}

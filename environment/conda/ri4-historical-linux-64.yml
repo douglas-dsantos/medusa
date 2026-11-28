@@ -1,0 +1,18 @@
+name: medusa-ri4-historical
+channels:
+  - conda-forge
+  - bioconda
+channel_priority: strict
+dependencies:
+  # MEDUSA RI4 orchestration
+  - python=3.11
+  # Historical versions named in Guo et al. / MEDUSA's locked reproduction plan
+  - salmon=0.14.1
+  - r-base=3.5.1
+  - bioconductor-tximport=1.8.0
+  - bioconductor-deseq2=1.20.0
+  # Quality-control tools added by MEDUSA (not stated as original paper tools)
+  - fastqc
+  - multiqc
+  # Runtime required by FastQC
+  - openjdk=8

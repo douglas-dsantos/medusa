@@ -1,0 +1,37 @@
+{
+  "compound_symmetry_profile_reml_fit": {
+    "AICc": 132.82399022463298,
+    "beta": [
+      0.09566924726722247,
+      0.12591031001130926
+    ],
+    "converged": true,
+    "reml_log_likelihood": -62.11348764962992,
+    "rho": 0.42656139355248046,
+    "rho_at_boundary": false,
+    "tau_squared": 0.3451355002266187,
+    "tau_squared_at_zero_boundary": false
+  },
+  "data_generating_truth": {
+    "seed": 20261107,
+    "true_intercept": 0.0,
+    "true_moderator_effect": 0.4,
+    "true_rho": 0.35,
+    "true_tau_squared": 0.4
+  },
+  "external_validation_status": "not_executed",
+  "fixture_id": "MEDUSA-REML-CS-20261107-01",
+  "independence_sampling_errors_fit": {
+    "AICc": 135.85510561271764,
+    "beta": [
+      0.11263616006258231,
+      0.12174680545797412
+    ],
+    "converged": true,
+    "reml_log_likelihood": -64.75108221812353,
+    "rho_fixed": 0.0,
+    "tau_squared": 0.3852307412765589
+  },
+  "note": "The fixture is deterministic and synthetic. The external R script must fit the same fixed sampling-error covariance V and one study random intercept; it is not clinical validation.",
+  "status": "passed"
+}

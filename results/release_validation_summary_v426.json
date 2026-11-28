@@ -1,0 +1,60 @@
+{
+  "application_version": "4.26.0",
+  "base_version": "4.25.0",
+  "alembic_head": "0037_multilevel_dependence_inference",
+  "test_regression": {
+    "modules": 66,
+    "collected": 534,
+    "passed": 496,
+    "skipped": 38,
+    "failed": 0,
+    "execution": "six groups, all groups completed",
+    "skip_reason": "MEDUSA_TEST_POSTGRES_URL was not configured; optional live PostgreSQL tests were skipped"
+  },
+  "focused_v426_tests": {
+    "domain_tests": 15,
+    "api_tests": 5,
+    "passed": 20,
+    "failed": 0,
+    "last_run_after_dense_reference_refactor": "20 passed, 0 failed"
+  },
+  "sqlite_validation": {
+    "fresh_upgrade_to_head": "passed",
+    "alembic_check": "no new upgrade operations detected",
+    "downgrade_to_0036": "passed",
+    "reupgrade_to_0037": "passed",
+    "integrity_check": "ok",
+    "foreign_key_check": "no violations",
+    "append_only_update_probe": "blocked",
+    "append_only_delete_probe": "blocked"
+  },
+  "api_validation": {
+    "app_version": "4.26.0",
+    "post_route_registered": true,
+    "get_route_registered": true,
+    "authentication_and_authorization_tests": "passed",
+    "immutable_digest_retrieval_test": "passed"
+  },
+  "cr2_reference_validation": {
+    "dense_matrix_identity_fixture": "passed",
+    "max_covariance_absolute_difference": 3.469446951953614e-18,
+    "max_satterthwaite_df_absolute_difference": 2.220446049250313e-15,
+    "external_package": "clubSandwich",
+    "target_version": "0.7.0",
+    "external_package_status": "not_executed",
+    "reason": "R/Rscript unavailable in release environment; external package script included",
+    "max_coefficient_absolute_difference": 0.0,
+    "tolerance": 1e-10,
+    "rscript_path": null
+  },
+  "postgresql_live_validation": "not_performed",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "external_methodology_reference": {
+    "package": "clubSandwich",
+    "version": "0.7.0",
+    "version_reference": "CRAN package page, published 2026-05-04",
+    "external_script": "scripts/validate_cr2_clubsandwich_v426.R"
+  }
+}

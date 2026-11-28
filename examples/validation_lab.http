@@ -1,0 +1,76 @@
+### Register model version (run after creating DATASET-SYN-001)
+POST http://127.0.0.1:8000/model-versions
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "model_version_id": "MODEL-SYN-001",
+  "model_name": "Synthetic regression baseline",
+  "version": "0.1.0",
+  "purpose": "Software validation on synthetic data only",
+  "validation_status": "experimental",
+  "code_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "training_dataset_id": "DATASET-SYN-001"
+}
+
+### Register internal validation protocol
+POST http://127.0.0.1:8000/validation-protocols
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "protocol_id": "VAL-PROTOCOL-SYN-001",
+  "title": "Synthetic regression validation",
+  "objective": "Evaluate continuous predictions on an untouched grouped test partition.",
+  "model_version_id": "MODEL-SYN-001",
+  "evaluation_dataset_id": "DATASET-SYN-001",
+  "task_type": "regression",
+  "validation_type": "internal",
+  "split_strategy": "grouped_holdout",
+  "evaluation_partition": "test",
+  "outcome_name": "target_value",
+  "primary_metric": "mae",
+  "secondary_metrics": ["rmse", "r2"],
+  "min_sample_size": 6,
+  "min_cluster_count": 3,
+  "min_subgroup_size": 2,
+  "bootstrap_replicates": 100,
+  "random_seed": 42,
+  "forbidden_predictors": ["post_outcome_marker"],
+  "preprocessing_requirements": ["imputation", "scaling"]
+}
+
+### Evaluate protocol
+POST http://127.0.0.1:8000/validation-protocols/VAL-PROTOCOL-SYN-001/evaluate
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "validation_run_id": "VAL-RUN-SYN-001",
+  "y_true": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0],
+  "y_pred": [1.1, 2.1, 2.8, 4.2, 4.9, 6.1],
+  "sample_ids": ["SAMPLE-01", "SAMPLE-02", "SAMPLE-03", "SAMPLE-04", "SAMPLE-05", "SAMPLE-06"],
+  "group_ids": ["SUBJECT-01", "SUBJECT-02", "SUBJECT-03", "SUBJECT-04", "SUBJECT-05", "SUBJECT-06"],
+  "feature_names": ["baseline_measure", "chronological_age"],
+  "preprocessing_fit_partition": "training",
+  "preprocessing_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "partition_manifest": {
+    "training": ["TRAIN-01", "TRAIN-02"],
+    "validation": ["VALID-01", "VALID-02"],
+    "test": ["SUBJECT-01", "SUBJECT-02", "SUBJECT-03", "SUBJECT-04", "SUBJECT-05", "SUBJECT-06"]
+  },
+  "partition_sample_manifest": {
+    "training": ["TRAIN-SAMPLE-01", "TRAIN-SAMPLE-02"],
+    "validation": ["VALID-SAMPLE-01", "VALID-SAMPLE-02"],
+    "test": ["SAMPLE-01", "SAMPLE-02", "SAMPLE-03", "SAMPLE-04", "SAMPLE-05", "SAMPLE-06"]
+  },
+  "execution_environment": {
+    "python": "3.12.x",
+    "platform": "Local synthetic research test",
+    "dependencies": {"numpy": "2.x", "scikit-learn": "1.x"}
+  }
+}
+
+### List validation reports
+GET http://127.0.0.1:8000/validation-runs
+Authorization: Bearer {{token}}

@@ -1,0 +1,85 @@
+{
+  "analysis_id": "TX-GSE134986-SUPPTABLE2_CONTROL_OLIGOMYCIN",
+  "dataset_id": "GSE134986",
+  "study_accession": "GSE134986",
+  "organism": "Homo sapiens",
+  "tissue": null,
+  "biological_context": "HEK293T cultured cell-line model; not an intact tissue specimen",
+  "cell_type": "HEK293T",
+  "assay": "3'-Tag RNA-seq",
+  "library_protocol": "3'-Tag-seq; commercial kit not specified in the study methods",
+  "analysis_mode": "historical-strict",
+  "expression_matrix_source": {
+    "accession": "GSE134986",
+    "data_level": "log2_normalized",
+    "source_file": "GEO submitter-provided normalized gene-level matrix",
+    "normalization_method": "GEO submitter-provided normalized counts",
+    "transformation": "log2(x + 1), applied by MEDUSA RI4",
+    "sha256": "20e8ca3bcd3e1191716cbdceca78ed7342ac43a1a30e739cdbe5f655ba7814b7",
+    "allowed_role": "descriptive QC and exploratory expression signatures only"
+  },
+  "quantification_provenance": {
+    "quant_manifest_sha256": "b10386b4be3f595ddc2d0c098e062a63ca4bb36c40a00bc0633d76e4ce8ac8d8",
+    "run_accessions": [],
+    "quant_sf_sha256": "dafe766943536789ef3e7c0d7686ca221e58a3d749407a0bb6ff75697a903f52",
+    "fastq_input_artifacts": [
+      {
+        "filename": "SRR9850559.fastq.gz",
+        "sha256": "b556bfc391131607163f254e5b7e4a008f70dd760b09525334a5bc9fe5cc57b4",
+        "md5": "9a9e9c059471868e5f3746152b06acfc",
+        "size_bytes": 156713226
+      }
+    ]
+  },
+  "differential_results_source": {
+    "quantification_method": "Salmon",
+    "quantification_version": "salmon 0.14.1",
+    "quantification_option_noLengthCorrection": true,
+    "reference_assembly": "GRCh38",
+    "annotation_release": "Ensembl 97",
+    "input_method": "Salmon quant.sf imported through tximport; separate from GEO normalized expression matrix",
+    "tximport_version": "1.8.0",
+    "differential_method": "DESeq2",
+    "differential_method_version": "1.20.0",
+    "design_formula": "~ condition; independent two-level model for the specified perturbation stratum",
+    "multiple_testing_method": "Benjamini-Hochberg",
+    "quant_manifest_sha256": "b10386b4be3f595ddc2d0c098e062a63ca4bb36c40a00bc0633d76e4ce8ac8d8"
+  },
+  "contrasts": [
+    {
+      "contrast_id": "control_oligomycin_vs_untreated",
+      "numerator_condition": "CONTROL__OLIGOMYCIN",
+      "denominator_condition": "CONTROL__UNTREATED",
+      "question": "Non-targeting control HEK293T oligomycin 1.25 ng/mL for 16 h versus untreated; three biological replicates per group."
+    }
+  ],
+  "analysis_plan_status": "predeclared",
+  "analysis_plan_reference": "docs/gse134986/contrast_plan_v1.json",
+  "paper_supplementary_table": "2",
+  "published_supplementary_source": {
+    "filename": "1556365_SuppTable2.csv",
+    "sha256": "ce11ceb15c335713bb0ae00712c568d8470d1e313c1f51818125d7d504f194d1",
+    "size_bytes": 1817,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7147832/bin/NIHMS1556365-supplement-1556365_SuppTable2.csv"
+  },
+  "computed_differential_results_source": {
+    "filename": "supp_table_2_control_oligomycin_vs_untreated.csv",
+    "sha256": "1ef0c2e8a8bf3084d07f500c4dcfdec8f9b3806a1b134aea1ea6a683bd5cd2ec"
+  },
+  "model_version_ids": [],
+  "evidence_claim_ids": [],
+  "variable_context_codes": [],
+  "interpretation_boundary": "Expression abundance and differential-expression estimates do not measure protein activity, phosphorylation, cleavage, respiration or mitophagic flux.",
+  "import_gate": {
+    "dataset_must_be_registered_and_approved": true,
+    "dataset_source_type": "public_authorized",
+    "authorization_reference_required": true,
+    "license_reference_required": true,
+    "MEDUSA_ALLOW_NON_SYNTHETIC_DATA_must_be_explicitly_enabled": true
+  },
+  "bundle_artifact_hashes": {
+    "sample_manifest.csv": "cf3d50beb9640806d7d0ed2367508d82be5ed29deab7da2cff6f77f07a8f252a",
+    "expression_matrix.csv": "20e8ca3bcd3e1191716cbdceca78ed7342ac43a1a30e739cdbe5f655ba7814b7",
+    "differential_results.csv": "9bbd16938657c943472d6a0aa27e7e82ae3a7ccd5eb259aa4bbc86f11128f6c5"
+  }
+}

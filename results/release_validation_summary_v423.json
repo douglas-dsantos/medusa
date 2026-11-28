@@ -1,0 +1,46 @@
+{
+  "api": {
+    "get_route_registered": true,
+    "import": "passed",
+    "post_route_registered": true,
+    "version": "4.23.0"
+  },
+  "compileall": "passed",
+  "independent_reference_cross_validation": {
+    "methods": [
+      "DerSimonian-Laird vs Statsmodels chi2",
+      "Paule-Mandel vs Statsmodels iterated",
+      "REML vs independent bounded restricted-likelihood optimization"
+    ],
+    "passed_checks": 3,
+    "statsmodels_version": "0.14.6",
+    "status": "passed",
+    "total_checks": 3
+  },
+  "limitations": [
+    "Monte Carlo DGP limited to univariate normal-normal random-effects model.",
+    "Within-study variances known by construction.",
+    "Dependent effects, multi-arm/shared-control structures, missingness, selective reporting, outliers and non-normal distributions are not simulated.",
+    "One independent reference fixture is not universal equivalence certification."
+  ],
+  "postgresql_live_validation": "not performed; no server URL configured",
+  "release": "4.23.0",
+  "sqlite": {
+    "alembic_check": "no pending operations",
+    "append_only_delete_blocked": true,
+    "append_only_update_blocked": true,
+    "downgrade_to_0033_and_reupgrade": "passed",
+    "foreign_key_violations": 0,
+    "fresh_upgrade_to": "0034_statistical_simulation_benchmarks",
+    "integrity_check": "ok"
+  },
+  "tests": {
+    "execution": "All 59 test modules were run successfully in four grouped pytest invocations to stay within the execution time limit. The final group was rerun after the final V4.23 validation guards were added. A single full-suite invocation exceeded the environment time limit near 97%; the completed grouped run is the conclusive result.",
+    "failed": 0,
+    "new_v423_focused_tests": 19,
+    "passed": 421,
+    "skipped": 37,
+    "total_collected": 458
+  },
+  "validation_timestamp_utc": "2026-11-07"
+}

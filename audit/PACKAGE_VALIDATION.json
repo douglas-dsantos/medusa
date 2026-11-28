@@ -1,0 +1,93 @@
+[
+  {
+    "file": "/mnt/data/MEDUSA_V4_84_to_V4_93_Reconstructed_Sequence.zip",
+    "size_bytes": 16872010,
+    "members": 16,
+    "crc": "ok",
+    "sha256": "204dbe8cee033b299058e4919299a2e8403cc170376b27c0e75449caff23344a"
+  },
+  {
+    "file": "/mnt/data/MEDUSA_V4_84_to_V4_93_Reconstructed_Patch.zip",
+    "size_bytes": 106106,
+    "members": 31,
+    "crc": "ok",
+    "sha256": "f4f78afd95d836505d418a4890dcc1e4179b987f67808fa5240c81d198d3ad51"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/MEDUSA_V4_93_0_Reconstructed_Source.zip",
+    "size_bytes": 1558487,
+    "members": 760,
+    "crc": "ok",
+    "sha256": "ca44e68558bad7a0a812f8aee2b7ba90965ddaeeed0d74058e55d4c022a3f616"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_84_0_Reconstructed.zip",
+    "size_bytes": 1493873,
+    "members": 723,
+    "crc": "ok",
+    "sha256": "2e95b067646ec5a636b054b6b94915a22f8004bef3ce2a30e2c777bd7eb53657"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_85_0_Reconstructed.zip",
+    "size_bytes": 1495911,
+    "members": 726,
+    "crc": "ok",
+    "sha256": "221e5001e456cdcaccc7c67203445b9654b198018274e8b89a0188073c5f80ea"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_86_0_Reconstructed.zip",
+    "size_bytes": 1497999,
+    "members": 729,
+    "crc": "ok",
+    "sha256": "12f4f73be78054ea6ba22be65d2ca1170b2728b7f770e8654cd7a9c6da5260ee"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_87_0_Reconstructed.zip",
+    "size_bytes": 1500126,
+    "members": 732,
+    "crc": "ok",
+    "sha256": "40d58e0cc491570e551d3743ee8c267a60d61f696212f9df2fa4d1863a750436"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_88_0_Reconstructed.zip",
+    "size_bytes": 1502408,
+    "members": 735,
+    "crc": "ok",
+    "sha256": "30ce6d03e1e3b704b869858a834b0088a6dd13b3ad0e3b45a64b4ed12d5e85db"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_89_0_Reconstructed.zip",
+    "size_bytes": 1504416,
+    "members": 738,
+    "crc": "ok",
+    "sha256": "aff411c35e60113c85f2bd558b47fdfa89a71f2d1158bc4733de19e4ff0747b7"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_90_0_Reconstructed.zip",
+    "size_bytes": 1506421,
+    "members": 741,
+    "crc": "ok",
+    "sha256": "fa9b8261866fef7e8dd76214177466964fc2b1cd9443c3b786c14dc975a64387"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_91_0_Reconstructed.zip",
+    "size_bytes": 1508424,
+    "members": 744,
+    "crc": "ok",
+    "sha256": "6b697d1949059f713adf606c158615c89089070dfe66115b20220399999c6b18"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_92_0_Reconstructed.zip",
+    "size_bytes": 1510529,
+    "members": 747,
+    "crc": "ok",
+    "sha256": "25af44f4ef88e777ade76ac2ffa05f1d11b8588ba98d3abadd3c8c5610af4a60"
+  },
+  {
+    "file": "/mnt/data/medusa_reconstruction_build/releases/MEDUSA_V4_93_0_Reconstructed.zip",
+    "size_bytes": 1512708,
+    "members": 750,
+    "crc": "ok",
+    "sha256": "5f73d8771f67a8728d1ab47d582a109fda403ab9638d77a8802d6d95ce94e3f0"
+  }
+]

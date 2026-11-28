@@ -1,0 +1,71 @@
+### Register a local taxon first (curator/admin)
+POST {{baseUrl}}/biological-identifiers/taxa
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "taxon_id": "9606",
+  "scientific_name": "Homo sapiens",
+  "rank": "species",
+  "source_release": "<verified-local-taxonomy-release>",
+  "source_reference": "<curated-taxonomy-reference>"
+}
+
+### Attach aggregate context to an already registered evidence item
+POST {{baseUrl}}/biological-network/evidence/{{evidenceId}}/contexts
+Authorization: Bearer {{researcherToken}}
+Content-Type: application/json
+
+{
+  "context_id": "CTX-EXAMPLE-BASELINE",
+  "taxon_id": "9606",
+  "domain_code": "DOM-001",
+  "tissue_label": "Curated tissue label",
+  "tissue_ontology_id": "<ontology-curie-if-reviewed>",
+  "cell_type_label": "Curated cell type",
+  "cell_type_ontology_id": "<ontology-curie-if-reviewed>",
+  "life_stage": "adult",
+  "age_min": 40,
+  "age_max": 49,
+  "age_unit": "year",
+  "study_population": "in_vivo",
+  "temporal_design": "longitudinal",
+  "intervention_category": "none",
+  "timepoint_label": "baseline",
+  "timepoint_order": 0,
+  "time_from_baseline": 0,
+  "time_unit": "year",
+  "study_period_start_year": 2018,
+  "study_period_end_year": 2020,
+  "sample_size": 120
+}
+
+### Retrieve contexts for one evidence item
+GET {{baseUrl}}/biological-network/evidence/{{evidenceId}}/contexts
+Authorization: Bearer {{viewerToken}}
+
+### Descriptive, non-persisting stratification
+POST {{baseUrl}}/biological-network/contextual-evidence/stratify
+Authorization: Bearer {{viewerToken}}
+Content-Type: application/json
+
+{
+  "mechanism_codes": ["AGE-07"],
+  "group_by": ["taxon_id", "domain_code", "tissue_label", "life_stage", "age_unit", "time_unit"],
+  "limit": 1000
+}
+
+### Persist an immutable stratification assessment (curator/admin)
+POST {{baseUrl}}/biological-network/contextual-evidence/assessments
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "mechanism_codes": ["AGE-07"],
+  "group_by": ["taxon_id", "domain_code", "tissue_label", "life_stage", "age_unit", "time_unit"],
+  "limit": 1000
+}
+
+### Verify the assessment digest
+GET {{baseUrl}}/biological-network/contextual-evidence/assessments/{{assessmentId}}
+Authorization: Bearer {{viewerToken}}

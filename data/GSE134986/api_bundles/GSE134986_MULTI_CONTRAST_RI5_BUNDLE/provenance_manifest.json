@@ -1,0 +1,61 @@
+{
+  "schema": "medusa.gse134986.multi_contrast_ri5_bundle.v1",
+  "analysis_id": "TX-GSE134986-RI5-MULTI-HISTORICAL_STRICT",
+  "analysis_mode": "historical-strict",
+  "published_supplements_status": "blocked_by_pmc_pow_challenge",
+  "published_table_statuses": [
+    {
+      "table": "1",
+      "filename": "1556365_SuppTable1.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable1.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "2",
+      "filename": "1556365_SuppTable2.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable2.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "5",
+      "filename": "1556365_SuppTable5.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable5.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "6",
+      "filename": "1556365_SuppTable6.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable6.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "7",
+      "filename": "1556365_SuppTable7.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable7.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    }
+  ],
+  "quant_manifest_sha256": "b10386b4be3f595ddc2d0c098e062a63ca4bb36c40a00bc0633d76e4ce8ac8d8",
+  "tximport_version": "1.8.0",
+  "differential_method_version": "1.20.0",
+  "per_contrast_rows": {
+    "control_dox50_vs_dox0": 12025,
+    "control_oligomycin_vs_untreated": 13267,
+    "oma1_kd_oligomycin_vs_untreated": 13396,
+    "dele1_kd_oligomycin_vs_untreated": 13419,
+    "hri_kd_oligomycin_vs_untreated": 13547,
+    "factorial_interaction_OMA1_KD": 15674,
+    "factorial_interaction_DELE1_KD": 15674,
+    "factorial_interaction_HRI_KD": 15674
+  },
+  "artifact_hashes": {
+    "sample_manifest.csv": "cf3d50beb9640806d7d0ed2367508d82be5ed29deab7da2cff6f77f07a8f252a",
+    "expression_matrix.csv": "20e8ca3bcd3e1191716cbdceca78ed7342ac43a1a30e739cdbe5f655ba7814b7",
+    "differential_results.csv": "2ebfde692da1b14f7831558df0cd2e6e9e8985673a2ac5337b03fc9f6d72ef38",
+    "gene_sets.gmt": "d12b9f270b777d2662d97e0df15a0d469f224470e3f5879e81711b1a02ea650f",
+    "metadata.json": "a2f544a548880ec0c201d29faa7e8f346e3a925c0a7e344bf7cfaff79ba5078a"
+  },
+  "source_separation_note": "GEO normalized counts feed matrix QC/signatures only; DE estimates originate from Salmon + tximport + DESeq2 with opt-in allow_unmatched_differential_gene_ids=true.",
+  "calibration_performed": false,
+  "clinical_use_authorized": false
+}

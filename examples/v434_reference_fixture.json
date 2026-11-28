@@ -1,0 +1,16 @@
+{
+  "schema": "medusa.v434.synthetic-normal-normal-reference-fixture.v1",
+  "dataset_class": "synthetic",
+  "generator": "numpy.default_rng normal-normal DGP; PCG64; deterministic fixed seed",
+  "seed": 3141592,
+  "study_count": 5,
+  "true_mu": 0.25,
+  "true_tau_squared": 0.35,
+  "standard_errors": [0.15, 0.22, 0.30, 0.42, 0.55],
+  "standard_normal_random_effects": [1.175096241080593, 0.46490643646578067, -0.3468423986415811, 1.1627975845573018, -0.9656480036521531],
+  "standard_normal_sampling_errors": [-1.0625580277314561, -0.7540149736765516, -0.563970402240358, 0.15317368842257428, -0.1036085585830651],
+  "effects": [0.7858126073456064, 0.3591590627719678, -0.12438585092463098, 1.002253277321133, -0.37826977042038656],
+  "bootstrap_draws": 25000,
+  "confidence_level": 95,
+  "generation_equation": "y_i = true_mu + sqrt(true_tau_squared) * u_i + standard_error_i * epsilon_i; u_i and epsilon_i are independent standard normal draws from the seeded generator"
+}

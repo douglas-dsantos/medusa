@@ -1,0 +1,16 @@
+{
+  "release": "4.9.0",
+  "base_release": "4.8.0",
+  "alembic_head": "0022_scientific_platform_governance",
+  "sqlite_fresh_migration": "passed",
+  "sqlite_upgrade_from_0021": "passed",
+  "sqlite_preservation_check": "passed",
+  "sqlite_downgrade_reupgrade": "passed_disposable_database",
+  "alembic_check": "no_pending_operations",
+  "sqlite_immutability_triggers": "directly_tested_update_delete_blocked_in_all_three_tables",
+  "automated_tests_passed": 248,
+  "optional_postgresql_tests_skipped": 12,
+  "postgresql_live_validation": "not_run_environment_unavailable",
+  "scientific_validation": "not_in_scope_synthetic_software_tests_only",
+  "clinical_use": false
+}

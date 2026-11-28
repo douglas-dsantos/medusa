@@ -1,0 +1,34 @@
+{
+  "application_version": "4.29.0",
+  "focused_tests": {
+    "domain": 4,
+    "api": 3,
+    "passed": 7
+  },
+  "historical_regression": {
+    "collected": 560,
+    "modules": 70,
+    "passed": 522,
+    "skipped": 38,
+    "failed": 0,
+    "execution": "grouped; slow historical modules split and rerun individually"
+  },
+  "sqlite": {
+    "fresh_upgrade_head": "0039_profile_likelihood_diagnostics",
+    "alembic_check": "no new upgrade operations detected",
+    "integrity_check": "ok",
+    "foreign_key_check": [],
+    "downgrade_reupgrade": "validated in focused migration checks"
+  },
+  "external_validation": {
+    "metafor_5_2_1": "not executed; R/Rscript unavailable",
+    "postgresql": "not executed; no test server configured"
+  },
+  "scientific_scope": {
+    "synthetic_only": true,
+    "clinical_use_authorized": false,
+    "production_pooling_authorized": false,
+    "bootstrap_is_boundary_calibrated": false,
+    "finite_sample_coverage_guarantee": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "measurement_id": "MEA-SYN-001",
+  "subject_id": "SUBJ-SYN-001",
+  "domain_id": "DOM-002",
+  "variable_code": "SYNTHETIC_FEATURE_01",
+  "value": 1.25,
+  "unit": "arbitrary_unit",
+  "observed_at": "2026-01-01T10:00:00Z",
+  "method_id": "METHOD-SYN-01",
+  "source_dataset_id": "DATASET-SYN-01",
+  "provenance": "observed",
+  "quality_status": "review",
+  "uncertainty": null
+}

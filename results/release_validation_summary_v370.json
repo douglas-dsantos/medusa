@@ -1,0 +1,17 @@
+{
+  "version": "3.7.0",
+  "release": "Curated Import Mapping & Provenance Lineage",
+  "automated_tests_collected": 132,
+  "automated_test_suite": "passed",
+  "python_compileall": "passed",
+  "sqlite_fresh_migration": "passed",
+  "sqlite_upgrade_from_v360_revision_0009": "passed; existing node and import batch records preserved",
+  "sqlite_downgrade_and_reupgrade_revision_0010": "passed",
+  "alembic_schema_check": "no new upgrade operations detected",
+  "append_only_sql_triggers": "update and delete blocked on all five new tables",
+  "postgresql_live_validation": "not performed",
+  "external_catalogue_fetching": "not implemented",
+  "independent_legal_license_review": "not performed; source terms are recorded as an internal curator assessment",
+  "biological_external_validation": "not performed",
+  "scope": "synthetic fixtures and software-contract validation; not for clinical use"
+}

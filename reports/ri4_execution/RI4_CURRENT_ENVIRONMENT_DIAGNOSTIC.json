@@ -1,0 +1,107 @@
+{
+  "blockers": [
+    "Network endpoint unavailable: ENA.",
+    "Network endpoint unavailable: ENSEMBL.",
+    "Network endpoint unavailable: NCBI_GEO.",
+    "Network endpoint unavailable: PMC.",
+    "Required external tool is missing or not executable: salmon.",
+    "Required external tool is missing or not executable: fastqc.",
+    "Required external tool is missing or not executable: Rscript.",
+    "Rscript or required R package inspection failed."
+  ],
+  "created_at": "2026-11-10T01:45:57.525744+00:00",
+  "historical_versions_required": {
+    "DESeq2": "1.20.0",
+    "salmon": "0.14.1",
+    "tximport": "1.8.0"
+  },
+  "host": {
+    "available_memory_bytes": 4831404032,
+    "cpu_count": 3,
+    "machine": "x86_64",
+    "recommended_threads": 1,
+    "release": "6.18.57",
+    "system": "Linux"
+  },
+  "important_boundary": "A ready preflight verifies environment readiness only. It does not verify biological data, complete sample reconciliation, successful quantification, reproducibility, or biological validity.",
+  "network": {
+    "ENA": {
+      "elapsed_seconds": 5.006,
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "error_type": "gaierror",
+      "host": "www.ebi.ac.uk",
+      "ok": false
+    },
+    "ENSEMBL": {
+      "elapsed_seconds": 5.005,
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "error_type": "gaierror",
+      "host": "ftp.ensembl.org",
+      "ok": false
+    },
+    "NCBI_GEO": {
+      "elapsed_seconds": 0.001,
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "error_type": "gaierror",
+      "host": "www.ncbi.nlm.nih.gov",
+      "ok": false
+    },
+    "PMC": {
+      "elapsed_seconds": 0.002,
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "error_type": "gaierror",
+      "host": "pmc.ncbi.nlm.nih.gov",
+      "ok": false
+    }
+  },
+  "phase": "full",
+  "python": {
+    "executable": "/opt/pyvenv/bin/python",
+    "ok": true,
+    "required_minimum": "3.11",
+    "version": "3.13.5"
+  },
+  "r_packages": {
+    "available": false,
+    "error": "Rscript not found",
+    "packages": {}
+  },
+  "report_version": "1.0",
+  "status": "blocked",
+  "storage": {
+    "checked_existing_path": "/mnt/data",
+    "free_bytes": 31869829120,
+    "free_gib": 29.68,
+    "minimum_free_gib": 15.0,
+    "ok": true,
+    "workdir": "/mnt/data/medusa_ri4_runtime/GSE134986"
+  },
+  "tools": {
+    "Rscript": {
+      "available": false,
+      "command": "Rscript"
+    },
+    "fasterq_dump": {
+      "available": false,
+      "command": "fasterq-dump"
+    },
+    "fastqc": {
+      "available": false,
+      "command": "fastqc"
+    },
+    "multiqc": {
+      "available": false,
+      "command": "multiqc"
+    },
+    "salmon": {
+      "available": false,
+      "command": "salmon"
+    }
+  },
+  "warnings": [
+    "The FASTQ download command performs a second, exact space check after ENA run metadata is resolved.",
+    "Less than 8 GiB RAM is available; use one thread and process runs sequentially.",
+    "MultiQC is optional; per-sample FastQC reports can still be reviewed."
+  ],
+  "workflow": "MEDUSA V4.93.0-RI4 / GSE134986"
+}

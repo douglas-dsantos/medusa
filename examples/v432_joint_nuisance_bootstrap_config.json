@@ -1,0 +1,19 @@
+{
+  "benchmark_id": "MEDUSA-V432-JOINT-BOOTSTRAP-PILOT",
+  "configuration": {
+    "profile_grid_points": 21,
+    "joint_grid_points": 9,
+    "coverage_study": {
+      "rho_handling": "joint_estimated",
+      "study_counts": [3],
+      "true_tau_squared_values": [0.0],
+      "candidate_tau_grid": [0.0, 0.2, 0.4],
+      "replications": 10,
+      "bootstrap_replicates": 10,
+      "confidence_levels": [90, 95],
+      "effects_per_study": 3,
+      "true_rho": 0.35,
+      "seed": 43211
+    }
+  }
+}

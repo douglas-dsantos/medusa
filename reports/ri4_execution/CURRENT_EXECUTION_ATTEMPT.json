@@ -1,0 +1,20 @@
+{
+  "workflow": "MEDUSA V4.93.0-RI4 / GSE134986",
+  "attempted_at_utc": "2026-11-10T01:45:57Z",
+  "stage": "resolve",
+  "status": "blocked_before_download",
+  "failure": {
+    "type": "socket.gaierror",
+    "message": "Temporary failure in name resolution",
+    "affected_hosts": [
+      "www.ncbi.nlm.nih.gov",
+      "www.ebi.ac.uk",
+      "ftp.ensembl.org",
+      "pmc.ncbi.nlm.nih.gov"
+    ]
+  },
+  "remote_files_downloaded": 0,
+  "fastq_downloads_started": false,
+  "biological_analysis_run": false,
+  "interpretation": "Network resolution failed before metadata acquisition. No experimental results were generated."
+}

@@ -1,0 +1,24 @@
+{
+  "application_version": "4.30.0",
+  "base_version": "4.29.0",
+  "focused_domain_api_and_version_compatibility_tests": "46 passed",
+  "python_compileall": "passed",
+  "sqlite_fresh_migration": "passed through 0039_profile_likelihood_diagnostics",
+  "alembic_check": "no new upgrade operations detected",
+  "sqlite_integrity": "ok",
+  "sqlite_foreign_keys": "no violations",
+  "database_schema_change": false,
+  "lr_bootstrap_pilot": {
+    "replications_requested": 20,
+    "valid_replications": 20,
+    "failures": 0,
+    "seed": 20261110,
+    "status": "functional pilot only"
+  },
+  "historical_full_suite": "not rerun for V4.30.0; V4.29.0 baseline was 522 passed, 38 skipped, 0 failed across grouped execution",
+  "postgresql": "not tested; no server configured",
+  "metafor_external_validation": "not executed; R/Rscript unavailable",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

@@ -1,0 +1,28 @@
+{
+  "study_counts": [
+    3
+  ],
+  "sample_size_designs": [
+    "balanced_50"
+  ],
+  "true_tau_squared_values": [
+    0.2
+  ],
+  "random_effect_distributions": [
+    "normal"
+  ],
+  "true_mu": 0.0,
+  "population_variance": 10.0,
+  "outer_replications": 20,
+  "replications_per_batch": 1,
+  "pcd_predictive_draws": 1000,
+  "classical_predictive_draws": 1000,
+  "nagashima_bootstrap_draws": 1000,
+  "nagashima_grid_size": 25,
+  "confidence_levels": [
+    95
+  ],
+  "seed": 20261108,
+  "score_target_draws": 64,
+  "rank_pit_ensemble_size": 20
+}

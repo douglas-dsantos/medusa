@@ -1,0 +1,39 @@
+{
+  "schema": "medusa.v440.shard-resource-ledger.v1",
+  "shard_id": "smoke-shard-00",
+  "root_sha256": "150e53a2944a9aa0fdd64d5f2c672fecd4ff83695e4617fd82afaa588b72edeb",
+  "events": [
+    {
+      "event_index": 1,
+      "previous_event_sha256": "150e53a2944a9aa0fdd64d5f2c672fecd4ff83695e4617fd82afaa588b72edeb",
+      "invocation_label": "integrated-extension-paired-comparison-smoke",
+      "started_at_utc": "2026-11-08T21:06:34Z",
+      "wall_seconds": 1.0505856830000084,
+      "start_resources": {
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "python_version": "3.13.5",
+        "logical_cpu_count": 3,
+        "rss_current_mb": 142.5546875,
+        "rss_peak_process_lifetime_mb": 143.02734375,
+        "user_cpu_seconds": 2.448096,
+        "system_cpu_seconds": 0.43130999999999997,
+        "resource_source": "psutil+resource"
+      },
+      "end_resources": {
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "python_version": "3.13.5",
+        "logical_cpu_count": 3,
+        "rss_current_mb": 142.5546875,
+        "rss_peak_process_lifetime_mb": 143.02734375,
+        "user_cpu_seconds": 2.448176,
+        "system_cpu_seconds": 0.431324,
+        "resource_source": "psutil+resource"
+      },
+      "report_path": "/mnt/data/work_v440/MEDUSA_V4_39_0/results/v440_smoke/campaign.report.extension001.json",
+      "report_sha256": "fb7fa1517382f4c960c67296b0f366685dc7b50f05198e616d576272285578d3",
+      "throughput_note": "throughput and wall time describe this invocation only; peak RSS is process-lifetime high-water mark, not shard-exclusive memory",
+      "event_sha256": "b96c14c8188092648a0e2b285879f67de0cbf9a620730ce9f860d308481f2029"
+    }
+  ],
+  "single_writer_required": true
+}

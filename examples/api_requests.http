@@ -1,0 +1,123 @@
+@base = http://127.0.0.1:8000
+@token = REPLACE_WITH_ACCESS_TOKEN
+
+### Public health
+GET {{base}}/
+
+### Login (copy access_token into @token)
+POST {{base}}/auth/token
+Content-Type: application/json
+
+{
+  "username": "pesquisador01",
+  "password": "REPLACE_WITH_PASSWORD"
+}
+
+### Current authenticated identity
+GET {{base}}/auth/me
+Authorization: Bearer {{token}}
+
+### Biological domains
+GET {{base}}/domains
+Authorization: Bearer {{token}}
+
+### Mechanisms
+GET {{base}}/mechanisms
+Authorization: Bearer {{token}}
+
+### Create synthetic dataset
+POST {{base}}/datasets
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "dataset_id": "DATASET-SYN-001",
+  "name": "Synthetic validation cohort",
+  "version": "1.0",
+  "source_type": "synthetic",
+  "access_status": "approved"
+}
+
+### Create synthetic subject
+POST {{base}}/subjects
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "subject_id": "SUBJ-SYN-001",
+  "dataset_id": "DATASET-SYN-001",
+  "pseudonymization_method": "synthetic"
+}
+
+### Create measurement method
+POST {{base}}/methods
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "method_id": "METHOD-SYN-001",
+  "name": "Synthetic value generator",
+  "method_type": "synthetic",
+  "description": "Not a biological assay. Software contract test only."
+}
+
+### Create variable with ontology metadata
+POST {{base}}/variables
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "variable_code": "SYNTHETIC_FEATURE_01",
+  "domain_id": "DOM-002",
+  "display_name": "Synthetic feature 01",
+  "canonical_unit": "arbitrary_unit",
+  "allowed_units": ["arbitrary_unit"],
+  "context_of_use": "Software contract testing only",
+  "biological_scale": "organ",
+  "value_type": "numeric",
+  "measurement_kind": "direct",
+  "temporal_context": "snapshot",
+  "is_demo_only": true
+}
+
+### Register observed synthetic measurement (not a real observation)
+POST {{base}}/measurements
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "measurement_id": "MEA-SYN-001",
+  "subject_id": "SUBJ-SYN-001",
+  "dataset_id": "DATASET-SYN-001",
+  "domain_id": "DOM-002",
+  "variable_code": "SYNTHETIC_FEATURE_01",
+  "value": 1.25,
+  "unit": "arbitrary_unit",
+  "observed_at": "2026-01-01T10:00:00Z",
+  "method_id": "METHOD-SYN-001",
+  "provenance": "observed",
+  "quality_status": "valid"
+}
+
+### Read synthetic measurement
+GET {{base}}/measurements/MEA-SYN-001
+Authorization: Bearer {{token}}
+
+### Curator/admin: create a bibliographic source
+### Requires a curator or admin token, not the researcher token above.
+POST {{base}}/evidence-sources
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "source_id": "SRC-TEST-ARTICLE-001",
+  "source_type": "article",
+  "title": "Synthetic source registry example",
+  "authors": "Example Author",
+  "publication_year": 2025,
+  "doi": "10.5555/example.doi.001"
+}
+
+### Admin only: audit history
+GET {{base}}/audit-events
+Authorization: Bearer {{token}}

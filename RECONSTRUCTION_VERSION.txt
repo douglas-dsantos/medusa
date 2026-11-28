@@ -1,0 +1,3 @@
+MEDUSA reconstructed branch 4.93.0+reconstructed
+Verified application baseline: 4.63.0
+Historical V4.64–V4.83 chain: unavailable and not reconstructed here.

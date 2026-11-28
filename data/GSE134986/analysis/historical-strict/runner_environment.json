@@ -1,0 +1,12 @@
+{
+  "Rscript": {
+    "available": true,
+    "executable": "$HOME/.local/share/mamba/envs/medusa-ri4-historical/bin/Rscript",
+    "returncode": 0,
+    "stderr": "R scripting front-end version 3.5.1 (2018-07-02)",
+    "stdout": ""
+  },
+  "command_log_sha256": "1befad923dbb63f4418d0ec894284c9f26911c4d152afe9c3fb946676d1903ce",
+  "strict_reproduction": true,
+  "workflow_mode": "historical-strict"
+}

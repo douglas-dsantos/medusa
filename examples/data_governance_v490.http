@@ -1,0 +1,50 @@
+### Read current governance summary
+GET http://127.0.0.1:8000/governance/summary
+Authorization: Bearer {{MEDUSA_TOKEN}}
+
+### Register a draft dataset contract (curator/admin)
+POST http://127.0.0.1:8000/governance/data-contracts
+Authorization: Bearer {{MEDUSA_TOKEN}}
+Content-Type: application/json
+
+{
+  "contract_id": "CONTRACT-DATASET-1-0-0",
+  "resource_type": "dataset",
+  "contract_version": "1.0.0",
+  "status": "draft",
+  "required_fields": ["dataset_id", "name", "version", "source_type", "access_status"],
+  "field_types": {
+    "dataset_id": "string",
+    "name": "string",
+    "version": "string",
+    "source_type": "string",
+    "access_status": "string"
+  },
+  "classification_allowlist": ["synthetic", "public_authorized"],
+  "provenance_required": true,
+  "description": "Example contract; adapt and review before activation."
+}
+
+### Register a synthetic dataset classification attestation
+POST http://127.0.0.1:8000/governance/classifications
+Authorization: Bearer {{MEDUSA_TOKEN}}
+Content-Type: application/json
+
+{
+  "classification_id": "CLASS-DATASET-EXAMPLE-001",
+  "resource_type": "dataset",
+  "resource_id": "DATASET-SYN-001",
+  "classification": "synthetic",
+  "access_status": "approved",
+  "basis": "synthetic_generation",
+  "rationale": "Generated solely for software tests; confirm the dataset is actually synthetic before using this declaration.",
+  "terms_reviewed": false
+}
+
+### Record an immutable governance assessment (curator/admin)
+POST http://127.0.0.1:8000/governance/assessments
+Authorization: Bearer {{MEDUSA_TOKEN}}
+
+### Retrieve one assessment and verify its digest
+GET http://127.0.0.1:8000/governance/assessments/{{ASSESSMENT_ID}}
+Authorization: Bearer {{MEDUSA_TOKEN}}

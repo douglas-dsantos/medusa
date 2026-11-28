@@ -1,0 +1,40 @@
+### Operational readiness (curator/admin)
+GET http://127.0.0.1:8000/operations/database/readiness
+Authorization: Bearer {{token}}
+
+### Observability summary (viewer+)
+GET http://127.0.0.1:8000/operations/observability/summary
+Authorization: Bearer {{token}}
+
+### Derived operational alerts (curator/admin)
+GET http://127.0.0.1:8000/operations/alerts
+Authorization: Bearer {{token}}
+
+### Read-only promotion-ledger integrity scan (curator/admin)
+GET http://127.0.0.1:8000/operations/integrity/ledger
+Authorization: Bearer {{token}}
+
+### Run and persist an immutable ledger check
+POST http://127.0.0.1:8000/operations/integrity/ledger/checks
+Authorization: Bearer {{token}}
+
+### List operational checks
+GET http://127.0.0.1:8000/operations/checks?limit=100
+Authorization: Bearer {{token}}
+
+### Record a separately executed restore drill (admin)
+POST http://127.0.0.1:8000/operations/checks
+Authorization: Bearer {{admin_token}}
+Content-Type: application/json
+
+{
+  "check_type": "restore_drill",
+  "status": "pass",
+  "report": {
+    "database_engine": "sqlite",
+    "restore_performed": true,
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "alembic_revision": "0019_operational_observability_checks"
+  }
+}

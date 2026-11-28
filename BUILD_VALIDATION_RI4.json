@@ -1,0 +1,58 @@
+{
+  "release": "4.93.0-RI4",
+  "historical_application_core": "4.63.0",
+  "integration_base": "4.93.0-RI3",
+  "validation_date_local": "2026-11-09",
+  "tests": {
+    "ri4_test_file_collected": 20,
+    "ri4_plus_ri3_ri2_ri1_focused_group_passed": 51,
+    "selected_historical_core_group_passed": 59,
+    "total_selected_tests_passed": 110,
+    "full_historical_suite_executed": false
+  },
+  "software_checks": {
+    "python_compileall": true,
+    "workflow_cli_help": true,
+    "tool_audit_command": true,
+    "empty_dossier_stays_partial": true,
+    "empty_dossier_blocks_calibration": true,
+    "safe_https_redirect_allowlist_tested": true,
+    "fastq_input_and_quant_output_hash_validation_tested": true,
+    "paired_read_mate_order_validation_tested": true,
+    "bundle_artifact_hash_validation_tested": true
+  },
+  "external_tools": {
+    "salmon": false,
+    "Rscript": false,
+    "tximport": false,
+    "DESeq2": false,
+    "fastqc": false,
+    "multiqc": false,
+    "fasterq_dump": false
+  },
+  "network_and_empirical_data": {
+    "external_dns_available": false,
+    "geo_metadata_downloaded_in_build": false,
+    "geo_normalized_matrices_downloaded": false,
+    "fastq_downloaded": false,
+    "ensembl_reference_downloaded": false,
+    "supplementary_tables_downloaded": false,
+    "deseq2_empirical_analysis_executed": false,
+    "published_result_comparison_executed": false,
+    "all_automated_tests_use_synthetic_fixtures": true
+  },
+  "database_and_biology": {
+    "ri4_database_schema_change": false,
+    "postgresql_live_validation": false,
+    "biological_calibration": false,
+    "independent_biological_validation": false,
+    "clinical_use_authorized": false
+  },
+  "limitations": [
+    "Historical-strict checks declared tool versions, reference release and RI4 settings; it does not establish bit-for-bit reproduction because original command logs, original executable script and original index artifact are unavailable.",
+    "The manuscript phrase 'genes with more than 10 counts' is operationalized as rowSums(gene-level estimated counts) > 10; verify against the original script if recovered.",
+    "Salmon -l A and index k-mer 31 are recorded operational choices, not confirmed original submitter command-line details.",
+    "GEO submitter-normalized expression and Salmon/tximport differential-expression inputs remain separate artifact branches.",
+    "No real biological results are included in this build."
+  ]
+}

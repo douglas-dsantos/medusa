@@ -1,0 +1,66 @@
+{
+  "alembic_check": "no new upgrade operations detected",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "api_import_version": "4.32.0",
+  "application_version": "4.32.0",
+  "base_version": "4.31.0",
+  "clinical_use_authorized": false,
+  "database_schema_change": false,
+  "focused_tests": {
+    "compatibility_tests": 39,
+    "domain_tests": 13,
+    "execution": "grouped; profile API module and broader mixed group exceeded execution window and are not counted",
+    "isolated_api_integration_tests": 1,
+    "verified_total": 53
+  },
+  "joint_nuisance_bootstrap_pilot": {
+    "broader_attempt": "two study-counts and expanded truth grid exceeded the 120-second execution window; not treated as completed",
+    "scenarios": [
+      {
+        "coverage": {
+          "asymptotic_lr_90": 1.0,
+          "bootstrap_lr_90": 0.8888888889,
+          "joint_percentile_90": 1.0
+        },
+        "inner_bootstrap_replicates": 10,
+        "inner_candidate_bootstrap_failures": 1,
+        "model_fit_units": 530,
+        "outer_fit_failures": 0,
+        "outer_replications": 10,
+        "rho_estimated": true,
+        "study_count": 3,
+        "true_tau_squared": 0.0,
+        "unrestricted_rho_lower_boundary_count": 1,
+        "unrestricted_tau_zero_boundary_count": 7
+      },
+      {
+        "coverage": {
+          "asymptotic_lr_90": 0.9,
+          "bootstrap_lr_90": 0.9,
+          "joint_percentile_90": 0.5555555556
+        },
+        "inner_bootstrap_replicates": 10,
+        "inner_candidate_bootstrap_failures": 0,
+        "model_fit_units": 530,
+        "outer_fit_failures": 0,
+        "outer_replications": 10,
+        "rho_estimated": true,
+        "study_count": 5,
+        "true_tau_squared": 0.2,
+        "unrestricted_rho_lower_boundary_count": 0,
+        "unrestricted_tau_zero_boundary_count": 1
+      }
+    ],
+    "status": "functional_pilot_only_not_nominal_coverage_validation"
+  },
+  "metafor_external_validation": "not executed; R/Rscript not available",
+  "postgresql": "not tested; no live server configured",
+  "production_pooling_authorized": false,
+  "profile_api_module": "timeout; only the new V4.32 persistence/digest integration test was run and passed in isolation",
+  "python_compileall": "passed for src, tests, alembic",
+  "release_name": "Joint-Nuisance Bootstrap Confidence-Set Inversion",
+  "sqlite_foreign_keys": "no violations",
+  "sqlite_fresh_migration": "passed through 0039_profile_likelihood_diagnostics",
+  "sqlite_integrity": "ok",
+  "synthetic_only": true
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "medusa.v434.python-reference-fixture.v1",
+  "application_version": "4.34.0",
+  "fixture": {
+    "schema": "medusa.v434.synthetic-normal-normal-reference-fixture.v1",
+    "dataset_class": "synthetic",
+    "generator": "numpy.default_rng normal-normal DGP; PCG64; deterministic fixed seed",
+    "seed": 3141592,
+    "study_count": 5,
+    "true_mu": 0.25,
+    "true_tau_squared": 0.35,
+    "standard_errors": [
+      0.15,
+      0.22,
+      0.3,
+      0.42,
+      0.55
+    ],
+    "standard_normal_random_effects": [
+      1.175096241080593,
+      0.46490643646578067,
+      -0.3468423986415811,
+      1.1627975845573018,
+      -0.9656480036521531
+    ],
+    "standard_normal_sampling_errors": [
+      -1.0625580277314561,
+      -0.7540149736765516,
+      -0.563970402240358,
+      0.15317368842257428,
+      -0.1036085585830651
+    ],
+    "effects": [
+      0.7858126073456064,
+      0.3591590627719678,
+      -0.12438585092463098,
+      1.002253277321133,
+      -0.37826977042038656
+    ],
+    "bootstrap_draws": 25000,
+    "confidence_level": 95,
+    "generation_equation": "y_i = true_mu + sqrt(true_tau_squared) * u_i + standard_error_i * epsilon_i; u_i and epsilon_i are independent standard normal draws from the seeded generator"
+  },
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "configuration": {
+    "nagashima_draws": 25000,
+    "pcd_draws": 25000,
+    "nagashima_grid_size": 61,
+    "seed": 3141592,
+    "confidence_level": 95
+  },
+  "nagashima": {
+    "interval": {
+      "lower": -1.1306257052554287,
+      "upper": 1.8488539296071922,
+      "width": 2.9794796348626207
+    },
+    "tau_squared_distribution": {
+      "mean": 0.45580859336153845,
+      "standard_deviation": 1.1372165480460887,
+      "skewness": 19.744145061700074,
+      "quantiles": {
+        "0.025": 0.008012614932570813,
+        "0.1": 0.04149618070397726,
+        "0.25": 0.09552320557492686,
+        "0.5": 0.2120204416229313,
+        "0.75": 0.46848127292049224,
+        "0.9": 0.9622707012316195,
+        "0.975": 2.259599275672299
+      }
+    },
+    "diagnostics": {
+      "observed_cochran_q": 12.260216316933668,
+      "cdf_at_tau_squared_zero": 0.9844824207827861,
+      "confidence_distribution_mass_at_zero": 0.01476,
+      "grid_points_evaluated": 61,
+      "grid_upper_tau_squared": 77.44000000000001,
+      "upper_bracket_expansions": 4,
+      "max_quadrature_error_estimate": 3.037026389134062e-07,
+      "inversion": "generalized-Q confidence distribution; PCHIP interpolation on adaptive geometric grid; clipped at zero"
+    }
+  },
+  "pcd_full": {
+    "lower": -1.221948439467013,
+    "upper": 1.9587219036677674,
+    "width": 3.1806703431347803
+  },
+  "pcd_fixed": {
+    "lower": -0.625330892188689,
+    "upper": 1.3338003242797531,
+    "width": 1.959131216468442
+  },
+  "hts_dl": {
+    "lower": -1.0225856559957278,
+    "upper": 1.8196887852014156,
+    "width": 2.8422744411971435,
+    "tau_squared_dl": 0.1500788518033871,
+    "variance_of_mean": 0.04933249117274751,
+    "degrees_of_freedom": 3.0
+  },
+  "partlett_riley_hk": {
+    "lower": -1.0680452843540085,
+    "upper": 1.862154054841921,
+    "width": 2.9301993391959296,
+    "tau_squared_reml": 0.1565706153206686,
+    "hartung_knapp_se": 0.23530621387471232,
+    "degrees_of_freedom": 3.0
+  },
+  "execution_seconds": 5.641064006999841,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "interpretation": "Python reference endpoints for later comparison with pimeta and edgemeta; Monte Carlo streams differ across implementations, so predeclare tolerances and compare methods, not bitwise draws."
+}

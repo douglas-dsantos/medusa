@@ -1,0 +1,51 @@
+{
+  "application_version": "4.31.0",
+  "base_version": "4.30.0",
+  "release_name": "Bootstrap Coverage & Small-Sample Calibration Pilot",
+  "focused_tests": {
+    "interval_coverage_domain": "4 passed",
+    "profile_likelihood_domain": "4 passed",
+    "profile_likelihood_api": "4 passed",
+    "application_version_and_operations_compatibility": "39 passed",
+    "total": "51 passed"
+  },
+  "execution_mode": "tests were executed in focused groups, not one monolithic full-suite run",
+  "python_compileall": "passed for src, tests, alembic",
+  "sqlite_fresh_migration": "passed through 0039_profile_likelihood_diagnostics",
+  "alembic_check": "no new upgrade operations detected",
+  "sqlite_integrity": "ok",
+  "sqlite_foreign_keys": "no violations",
+  "database_schema_change": false,
+  "coverage_pilot": {
+    "result_file": "results/v431_interval_coverage_pilot.json",
+    "study_counts": [
+      3,
+      10
+    ],
+    "true_tau_squared_values": [
+      0.0,
+      0.2
+    ],
+    "outer_replications_per_scenario": 10,
+    "inner_bootstrap_replications_per_outer_sample": 10,
+    "confidence_levels": [
+      90,
+      95
+    ],
+    "scenario_count": 4,
+    "estimated_model_fit_units": 840,
+    "outer_fit_failures": 0,
+    "percentile_bootstrap_failures": 0,
+    "candidate_lr_bootstrap_failures": 0,
+    "execution_seconds": 11.301,
+    "status": "functional_smoke_test_only"
+  },
+  "broader_pilot_attempt": "An attempted run with six study counts, three tau-squared values, 10 outer replications and 20 bootstrap replications exceeded the 300-second execution limit and was not treated as completed evidence.",
+  "historical_full_suite": "not rerun for V4.31.0",
+  "postgresql": "not tested; no configured server",
+  "metafor_external_validation": "not executed; R/Rscript unavailable",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "validation_note": "Domain, API and compatibility tests were executed in focused groups."
+}

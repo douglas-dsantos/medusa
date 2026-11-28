@@ -1,0 +1,18 @@
+{
+  "study_counts": [3, 5, 10, 20, 30, 100],
+  "sample_size_designs": ["balanced_50", "balanced_100", "balanced_500", "mixed_50_100_500"],
+  "true_tau_squared_values": [0.2],
+  "random_effect_distributions": ["normal", "skew_normal_0_75", "bimodal"],
+  "true_mu": 0.0,
+  "population_variance": 10.0,
+  "outer_replications": 10000,
+  "replications_per_batch": 2,
+  "pcd_predictive_draws": 1000,
+  "classical_predictive_draws": 1000,
+  "nagashima_bootstrap_draws": 1000,
+  "nagashima_grid_size": 25,
+  "confidence_levels": [95],
+  "seed": 20261120,
+  "score_target_draws": 64,
+  "rank_pit_ensemble_size": 20
+}

@@ -1,0 +1,92 @@
+### 1) Stage a synthetic source batch (researcher/curator/admin)
+POST http://localhost:8000/biological-network/imports
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "import_id": "IMPORT-DEMO-001",
+  "source_catalog": "generic",
+  "source_release": "demo-release-1",
+  "source_uri": "https://example.org/demo-records",
+  "data_format": "json",
+  "mapping_profile": {
+    "source_identifier_path": "accession",
+    "label_path": "label",
+    "identifier_namespace": "generic"
+  },
+  "staged_records": [
+    {"accession": "DEMO:GENE-A", "label": "Synthetic gene A", "kind": "gene"}
+  ],
+  "notes": "Synthetic API example only; no real source has been queried."
+}
+
+### 2) Curator records an independent source-terms assessment
+POST http://localhost:8000/biological-network/imports/IMPORT-DEMO-001/license-reviews
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "review_id": "LICENSE-DEMO-001",
+  "decision": "approved_for_ingestion",
+  "license_name": "Synthetic test terms",
+  "license_reference": "https://example.org/synthetic-terms",
+  "terms_checked": true,
+  "ingestion_permitted": true,
+  "redistribution_allowed": false,
+  "derivative_allowed": false,
+  "attribution_required": false,
+  "attribution_text": "",
+  "notes": "Fixture for demonstrating the API only; not a real license review."
+}
+
+### 3) Inspect local candidates; this endpoint does not mutate the registry
+GET http://localhost:8000/biological-network/imports/IMPORT-DEMO-001/mapping-suggestions
+Authorization: Bearer {{access_token}}
+
+### 4) Submit a canonical node proposal
+POST http://localhost:8000/biological-network/imports/IMPORT-DEMO-001/mappings
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "mapping_id": "MAP-DEMO-001",
+  "record_index": 0,
+  "source_identifier": "DEMO:GENE-A",
+  "canonical_entity_type": "node",
+  "mapping_status": "new",
+  "mapping_strategy": "manual",
+  "proposed_payload": {
+    "node_id": "MEDUSA-DEMO-GENE-A",
+    "label": "Synthetic gene A",
+    "node_type": "gene",
+    "organism_code": "synthetic_fixture",
+    "identifiers": [{"namespace": "generic", "value": "DEMO:GENE-A"}],
+    "description": "Synthetic test node.",
+    "synthetic": true
+  }
+}
+
+### 5) Independent curator approves the mapping
+POST http://localhost:8000/biological-network/import-mappings/MAP-DEMO-001/reviews
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "review_id": "MAP-REVIEW-DEMO-001",
+  "decision": "approve",
+  "rationale": "Synthetic test mapping; identity manually checked for the fixture."
+}
+
+### 6) Promote and create immutable lineage
+POST http://localhost:8000/biological-network/imports/IMPORT-DEMO-001/promote
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "promotion_id": "PROMOTION-DEMO-001",
+  "mapping_ids": ["MAP-DEMO-001"]
+}
+
+### 7) Inspect canonical entity lineage
+GET http://localhost:8000/biological-network/provenance/node/MEDUSA-DEMO-GENE-A
+Authorization: Bearer {{access_token}}

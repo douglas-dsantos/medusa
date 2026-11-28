@@ -1,0 +1,179 @@
+{
+  "configuration": {
+    "cluster_size_design": "unbalanced",
+    "effects_per_study": 3,
+    "max_within_study_se": 0.9,
+    "min_within_study_se": 0.2,
+    "number_of_studies": 12,
+    "replications": 1000,
+    "sampling_distribution": "student_t",
+    "sampling_t_df": 5,
+    "seed": 20261107,
+    "study_effect_distribution": "normal",
+    "true_mean": 0.0,
+    "true_tau_squared": 0.25,
+    "true_within_cluster_correlation": 0.6,
+    "within_study_se_design": "heterogeneous",
+    "working_tau_squared": 0.25,
+    "working_within_cluster_correlation": 0.1
+  },
+  "cr0_reference_crosscheck": {
+    "absolute_variance_difference": 8.673617379884035e-18,
+    "medusa_CR0_variance": 0.013037506734833157,
+    "medusa_coefficient": 0.723529411764706,
+    "reference_CR0_variance": 0.013037506734833148,
+    "reference_coefficient": 0.7235294117647058,
+    "reference_implementation": "statsmodels.WLS + cov_cluster(use_correction=False)",
+    "reference_version": "0.14.6",
+    "status": "passed",
+    "tolerance": 1e-10
+  },
+  "method_version": "1.0.0",
+  "release": "4.25.0",
+  "simulation": {
+    "clinical_use_authorized": false,
+    "data_generating_process": {
+      "cluster_size_design": "unbalanced",
+      "independent_clusters": 12,
+      "maximum_effects_per_cluster": 3,
+      "maximum_true_covariance_condition_number": 72.55215365443358,
+      "maximum_working_covariance_condition_number": 29.24644642229588,
+      "minimum_true_covariance_eigenvalue": 0.01703282618697625,
+      "minimum_working_covariance_eigenvalue": 0.03832302956024021,
+      "observed_cluster_size_counts_across_replications": {
+        "2": 5986,
+        "3": 6014
+      },
+      "sampling_distribution": "student_t",
+      "sampling_t_df": 5.0,
+      "study_effect_distribution": "normal",
+      "study_effect_t_df": null,
+      "true_covariance_example": [
+        [
+          0.7144361513557169,
+          0.3737609932463256
+        ],
+        [
+          0.3737609932463256,
+          0.34160919228262326
+        ]
+      ],
+      "true_covariance_positive_definite": true,
+      "true_mean": 0.0,
+      "true_tau_squared": 0.25,
+      "true_within_cluster_sampling_correlation": 0.6,
+      "within_study_se_design": "heterogeneous",
+      "working_covariance_example": [
+        [
+          0.7144361513557169,
+          0.27062683220772094
+        ],
+        [
+          0.27062683220772094,
+          0.34160919228262326
+        ]
+      ],
+      "working_covariance_matches_true_covariance": false,
+      "working_covariance_positive_definite": true,
+      "working_covariance_tau_squared": 0.25,
+      "working_within_cluster_correlation": 0.1
+    },
+    "dependence_inference_method_version": "1.0.0",
+    "estimator_results": [
+      {
+        "bias": 0.0056284173810610735,
+        "bias_monte_carlo_se": 0.005910198960618127,
+        "convergence_failures": 0,
+        "coverage_monte_carlo_se": 0.008480330182251158,
+        "estimator": "working_model",
+        "mean_interval_width": 0.6768743006424349,
+        "mean_satterthwaite_df": null,
+        "mean_standard_error": 0.17267518841711713,
+        "minimum_satterthwaite_df": null,
+        "nominal_95_coverage": 0.922,
+        "root_mean_squared_error": 0.1868882029036422,
+        "valid_replication_rate": 1.0,
+        "valid_replications": 1000
+      },
+      {
+        "bias": 0.0056284173810610735,
+        "bias_monte_carlo_se": 0.005910198960618127,
+        "convergence_failures": 0,
+        "coverage_monte_carlo_se": 0.007568289106528638,
+        "estimator": "CR0",
+        "mean_interval_width": 0.7502971736641271,
+        "mean_satterthwaite_df": 11.0,
+        "mean_standard_error": 0.17044575930554845,
+        "minimum_satterthwaite_df": 11.0,
+        "nominal_95_coverage": 0.939,
+        "root_mean_squared_error": 0.1868882029036422,
+        "valid_replication_rate": 1.0,
+        "valid_replications": 1000
+      },
+      {
+        "bias": 0.0056284173810610735,
+        "bias_monte_carlo_se": 0.005910198960618127,
+        "convergence_failures": 0,
+        "coverage_monte_carlo_se": 0.0071473071852271785,
+        "estimator": "CR1_G",
+        "mean_interval_width": 0.7836598395698182,
+        "mean_satterthwaite_df": 11.0,
+        "mean_standard_error": 0.17802478948499367,
+        "minimum_satterthwaite_df": 11.0,
+        "nominal_95_coverage": 0.946,
+        "root_mean_squared_error": 0.1868882029036422,
+        "valid_replication_rate": 1.0,
+        "valid_replications": 1000
+      },
+      {
+        "bias": 0.0056284173810610735,
+        "bias_monte_carlo_se": 0.005910198960618127,
+        "convergence_failures": 0,
+        "coverage_monte_carlo_se": 0.0071473071852271785,
+        "estimator": "CR2_Satterthwaite",
+        "mean_interval_width": 0.787886010021917,
+        "mean_satterthwaite_df": 10.631441506641421,
+        "mean_standard_error": 0.17821804303452582,
+        "minimum_satterthwaite_df": 9.976194172798467,
+        "nominal_95_coverage": 0.946,
+        "root_mean_squared_error": 0.1868882029036422,
+        "valid_replication_rate": 1.0,
+        "valid_replications": 1000
+      }
+    ],
+    "execution": {
+      "CR0": "uncorrected_cluster_sandwich; t_reference_df=G-1",
+      "CR1_G": "CR0_variance_times_G_over_G_minus_1; t_reference_df=G-1",
+      "CR2": "bias_reduced_linearization_under_whitened_identity_target; scalar_Satterthwaite_df",
+      "confidence_level": 0.95,
+      "independent_unit": "study_cluster",
+      "replications": 1000,
+      "rng": "numpy.default_rng/PCG64",
+      "satterthwaite_assumption": "quadratic-form approximation under the declared whitened Gaussian working target",
+      "seed": 20261107,
+      "working_estimator": "intercept_only_weighted_GLS"
+    },
+    "interpretation_limits": [
+      "Synthetic-only operating-characteristic benchmark; not a real evidence synthesis.",
+      "The number of independent units is the number of study clusters, not the number of effect-size rows.",
+      "CR0 and CR1_G are included as transparent comparators and can have poor small-sample coverage.",
+      "CR2 is a scalar intercept-only implementation using a whitened identity working target; it is not a complete clubSandwich-compatible implementation.",
+      "The Satterthwaite degrees of freedom rely on a quadratic-form approximation under the stated working model; misspecification and non-normality are stress tests, not guaranteed coverage conditions.",
+      "The working covariance is analyst-specified and may differ from the true simulation covariance; robust inference is not guaranteed under few clusters.",
+      "No moderators, multi-parameter contrasts, meta-regression, or production covariance estimation are implemented.",
+      "No automatic pooling or adjustment is enabled in the production evidence-synthesis workflow.",
+      "Simulation performance is not biological, clinical, causal, or therapeutic validation."
+    ],
+    "production_pooling_authorized": false,
+    "schema": "medusa.synthetic-dependence-inference.v1",
+    "synthetic_only": true
+  },
+  "software": {
+    "Rscript": "not available; CR2 external check not run",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6"
+  }
+}

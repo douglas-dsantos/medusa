@@ -1,0 +1,94 @@
+{
+  "schema": "medusa.v438.predictive-method-smoke-test.v1",
+  "dataset_class": "synthetic",
+  "seed": 20261120,
+  "study_count": 3,
+  "sample_size_design": "balanced_50",
+  "true_tau_squared": 0.2,
+  "observed_effects": [
+    1.1664904390732849,
+    -0.9945358056703819,
+    1.4293352108384907
+  ],
+  "observed_standard_errors": [
+    1.0192193815056707,
+    0.9732189300491934,
+    0.7645679548501813
+  ],
+  "method_count": 10,
+  "methods": {
+    "nagashima_parametric_bootstrap": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 13.543452839694247,
+      "crps": 0.5761296191254587,
+      "crps_target_mcse": 0.017739265177965997,
+      "rank_pit_count": 64
+    },
+    "pcd_full": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 13.144159295667547,
+      "crps": 0.5685691735449606,
+      "crps_target_mcse": 0.017467472858730577,
+      "rank_pit_count": 64
+    },
+    "pcd_fixed": {
+      "coverage_conditional_95": 0.9999669850433908,
+      "interval_width_95": 4.681852653382557,
+      "crps": 0.4710211243024467,
+      "crps_target_mcse": 0.022979297381962548,
+      "rank_pit_count": 64
+    },
+    "hts_dl_t_k_minus_2": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 30.843105157554447,
+      "crps": 0.6530940970157982,
+      "crps_target_mcse": 0.01634309360395718,
+      "rank_pit_count": 64
+    },
+    "hts_reml_t_k_minus_2": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 30.849477312504575,
+      "crps": 0.65527715687679,
+      "crps_target_mcse": 0.015819253518556946,
+      "rank_pit_count": 64
+    },
+    "hts_hksj_reml_t_k_minus_2": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 30.875742556465518,
+      "crps": 0.7261236040516964,
+      "crps_target_mcse": 0.018065656454633205,
+      "rank_pit_count": 64
+    },
+    "hts_dl_t_k_minus_1": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 10.44428083409381,
+      "crps": 0.5265444678674593,
+      "crps_target_mcse": 0.01978101194748894,
+      "rank_pit_count": 64
+    },
+    "hts_hksj_reml_t_k_minus_1": {
+      "coverage_conditional_95": 1.0,
+      "interval_width_95": 10.455332709648504,
+      "crps": 0.5097023210354574,
+      "crps_target_mcse": 0.018403314540624098,
+      "rank_pit_count": 64
+    },
+    "hts_dl_z": {
+      "coverage_conditional_95": 0.9999674174776209,
+      "interval_width_95": 4.757626414446371,
+      "crps": 0.4650132546259862,
+      "crps_target_mcse": 0.02382432623995966,
+      "rank_pit_count": 64
+    },
+    "wang_lee_ensemble": {
+      "coverage_conditional_95": 0.8340664283793899,
+      "interval_width_95": 1.6700193032092783,
+      "crps": 0.55316453641136,
+      "crps_target_mcse": 0.02358351665532596,
+      "rank_pit_count": 64
+    }
+  },
+  "interpretation": "single-dataset execution smoke test only; not a coverage or method-superiority experiment",
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

@@ -1,0 +1,44 @@
+{
+  "release": "3.4.0",
+  "mechanistic_engine_version": "0.2.0",
+  "test_suite": {
+    "pytest_collected": 112,
+    "pytest_passed": 112,
+    "status": "passed"
+  },
+  "static_checks": {
+    "compileall_src_tests_scripts": "passed",
+    "editable_package_metadata": "passed",
+    "package_version": "3.4.0"
+  },
+  "database": {
+    "dialect_tested": "SQLite",
+    "fresh_alembic_upgrade": "passed",
+    "alembic_head": "0007_mechanistic_modeling",
+    "new_migration_required": false,
+    "postgresql_real_server_tested": false
+  },
+  "synthetic_demo": {
+    "status": "passed",
+    "morris_trajectories": 20,
+    "parameter_uncertainty_samples": 500,
+    "numerical_convergence": "consistent_under_tested_tolerances",
+    "linear_invariant_count": 1,
+    "final_state": {
+      "time": 10.0,
+      "A": 0.00673794832811274,
+      "B": 0.21432889166858948,
+      "C": 0.7789331600032977
+    }
+  },
+  "scientific_and_operational_limits": [
+    "Synthetic-only workflow; no patient or animal data.",
+    "No formal structural or practical identifiability assessment.",
+    "No proof of physical or elemental mass conservation.",
+    "No formal stability proof or automatic stiff-solver selection.",
+    "Morris is a screening method, not Sobol variance decomposition.",
+    "Uncertainty ensemble assumes independent uniform parameter ranges.",
+    "SBML import/export not implemented in this release.",
+    "No clinical use, diagnosis, prognosis, therapy or rejuvenation claim."
+  ]
+}

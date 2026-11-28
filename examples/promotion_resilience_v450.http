@@ -1,0 +1,46 @@
+### Execute once; keep the same Idempotency-Key on network retries.
+POST http://127.0.0.1:8000/biological-network/promotion-plans/PLAN-IMPORT-001/execute
+Authorization: Bearer <CURATOR_TOKEN>
+Idempotency-Key: medusa-promo-IMPORT-001-attempt-001
+Content-Type: application/json
+
+{
+  "execution_id": "EXEC-IMPORT-001-001",
+  "promotion_id": "PROMO-IMPORT-001-001"
+}
+
+### Retry the exact same request with the same Idempotency-Key.
+POST http://127.0.0.1:8000/biological-network/promotion-plans/PLAN-IMPORT-001/execute
+Authorization: Bearer <CURATOR_TOKEN>
+Idempotency-Key: medusa-promo-IMPORT-001-attempt-001
+Content-Type: application/json
+
+{
+  "execution_id": "EXEC-IMPORT-001-001-RETRY",
+  "promotion_id": "PROMO-IMPORT-001-001"
+}
+
+### Query operational status.
+GET http://127.0.0.1:8000/biological-network/promotion-resilience/summary
+Authorization: Bearer <CURATOR_TOKEN>
+
+### Export the promotion ledger (ledger-only archive, not a full database backup).
+GET http://127.0.0.1:8000/biological-network/promotion-ledger/backup
+Authorization: Bearer <CURATOR_TOKEN>
+
+### Restore a previously exported JSON archive (admin only).
+POST http://127.0.0.1:8000/biological-network/promotion-ledger/restore
+Authorization: Bearer <ADMIN_TOKEN>
+Content-Type: application/json
+
+<PASTE_VERIFIED_BACKUP_JSON_HERE>
+
+### Reconcile an interrupted execution only after its 15-minute lease expires.
+POST http://127.0.0.1:8000/biological-network/promotion-executions/EXEC-IMPORT-001-INTERRUPTED/reconcile
+Authorization: Bearer <CURATOR_TOKEN>
+Content-Type: application/json
+
+{
+  "reconciliation_id": "RECON-IMPORT-001-INTERRUPTED-01",
+  "rationale": "Lease expired; operator reviewed promotion and lineage records before classifying execution."
+}

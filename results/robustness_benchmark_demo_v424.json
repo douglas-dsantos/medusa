@@ -1,0 +1,115 @@
+{
+  "configuration": {
+    "effect_distribution": "skew_normal",
+    "max_within_study_se": 1.0,
+    "min_within_study_se": 0.25,
+    "number_of_studies": 8,
+    "replications": 1000,
+    "sampling_distribution": "student_t",
+    "sampling_t_df": 5,
+    "seed": 20261107,
+    "shared_control_correlation": 0.5,
+    "skew_normal_shape": 6,
+    "true_mean": 0.5,
+    "true_tau_squared": 0.25,
+    "within_study_dependence": "shared_control_two_arm",
+    "within_study_se_design": "heterogeneous"
+  },
+  "release": "4.24.0",
+  "result": {
+    "clinical_use_authorized": false,
+    "data_generating_process": {
+      "contamination_probability": null,
+      "contrasts_per_study": 2,
+      "covariance_matrix_example": [
+        [
+          0.9541825847948583,
+          0.32134973438341086
+        ],
+        [
+          0.32134973438341086,
+          0.8365845251959587
+        ]
+      ],
+      "covariance_positive_definite": true,
+      "effect_distribution": "skew_normal",
+      "effect_t_df": null,
+      "maximum_observed_block_condition_number": 4.214834036112501,
+      "minimum_observed_block_eigenvalue": 0.2825890205979922,
+      "number_of_studies": 8,
+      "random_effects_between_contrasts": "independent_within_study_by_design",
+      "sampling_distribution": "student_t",
+      "sampling_error_covariance": "known_block_diagonal_shared_control_structure",
+      "sampling_t_df": 5.0,
+      "shared_control_correlation_assumption": 0.5,
+      "skew_normal_shape": 6.0,
+      "total_contrasts": 16,
+      "true_mean": 0.5,
+      "true_tau_squared": 0.25,
+      "within_study_dependence": "shared_control_two_arm",
+      "within_study_se_design": "heterogeneous"
+    },
+    "estimator_results": [
+      {
+        "bias": -0.0012652958439332389,
+        "bias_monte_carlo_se": 0.006748958148653511,
+        "convergence_failures": 0,
+        "coverage_monte_carlo_se": 0.008771772910877251,
+        "empirical_standard_deviation": 0.2134207958289834,
+        "estimator": "naive_independence",
+        "mean_interval_width": 0.7505844273786132,
+        "nominal_95_coverage": 0.916,
+        "root_mean_squared_error": 0.21331781132797378,
+        "valid_replication_rate": 1.0,
+        "valid_replications": 1000
+      },
+      {
+        "bias": -0.0014095821268387046,
+        "bias_monte_carlo_se": 0.006767443273325801,
+        "convergence_failures": 0,
+        "coverage_monte_carlo_se": 0.007683163410991592,
+        "empirical_standard_deviation": 0.21400534679694952,
+        "estimator": "gls_known_covariance",
+        "mean_interval_width": 0.8365830429400464,
+        "nominal_95_coverage": 0.937,
+        "root_mean_squared_error": 0.21390296185653263,
+        "valid_replication_rate": 1.0,
+        "valid_replications": 1000
+      }
+    ],
+    "execution": {
+      "confidence_level": 0.95,
+      "covariance_knowledge": "oracle_known_from_simulation_design",
+      "interval_distribution": "normal_z",
+      "replications": 1000,
+      "rng": "numpy.default_rng/PCG64",
+      "seed": 20261107
+    },
+    "gls_independent_reference_cross_validation": {
+      "absolute_estimate_difference": 4.440892098500626e-16,
+      "absolute_standard_error_difference": 5.551115123125783e-17,
+      "medusa_estimate": 1.1217988716079372,
+      "medusa_standard_error": 0.356192295806418,
+      "reference_estimate": 1.1217988716079368,
+      "reference_implementation": "statsmodels.GLS",
+      "reference_standard_error": 0.3561922958064179,
+      "reference_version": "0.14.6",
+      "status": "passed",
+      "tolerance": 1e-10
+    },
+    "interpretation_limits": [
+      "Synthetic-only operating-characteristic benchmark; not a real evidence synthesis.",
+      "The shared-control correlation is an explicit simulation input, not inferred from arm sample sizes or clinical data.",
+      "Random effects are independent across contrasts within a study; only sampling errors share the specified correlation.",
+      "GLS is supplied the true covariance structure and true tau-squared (oracle benchmark); this does not test estimation of unknown covariance or heterogeneity.",
+      "The naive estimator intentionally ignores off-diagonal covariance and is included as a comparator, not a recommended analysis.",
+      "Normal-z intervals are exact only under the corresponding Gaussian known-covariance assumptions; non-normal coverage is an empirical stress test.",
+      "No automatic pooling or adjustment is enabled in the production evidence-synthesis workflow.",
+      "Simulation performance is not biological, clinical, causal, or therapeutic validation."
+    ],
+    "production_pooling_authorized": false,
+    "robustness_method_version": "1.0.0",
+    "schema": "medusa.synthetic-robustness-dependence.v1",
+    "synthetic_only": true
+  }
+}

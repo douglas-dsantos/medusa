@@ -1,0 +1,352 @@
+{
+  "input_digest": "2b84d90b85d2261b1202b8d8292908185e5595c6f8d9348eaa0d3a3361804b20",
+  "notice": "Synthetic mathematical fixture only; not a validated biological model or clinical result.",
+  "release": "3.4.0",
+  "result": {
+    "clinical_use": false,
+    "engine": "restricted_mass_action_ode",
+    "engine_version": "0.2.0",
+    "global_sensitivity": {
+      "causal_effect_estimated": false,
+      "delta": 0.6666666666666666,
+      "interpretation": "Global screening over declared parameter ranges; mu_star ranks influence, sigma reflects effect variability/interactions/nonlinearity.",
+      "levels": 4,
+      "method": "Morris_elementary_effects",
+      "outputs": {
+        "A": {
+          "k1": {
+            "mu": -0.5602177393307086,
+            "mu_star": 0.5602177393307086,
+            "n_effects": 20,
+            "relative_mu_star_percent": 99.99999988022755,
+            "sigma": 0.43723618037882583
+          },
+          "k2": {
+            "mu": -6.709865367941767e-10,
+            "mu_star": 6.709865367941767e-10,
+            "n_effects": 20,
+            "relative_mu_star_percent": 1.1977245433037276e-07,
+            "sigma": 1.094984295405479e-09
+          }
+        },
+        "B": {
+          "k1": {
+            "mu": 0.07212865189542893,
+            "mu_star": 0.14775914054178182,
+            "n_effects": 20,
+            "relative_mu_star_percent": 16.121097803605082,
+            "sigma": 0.2858387458214798
+          },
+          "k2": {
+            "mu": -0.7687984186384569,
+            "mu_star": 0.7687984186384569,
+            "n_effects": 20,
+            "relative_mu_star_percent": 83.8789021963949,
+            "sigma": 0.525617333847356
+          }
+        },
+        "C": {
+          "k1": {
+            "mu": 0.48808908743527973,
+            "mu_star": 0.48808908743527973,
+            "n_effects": 20,
+            "relative_mu_star_percent": 38.8331560952027,
+            "sigma": 0.43888654167270813
+          },
+          "k2": {
+            "mu": 0.7687984193094434,
+            "mu_star": 0.7687984193094434,
+            "n_effects": 20,
+            "relative_mu_star_percent": 61.1668439047973,
+            "sigma": 0.5256173340959571
+          }
+        }
+      },
+      "parameter_ranges": {
+        "k1": [
+          0.05,
+          1.0
+        ],
+        "k2": [
+          0.02,
+          0.8
+        ]
+      },
+      "seed": 2026,
+      "trajectories": 20
+    },
+    "interpretation_limits": [
+      "The model is a mathematical hypothesis, not a validated biological mechanism.",
+      "Unit validation covers only the restricted unit vocabulary and mass-action contract.",
+      "Linear invariants are algebraic consequences of stoichiometry, not proof of elemental mass conservation.",
+      "Numerical convergence checks compare tolerances and two solvers; they are not a formal stability proof.",
+      "Morris screening and parameter ensembles depend on declared ranges and sampling assumptions.",
+      "The local sensitivity screen uses simulated states, not noisy experimental observations.",
+      "Numerical rank is not a proof of structural or practical identifiability.",
+      "No biological age, rejuvenation, treatment effect, diagnosis, or clinical prediction is estimated."
+    ],
+    "linear_conservation_check": {
+      "linear_invariant_count": 1,
+      "linear_invariants": [
+        {
+          "final_value": 0.9999999999999997,
+          "initial_value": 1.0,
+          "invariant_id": "linear_invariant_1",
+          "max_absolute_drift": 3.3306690738754696e-16,
+          "max_relative_drift": 3.3306690738754696e-16,
+          "state_coefficients": {
+            "A": 1.0,
+            "B": 1.0,
+            "C": 0.9999999999999997
+          }
+        }
+      ],
+      "method": "left_null_space_of_stoichiometric_matrix",
+      "note": "These are algebraic linear invariants of the declared stoichiometry, not proof of elemental or physical mass balance.",
+      "physical_mass_balance_claim": false,
+      "status": "invariants_detected",
+      "stoichiometric_matrix": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "stoichiometric_rank": 2
+    },
+    "local_sensitivity": {
+      "k1": {
+        "final_state_local_elasticities": {
+          "A": -5.002082703031829,
+          "B": -0.40469142981555456,
+          "C": 0.1546228182217924
+        },
+        "finite_difference_step": 0.005,
+        "normalized_sensitivity_norm": 10.001479451997396,
+        "relative_perturbation_requested": 0.01
+      },
+      "k2": {
+        "final_state_local_elasticities": {
+          "A": 2.8636235608428446e-08,
+          "B": -1.438188662611091,
+          "C": 0.39572764096154595
+        },
+        "finite_difference_step": 0.002,
+        "normalized_sensitivity_norm": 3.4088452183871065,
+        "relative_perturbation_requested": 0.01
+      }
+    },
+    "numerical_convergence": {
+      "RK45_to_DOP853_max_abs_error": 1.3643980389943522e-10,
+      "RK45_to_DOP853_max_scaled_error": 1.3643980389943522e-10,
+      "acceptance_threshold_scaled_error": 1e-06,
+      "baseline_to_medium_max_abs_error": 3.451548991062481e-09,
+      "baseline_to_medium_max_scaled_error": 3.451548991062481e-09,
+      "formal_stability_proof": false,
+      "medium_to_tight_max_abs_error": 6.497511417791202e-10,
+      "medium_to_tight_max_scaled_error": 6.497511417791202e-10,
+      "method": "tolerance_sweep_and_RK45_DOP853_cross_check",
+      "status": "consistent_under_tested_tolerances",
+      "tolerance_levels": [
+        {
+          "atol": 1e-09,
+          "method": "RK45",
+          "rtol": 1e-07
+        },
+        {
+          "atol": 1.0000000000000002e-10,
+          "method": "RK45",
+          "rtol": 1e-08
+        },
+        {
+          "atol": 1.0000000000000001e-11,
+          "method": "RK45",
+          "rtol": 1e-09
+        },
+        {
+          "atol": 1.0000000000000001e-11,
+          "method": "DOP853",
+          "rtol": 1e-09
+        }
+      ]
+    },
+    "parameter_uncertainty": {
+      "assumptions": [
+        "Each parameter is sampled independently.",
+        "Uniform distributions over declared lower/upper bounds are assumed for this computational exercise.",
+        "Declared bounds are not automatically empirical distributions, confidence intervals or posterior distributions."
+      ],
+      "final_state_summaries": {
+        "A": {
+          "maximum_observed": 0.596233828438589,
+          "mean": 0.056510544776804554,
+          "median": 0.003506741332322176,
+          "minimum_observed": 4.549364747546704e-05,
+          "q025": 5.439728153761654e-05,
+          "q975": 0.4905285025531884,
+          "standard_deviation": 0.11951036504706888
+        },
+        "B": {
+          "maximum_observed": 0.8355462031755304,
+          "mean": 0.13455543682065924,
+          "median": 0.06314405786920461,
+          "minimum_observed": 0.0017138024490703336,
+          "q025": 0.0028812406172536143,
+          "q975": 0.6832279741973628,
+          "standard_deviation": 0.17490015149920723
+        },
+        "C": {
+          "maximum_observed": 0.9982072450789856,
+          "mean": 0.8089340184025362,
+          "median": 0.9031600323074687,
+          "minimum_observed": 0.15900178574133672,
+          "q025": 0.2628271704083432,
+          "q975": 0.9970101077997441,
+          "standard_deviation": 0.21627628818041764
+        }
+      },
+      "method": "independent_uniform_monte_carlo_parameter_ensemble",
+      "parameter_ranges": {
+        "k1": [
+          0.05,
+          1.0
+        ],
+        "k2": [
+          0.02,
+          0.8
+        ]
+      },
+      "quantile_interval": "2.5th to 97.5th percentile of simulated ensemble; not a confidence or credible interval",
+      "sample_count": 500,
+      "seed": 2026,
+      "uncertainty_source": "parameter_range_only; measurement/process/model-form uncertainty not included"
+    },
+    "parameters_used": {
+      "k1": 0.5,
+      "k2": 0.2
+    },
+    "sensitivity_matrix_screen": {
+      "classification": "full_rank_local_sensitivity_only",
+      "condition_number": 2.9624641407029646,
+      "formal_identifiability_claim": false,
+      "numerical_rank": 2,
+      "parameter_count": 2,
+      "practical_identifiability_assessed": false,
+      "scope": "simulated_outputs_all_states_all_requested_timepoints",
+      "singular_values": [
+        10.011455216235642,
+        3.3794350718655517
+      ],
+      "structural_identifiability_assessed": false
+    },
+    "solver": {
+      "atol": 1e-09,
+      "method": "RK45",
+      "rtol": 1e-07,
+      "time_unit": "time"
+    },
+    "synthetic_only": true,
+    "trajectory": [
+      {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0,
+        "time": 0.0
+      },
+      {
+        "A": 0.6065306576427031,
+        "B": 0.3536668256782249,
+        "C": 0.039802516679072135,
+        "time": 1.0
+      },
+      {
+        "A": 0.3678794402036458,
+        "B": 0.5040676763397842,
+        "C": 0.12805288345656993,
+        "time": 2.0
+      },
+      {
+        "A": 0.22313015957518736,
+        "B": 0.5428024607649992,
+        "C": 0.2340673796598136,
+        "time": 3.0
+      },
+      {
+        "A": 0.13533528167039108,
+        "B": 0.5233228038796153,
+        "C": 0.3413419144499936,
+        "time": 4.0
+      },
+      {
+        "A": 0.08208499883601074,
+        "B": 0.4763240704133809,
+        "C": 0.44159093075060846,
+        "time": 5.0
+      },
+      {
+        "A": 0.049787069411760636,
+        "B": 0.41901190407010325,
+        "C": 0.5312010265181362,
+        "time": 6.0
+      },
+      {
+        "A": 0.03019738460867506,
+        "B": 0.36066596548461166,
+        "C": 0.6091366499067133,
+        "time": 7.0
+      },
+      {
+        "A": 0.018315640116684052,
+        "B": 0.30596812976486387,
+        "C": 0.675716230118452,
+        "time": 8.0
+      },
+      {
+        "A": 0.011108998103184817,
+        "B": 0.2569831502971394,
+        "C": 0.7319078515996758,
+        "time": 9.0
+      },
+      {
+        "A": 0.00673794832811274,
+        "B": 0.21432889166858948,
+        "C": 0.7789331600032977,
+        "time": 10.0
+      }
+    ],
+    "unit_verification": {
+      "reaction_rate_units_checked": 2,
+      "reactions": [
+        {
+          "expected_rate_unit_dimensions": {
+            "T": -1
+          },
+          "rate_parameter": "k1",
+          "reaction_id": "A_to_B",
+          "total_reaction_order": 1
+        },
+        {
+          "expected_rate_unit_dimensions": {
+            "T": -1
+          },
+          "rate_parameter": "k2",
+          "reaction_id": "B_to_C",
+          "total_reaction_order": 1
+        }
+      ],
+      "state_unit_dimensions": {
+        "Q": 1
+      },
+      "state_units_share_scale": true,
+      "time_unit": "time",
+      "unit_validation": "passed"
+    }
+  }
+}

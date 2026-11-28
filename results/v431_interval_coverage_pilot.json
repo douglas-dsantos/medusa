@@ -1,0 +1,483 @@
+{
+  "benchmark": "tau_squared_confidence_interval_coverage_by_test_inversion_oracle_rho",
+  "clinical_use_authorized": false,
+  "configuration": {
+    "bootstrap_replicates": 10,
+    "confidence_levels": [
+      90,
+      95
+    ],
+    "effects_per_study": 3,
+    "replications": 10,
+    "seed": 20261111,
+    "study_counts": [
+      3,
+      10
+    ],
+    "true_rho": 0.35,
+    "true_tau_squared_values": [
+      0.0,
+      0.2
+    ]
+  },
+  "estimated_model_fit_units": 840,
+  "method_definitions": {
+    "candidate_specific_bootstrap_lr_test_inversion": "For each outer sample, calibrates the LR test at the true candidate tau-squared by simulating under that candidate and the known fixed rho. Inclusion of the true candidate in the inverted test set is recorded; interval endpoints are not constructed.",
+    "plugin_percentile_bootstrap": "Coverage is assessed from a percentile interval of tau-squared estimates obtained by refitting parametric samples generated under the outer sample's fitted alternative, with rho fixed at its known design value. This is a plug-in bootstrap and can be biased near the boundary.",
+    "restricted_lr_chi_square_oracle_rho": "Coverage is assessed by the restricted-likelihood ratio statistic at the true tau-squared candidate against the asymptotic chi-square(1) cutoff, with rho fixed to its known generating value. This is equivalent to inclusion in the test-inverted confidence set for this oracle-rho submodel; interval endpoints are not constructed.",
+    "restricted_lr_half_chi_square_mixture_oracle_rho": "At tau-squared=0 only, compares with the 50:50 point-mass-at-zero / chi-square(1) reference for the one-variance-component oracle-rho submodel; assumptions are stated explicitly."
+  },
+  "method_version": "1.0.0",
+  "pilot_execution_seconds": 11.301,
+  "production_pooling_authorized": false,
+  "scenarios": [
+    {
+      "candidate_lr_bootstrap_critical_value_summary": {
+        "90": {
+          "maximum": 5.156046514117946,
+          "median": 0.3221769446700815,
+          "minimum": 0.0,
+          "valid_outer_candidate_bootstraps": 10
+        },
+        "95": {
+          "maximum": 5.156046514117946,
+          "median": 0.3221769446700815,
+          "minimum": 0.0,
+          "valid_outer_candidate_bootstraps": 10
+        }
+      },
+      "coverage_by_method_and_confidence_level": {
+        "candidate_specific_bootstrap_lr_test_inversion": {
+          "90": {
+            "coverage_monte_carlo_se": 0.14491376746189438,
+            "coverage_probability": 0.7,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.14491376746189438,
+            "coverage_probability": 0.7,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "plugin_percentile_bootstrap": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_chi_square_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_half_chi_square_mixture_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        }
+      },
+      "inner_bootstrap": {
+        "candidate_lr_bootstrap_total_failures": 0,
+        "mean_valid_candidate_lr_replicates": 10.0,
+        "mean_valid_percentile_replicates": 10.0,
+        "percentile_bootstrap_total_failures": 0,
+        "replications_requested_per_outer_sample": 10
+      },
+      "outer_fit_failures": 0,
+      "requested_outer_replications": 10,
+      "scenario": {
+        "cluster_size_design": "balanced",
+        "effects_per_study": 3,
+        "n_studies": 3,
+        "rho_handling": "oracle_fixed_known",
+        "standard_error_design": "fixed_heterogeneous",
+        "true_rho": 0.35,
+        "true_tau_squared": 0.0
+      },
+      "status": "pilot_coverage_diagnostic"
+    },
+    {
+      "candidate_lr_bootstrap_critical_value_summary": {
+        "90": {
+          "maximum": 4.308639025108151,
+          "median": 1.737198532860397,
+          "minimum": 1.6157328836166336,
+          "valid_outer_candidate_bootstraps": 10
+        },
+        "95": {
+          "maximum": 4.308639025108151,
+          "median": 1.737198532860397,
+          "minimum": 1.6157328836166336,
+          "valid_outer_candidate_bootstraps": 10
+        }
+      },
+      "coverage_by_method_and_confidence_level": {
+        "candidate_specific_bootstrap_lr_test_inversion": {
+          "90": {
+            "coverage_monte_carlo_se": 0.12649110640673517,
+            "coverage_probability": 0.8,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.12649110640673517,
+            "coverage_probability": 0.8,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "plugin_percentile_bootstrap": {
+          "90": {
+            "coverage_monte_carlo_se": 0.15491933384829668,
+            "coverage_probability": 0.4,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.15491933384829668,
+            "coverage_probability": 0.4,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_chi_square_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_half_chi_square_mixture_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": null,
+            "coverage_probability": null,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 0.0,
+            "valid_outer_replications": 0
+          },
+          "95": {
+            "coverage_monte_carlo_se": null,
+            "coverage_probability": null,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 0.0,
+            "valid_outer_replications": 0
+          }
+        }
+      },
+      "inner_bootstrap": {
+        "candidate_lr_bootstrap_total_failures": 0,
+        "mean_valid_candidate_lr_replicates": 10.0,
+        "mean_valid_percentile_replicates": 10.0,
+        "percentile_bootstrap_total_failures": 0,
+        "replications_requested_per_outer_sample": 10
+      },
+      "outer_fit_failures": 0,
+      "requested_outer_replications": 10,
+      "scenario": {
+        "cluster_size_design": "balanced",
+        "effects_per_study": 3,
+        "n_studies": 3,
+        "rho_handling": "oracle_fixed_known",
+        "standard_error_design": "fixed_heterogeneous",
+        "true_rho": 0.35,
+        "true_tau_squared": 0.2
+      },
+      "status": "pilot_coverage_diagnostic"
+    },
+    {
+      "candidate_lr_bootstrap_critical_value_summary": {
+        "90": {
+          "maximum": 4.405392897584804,
+          "median": 1.549491638157619,
+          "minimum": 0.12273267114917275,
+          "valid_outer_candidate_bootstraps": 10
+        },
+        "95": {
+          "maximum": 4.405392897584804,
+          "median": 1.549491638157619,
+          "minimum": 0.12273267114917275,
+          "valid_outer_candidate_bootstraps": 10
+        }
+      },
+      "coverage_by_method_and_confidence_level": {
+        "candidate_specific_bootstrap_lr_test_inversion": {
+          "90": {
+            "coverage_monte_carlo_se": 0.12649110640673517,
+            "coverage_probability": 0.8,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.12649110640673517,
+            "coverage_probability": 0.8,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "plugin_percentile_bootstrap": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_chi_square_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_half_chi_square_mixture_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": 0.09486832980505137,
+            "coverage_probability": 0.9,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        }
+      },
+      "inner_bootstrap": {
+        "candidate_lr_bootstrap_total_failures": 0,
+        "mean_valid_candidate_lr_replicates": 10.0,
+        "mean_valid_percentile_replicates": 10.0,
+        "percentile_bootstrap_total_failures": 0,
+        "replications_requested_per_outer_sample": 10
+      },
+      "outer_fit_failures": 0,
+      "requested_outer_replications": 10,
+      "scenario": {
+        "cluster_size_design": "balanced",
+        "effects_per_study": 3,
+        "n_studies": 10,
+        "rho_handling": "oracle_fixed_known",
+        "standard_error_design": "fixed_heterogeneous",
+        "true_rho": 0.35,
+        "true_tau_squared": 0.0
+      },
+      "status": "pilot_coverage_diagnostic"
+    },
+    {
+      "candidate_lr_bootstrap_critical_value_summary": {
+        "90": {
+          "maximum": 9.43819555991675,
+          "median": 4.306363327695319,
+          "minimum": 0.9669977216017998,
+          "valid_outer_candidate_bootstraps": 10
+        },
+        "95": {
+          "maximum": 9.43819555991675,
+          "median": 4.306363327695319,
+          "minimum": 0.9669977216017998,
+          "valid_outer_candidate_bootstraps": 10
+        }
+      },
+      "coverage_by_method_and_confidence_level": {
+        "candidate_specific_bootstrap_lr_test_inversion": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "plugin_percentile_bootstrap": {
+          "90": {
+            "coverage_monte_carlo_se": 0.09486832980505137,
+            "coverage_probability": 0.9,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.09486832980505137,
+            "coverage_probability": 0.9,
+            "mean_valid_inner_bootstrap_replications": 10.0,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_chi_square_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          },
+          "95": {
+            "coverage_monte_carlo_se": 0.0,
+            "coverage_probability": 1.0,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 1.0,
+            "valid_outer_replications": 10
+          }
+        },
+        "restricted_lr_half_chi_square_mixture_oracle_rho": {
+          "90": {
+            "coverage_monte_carlo_se": null,
+            "coverage_probability": null,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 0.0,
+            "valid_outer_replications": 0
+          },
+          "95": {
+            "coverage_monte_carlo_se": null,
+            "coverage_probability": null,
+            "mean_valid_inner_bootstrap_replications": null,
+            "outer_fit_failures": 0,
+            "valid_outer_replication_rate": 0.0,
+            "valid_outer_replications": 0
+          }
+        }
+      },
+      "inner_bootstrap": {
+        "candidate_lr_bootstrap_total_failures": 0,
+        "mean_valid_candidate_lr_replicates": 10.0,
+        "mean_valid_percentile_replicates": 10.0,
+        "percentile_bootstrap_total_failures": 0,
+        "replications_requested_per_outer_sample": 10
+      },
+      "outer_fit_failures": 0,
+      "requested_outer_replications": 10,
+      "scenario": {
+        "cluster_size_design": "balanced",
+        "effects_per_study": 3,
+        "n_studies": 10,
+        "rho_handling": "oracle_fixed_known",
+        "standard_error_design": "fixed_heterogeneous",
+        "true_rho": 0.35,
+        "true_tau_squared": 0.2
+      },
+      "status": "pilot_coverage_diagnostic"
+    }
+  ],
+  "schema": "medusa.synthetic-interval-coverage.v1",
+  "synthetic_only": true,
+  "uncertainty_and_limitations": [
+    "This is a bounded pilot Monte Carlo experiment, not a definitive validation. Coverage Monte Carlo standard errors quantify only outer-simulation sampling error.",
+    "Inner bootstrap critical values are noisy when bootstrap_replicates is small; 20 or fewer replicates cannot support stable 99% tail calibration.",
+    "Coverage is conditional on valid outer fits and valid inner bootstrap sets; all failure counts and denominators are reported.",
+    "Only normal sampling errors, a fixed heterogeneous standard-error design, a study-level moderator, random study intercept, and compound-symmetric within-study sampling-error correlation are represented. The sampling-error correlation rho is fixed to its known generating value (oracle-rho design), not estimated.",
+    "The 50:50 mixture comparator relies on the usual one-component boundary regularity conditions; this oracle-rho experiment does not validate that reference for the full model with estimated rho.",
+    "Test-inversion coverage is evaluated at the known true candidate; no general-purpose confidence interval endpoints are generated in this release.",
+    "Results do not directly validate the full V4.28/V4.30 model where rho is estimated jointly with tau-squared; joint-nuisance coverage remains a separate validation target.",
+    "All data are generated synthetically. No observed evidence, patient data, clinical inference, or production pooling is supported or authorized."
+  ]
+}

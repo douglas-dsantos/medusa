@@ -1,0 +1,36 @@
+{
+  "version": "4.5.0",
+  "release": "Transactional Promotion Resilience",
+  "alembic_head": "0018_transactional_promotion_resilience",
+  "tests": {
+    "collected": 202,
+    "passed": 201,
+    "failed": 0,
+    "skipped": 1
+  },
+  "checks": {
+    "compileall": "passed",
+    "sqlite_clean_migrations": "passed",
+    "sqlite_upgrade_from_0017": "passed",
+    "preexisting_canonical_node_preserved": "true",
+    "sqlite_downgrade_reupgrade": "passed",
+    "alembic_check": "no_pending_operations",
+    "idempotency_replay": "passed",
+    "active_lease_unique_constraint": "passed",
+    "expired_lease_reconciliation": "passed",
+    "terminal_orphan_lease_cleanup": "passed",
+    "ledger_backup_integrity": "passed",
+    "ledger_restore_second_database": "passed",
+    "ledger_restore_idempotency": "passed",
+    "tampered_backup_rejected": "passed",
+    "sqlite_append_only_update_delete": "blocked_by_trigger",
+    "postgresql_live": "not_tested_docker_and_server_unavailable"
+  },
+  "caveats": [
+    "Ledger archive is not a full MEDUSA database backup.",
+    "Ledger restore requires preexisting import batches, readiness evaluations, canonical entities, promotions and provenance lineage.",
+    "Operational leases are intentionally not included in archives.",
+    "PostgreSQL helper and optional smoke test are included but were not run in this environment.",
+    "Synthetic tests are software tests and not biological validation."
+  ]
+}

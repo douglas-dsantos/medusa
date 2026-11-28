@@ -1,0 +1,130 @@
+{
+  "input_digest": "ad6ab1ae8f1f6c51523d0dd0d6aab1de7fb649e00708737e65bee697d3ac8b13",
+  "notice": "Synthetic mathematical fixture only; no biological interpretation is validated.",
+  "result": {
+    "clinical_use": false,
+    "engine": "restricted_mass_action_ode",
+    "engine_version": "0.1.0",
+    "interpretation_limits": [
+      "The model is a mathematical hypothesis, not a validated biological mechanism.",
+      "The local sensitivity screen uses simulated states, not noisy experimental observations.",
+      "Numerical rank is not a proof of structural or practical identifiability.",
+      "Parameter units and dimensional consistency are specified by the curator and are not inferred.",
+      "No biological age, rejuvenation, treatment effect, diagnosis, or clinical prediction is estimated."
+    ],
+    "local_sensitivity": {
+      "k1": {
+        "final_state_local_elasticities": {
+          "A": -5.002082703031829,
+          "B": -0.40469142981555456,
+          "C": 0.1546228182217924
+        },
+        "finite_difference_step": 0.005,
+        "normalized_sensitivity_norm": 10.001479451997396,
+        "relative_perturbation_requested": 0.01
+      },
+      "k2": {
+        "final_state_local_elasticities": {
+          "A": 2.8636235608428446e-08,
+          "B": -1.438188662611091,
+          "C": 0.39572764096154595
+        },
+        "finite_difference_step": 0.002,
+        "normalized_sensitivity_norm": 3.4088452183871065,
+        "relative_perturbation_requested": 0.01
+      }
+    },
+    "parameters_used": {
+      "k1": 0.5,
+      "k2": 0.2
+    },
+    "sensitivity_matrix_screen": {
+      "classification": "full_rank_local_sensitivity_only",
+      "condition_number": 2.9624641407029646,
+      "formal_identifiability_claim": false,
+      "numerical_rank": 2,
+      "parameter_count": 2,
+      "practical_identifiability_assessed": false,
+      "scope": "simulated_outputs_all_states_all_requested_timepoints",
+      "singular_values": [
+        10.011455216235642,
+        3.3794350718655517
+      ],
+      "structural_identifiability_assessed": false
+    },
+    "solver": {
+      "atol": 1e-09,
+      "method": "RK45",
+      "rtol": 1e-07
+    },
+    "synthetic_only": true,
+    "trajectory": [
+      {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0,
+        "time": 0.0
+      },
+      {
+        "A": 0.6065306576427031,
+        "B": 0.3536668256782249,
+        "C": 0.039802516679072135,
+        "time": 1.0
+      },
+      {
+        "A": 0.3678794402036458,
+        "B": 0.5040676763397842,
+        "C": 0.12805288345656993,
+        "time": 2.0
+      },
+      {
+        "A": 0.22313015957518736,
+        "B": 0.5428024607649992,
+        "C": 0.2340673796598136,
+        "time": 3.0
+      },
+      {
+        "A": 0.13533528167039108,
+        "B": 0.5233228038796153,
+        "C": 0.3413419144499936,
+        "time": 4.0
+      },
+      {
+        "A": 0.08208499883601074,
+        "B": 0.4763240704133809,
+        "C": 0.44159093075060846,
+        "time": 5.0
+      },
+      {
+        "A": 0.049787069411760636,
+        "B": 0.41901190407010325,
+        "C": 0.5312010265181362,
+        "time": 6.0
+      },
+      {
+        "A": 0.03019738460867506,
+        "B": 0.36066596548461166,
+        "C": 0.6091366499067133,
+        "time": 7.0
+      },
+      {
+        "A": 0.018315640116684052,
+        "B": 0.30596812976486387,
+        "C": 0.675716230118452,
+        "time": 8.0
+      },
+      {
+        "A": 0.011108998103184817,
+        "B": 0.2569831502971394,
+        "C": 0.7319078515996758,
+        "time": 9.0
+      },
+      {
+        "A": 0.00673794832811274,
+        "B": 0.21432889166858948,
+        "C": 0.7789331600032977,
+        "time": 10.0
+      }
+    ]
+  }
+}

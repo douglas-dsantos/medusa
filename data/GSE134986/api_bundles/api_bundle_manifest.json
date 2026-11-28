@@ -1,0 +1,124 @@
+{
+  "study": "GSE134986",
+  "analysis_mode": "historical-strict",
+  "dataset_id_template": "GSE134986",
+  "published_supplements_status": "blocked_by_pmc_pow_challenge",
+  "published_table_statuses": [
+    {
+      "table": "1",
+      "filename": "1556365_SuppTable1.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable1.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "2",
+      "filename": "1556365_SuppTable2.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable2.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "5",
+      "filename": "1556365_SuppTable5.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable5.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "6",
+      "filename": "1556365_SuppTable6.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable6.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    },
+    {
+      "table": "7",
+      "filename": "1556365_SuppTable7.csv",
+      "status": "blocked_by_pmc_pow_challenge",
+      "detail": "1556365_SuppTable7.csv is an HTML/Proof-of-Work interstitial page rather than a CSV table; download the supplementary CSVs manually in a browser and place them in published_reference/."
+    }
+  ],
+  "bundles": [
+    {
+      "table": "1",
+      "status": "bundle_ready",
+      "bundle": "SUPPTABLE1_DOX50_VS_DOX0.zip",
+      "bundle_sha256": "178a08a0c09e00c6c40b45d832f205920e47415d8c0b04b98fb0955b8c7151a3",
+      "analysis_id": "TX-GSE134986-SUPPTABLE1_DOX50_VS_DOX0",
+      "contrast_id": "control_dox50_vs_dox0",
+      "differential_gene_rows": 12025
+    },
+    {
+      "table": "2",
+      "status": "bundle_ready",
+      "bundle": "SUPPTABLE2_CONTROL_OLIGOMYCIN.zip",
+      "bundle_sha256": "ecc9a4995664b66781c7b96ac23ad38e5bc48d35c7368996cd8db38366566236",
+      "analysis_id": "TX-GSE134986-SUPPTABLE2_CONTROL_OLIGOMYCIN",
+      "contrast_id": "control_oligomycin_vs_untreated",
+      "differential_gene_rows": 13267
+    },
+    {
+      "table": "5",
+      "status": "bundle_ready",
+      "bundle": "SUPPTABLE5_OMA1_KD_OLIGOMYCIN.zip",
+      "bundle_sha256": "13e710aeedf0a21d588b6f12cc9089fdb0e84d0897f98fa492fb8a26185e1e44",
+      "analysis_id": "TX-GSE134986-SUPPTABLE5_OMA1_KD_OLIGOMYCIN",
+      "contrast_id": "oma1_kd_oligomycin_vs_untreated",
+      "differential_gene_rows": 13396
+    },
+    {
+      "table": "6",
+      "status": "bundle_ready",
+      "bundle": "SUPPTABLE6_DELE1_KD_OLIGOMYCIN.zip",
+      "bundle_sha256": "0b9af8ec45b4cef202f091dbf7532b14a2c821febb8e2ba71a20b9cfefedf6b4",
+      "analysis_id": "TX-GSE134986-SUPPTABLE6_DELE1_KD_OLIGOMYCIN",
+      "contrast_id": "dele1_kd_oligomycin_vs_untreated",
+      "differential_gene_rows": 13419
+    },
+    {
+      "table": "7",
+      "status": "bundle_ready",
+      "bundle": "SUPPTABLE7_HRI_KD_OLIGOMYCIN.zip",
+      "bundle_sha256": "88e5a616968c755a1812296602fde928661bee95d92ebc7396b202a0f0b9ac27",
+      "analysis_id": "TX-GSE134986-SUPPTABLE7_HRI_KD_OLIGOMYCIN",
+      "contrast_id": "hri_kd_oligomycin_vs_untreated",
+      "differential_gene_rows": 13547
+    }
+  ],
+  "multi_contrast_ri5_bundle": {
+    "status": "bundle_ready",
+    "bundle": "GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip",
+    "bundle_path": "data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip",
+    "bundle_dir": "data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE",
+    "bundle_sha256": "1c17d8b952f4afdf01ed11b441998a0968a12d897ea8870cb31dd5ca064747cc",
+    "analysis_id": "TX-GSE134986-RI5-MULTI-HISTORICAL_STRICT",
+    "dataset_id": "GSE134986",
+    "published_supplements_status": "blocked_by_pmc_pow_challenge",
+    "contrast_count": 8,
+    "differential_gene_rows": 112676,
+    "per_contrast_rows": {
+      "control_dox50_vs_dox0": 12025,
+      "control_oligomycin_vs_untreated": 13267,
+      "oma1_kd_oligomycin_vs_untreated": 13396,
+      "dele1_kd_oligomycin_vs_untreated": 13419,
+      "hri_kd_oligomycin_vs_untreated": 13547,
+      "factorial_interaction_OMA1_KD": 15674,
+      "factorial_interaction_DELE1_KD": 15674,
+      "factorial_interaction_HRI_KD": 15674
+    },
+    "artifact_hashes": {
+      "sample_manifest.csv": "cf3d50beb9640806d7d0ed2367508d82be5ed29deab7da2cff6f77f07a8f252a",
+      "expression_matrix.csv": "20e8ca3bcd3e1191716cbdceca78ed7342ac43a1a30e739cdbe5f655ba7814b7",
+      "differential_results.csv": "2ebfde692da1b14f7831558df0cd2e6e9e8985673a2ac5337b03fc9f6d72ef38",
+      "gene_sets.gmt": "d12b9f270b777d2662d97e0df15a0d469f224470e3f5879e81711b1a02ea650f",
+      "metadata.json": "a2f544a548880ec0c201d29faa7e8f346e3a925c0a7e344bf7cfaff79ba5078a"
+    }
+  },
+  "submission_gate": {
+    "dataset_must_exist": true,
+    "dataset_source_type": "public_authorized",
+    "dataset_access_status": "approved",
+    "authorization_reference_required": true,
+    "license_reference_required": true,
+    "MEDUSA_ALLOW_NON_SYNTHETIC_DATA_must_be_explicitly_enabled": true
+  },
+  "critical_source_separation": "The expression matrix is a GEO submitter-normalized matrix for descriptive/signature work. Differential results are computed separately from Salmon/tximport estimates. The bundle does not imply that the DESeq2 results were calculated from the GEO normalized matrix.",
+  "limitation": "Bundles are preparation artifacts only; this script does not submit data to the live MEDUSA API or promote evidence claims."
+}

@@ -1,0 +1,59 @@
+### Create a result-level extraction (synthetic example)
+POST {{baseUrl}}/biological-network/evidence/{{evidenceId}}/results
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "result_id": "RESULT-SYNTH-001",
+  "result_role": "primary",
+  "result_label": "Synthetic mean difference in biomarker at week 12",
+  "source_locator": "Table 2, row 4",
+  "population_description": "Synthetic adult population used only for software testing",
+  "population_taxon_id": "9606",
+  "exposure_or_intervention": "synthetic_intervention_A",
+  "comparator": "synthetic_usual_care",
+  "outcome_label": "Synthetic biomarker concentration",
+  "outcome_ontology_system": "TEST_ONTOLOGY",
+  "outcome_ontology_code": "OUTCOME-001",
+  "timepoint_label": "12-week follow-up",
+  "timepoint_value": 12,
+  "timepoint_unit": "weeks",
+  "analysis_population": "intention_to_treat",
+  "effect_measure": "mean_difference",
+  "estimate": -2.5,
+  "standard_error": 0.8,
+  "ci_lower": -4.1,
+  "ci_upper": -0.9,
+  "ci_level": 0.95,
+  "p_value": 0.02,
+  "unit": "mg/dL",
+  "sample_size_total": 120,
+  "sample_size_exposure": 60,
+  "sample_size_comparator": 60,
+  "contrast_direction": "intervention_vs_comparator",
+  "notes": "Synthetic fixture only; not a biological finding."
+}
+
+### Link a study appraisal whose target_result exactly matches result_label
+POST {{baseUrl}}/biological-network/evidence-results/RESULT-SYNTH-001/appraisal-links
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "link_id": "LINK-RESULT-SYNTH-001",
+  "assessment_id": "APPRAISAL-SYNTH-001"
+}
+
+### Screen two or more result records for human synthesis-protocol review
+POST {{baseUrl}}/biological-network/evidence-synthesis/readiness
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "assessment_id": "SYNTHESIS-READINESS-SYNTH-001",
+  "result_ids": ["RESULT-SYNTH-001", "RESULT-SYNTH-002"]
+}
+
+### Retrieve immutable readiness report
+GET {{baseUrl}}/biological-network/evidence-synthesis/readiness/SYNTHESIS-READINESS-SYNTH-001
+Authorization: Bearer {{token}}

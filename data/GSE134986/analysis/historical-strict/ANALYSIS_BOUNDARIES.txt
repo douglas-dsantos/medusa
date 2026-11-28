@@ -1,0 +1,4 @@
+Completed: five paper-linked contrasts fit separately.
+Completed: additional 24-sample factorial reanalysis.
+All estimates depend on available FASTQ, Ensembl 97 transcriptome, Salmon/tximport settings and DESeq2 version.
+This execution does not calibrate the MEDUSA MQC/mtUPR model.

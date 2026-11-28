@@ -1,0 +1,14 @@
+{
+  "baseline_method": "pcd_full",
+  "candidate_methods": ["nagashima", "pcd_fixed", "hts_hksj_k2"],
+  "metrics": ["crps"],
+  "confidence_levels": [95],
+  "alpha": 0.05,
+  "moment_order": 2.0,
+  "moment_upper_bound": null,
+  "bound_source": "REPLACE WITH A DOCUMENTED A PRIORI ANALYTIC OR EXTERNAL UPPER BOUND FOR THE CONDITIONAL CENTRAL MOMENT OF PAIRED LOSS IMPROVEMENTS",
+  "predeclared": false,
+  "evaluation_times": null,
+  "superiority_margin": 0.0,
+  "seed_label": "v442-predeclared-comparison"
+}

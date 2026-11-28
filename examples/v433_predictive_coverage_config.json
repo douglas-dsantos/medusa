@@ -1,0 +1,10 @@
+{
+  "study_counts": [3, 5, 10],
+  "true_tau_squared_values": [0.0, 0.2, 1.0],
+  "true_mu": 0.0,
+  "outer_replications": 20,
+  "predictive_draws": 2000,
+  "confidence_levels": [90, 95],
+  "seed": 20261113,
+  "batch_size": 2000
+}

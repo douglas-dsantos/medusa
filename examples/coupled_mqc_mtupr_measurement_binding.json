@@ -1,0 +1,27 @@
+{
+  "run_id": "BIO-COUPLED-EXPLICIT-BINDING-DEMO-001",
+  "data_scope": "synthetic_only",
+  "context": {
+    "species": "Homo sapiens",
+    "tissue": "skeletal muscle",
+    "cell_type": "synthetic fixture",
+    "model_system": "synthetic in_silico",
+    "condition": "software contract demonstration"
+  },
+  "inputs": {
+    "environmental_stress": 0.2,
+    "precursor_load": 0.2,
+    "protein_synthesis_load": 0.25
+  },
+  "duration": 2.0,
+  "dt": 0.01,
+  "max_output_points": 101,
+  "input_measurement_ids": [
+    "MEA-SYNTHETIC-NORMALIZED-001"
+  ],
+  "measurement_bindings": {
+    "MEA-SYNTHETIC-NORMALIZED-001": "environmental_stress"
+  },
+  "output_variable_codes": {},
+  "evidence_links": []
+}

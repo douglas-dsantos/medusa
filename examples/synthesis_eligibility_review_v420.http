@@ -1,0 +1,23 @@
+### Create an immutable human-adjudicated eligibility review
+POST http://localhost:8000/biological-network/evidence-synthesis/preflight-packages/{{package_id}}/eligibility-reviews
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "review_id": "ELIGIBILITY-REVIEW-001",
+  "adjudications": [
+    {
+      "result_id": "RESULT-001",
+      "study_unit_id": "STUDY-001",
+      "independence_status": "independent",
+      "arm_structure": "single_arm",
+      "variance_status": "reported_se",
+      "decision": "eligible_for_method_review",
+      "rationale": "The source reports a unique study cohort and standard error."
+    }
+  ]
+}
+
+### Retrieve the immutable review
+GET http://localhost:8000/biological-network/evidence-synthesis/eligibility-reviews/{{review_id}}
+Authorization: Bearer {{researcher_token}}

@@ -1,0 +1,198 @@
+{
+  "application_version": "4.43.0",
+  "baseline_method": "pcd_full",
+  "bound_assumption_count": 2,
+  "clinical_use_authorized": false,
+  "comparison_count": 1,
+  "comparisons": [
+    {
+      "baseline_method": "pcd_full",
+      "bound_assumption_variants": [
+        {
+          "alpha_after_bonferroni": 0.025,
+          "assumption_label": "primary",
+          "moment_bound_max": 0.11900000000000001,
+          "moment_bound_min": 0.1,
+          "moment_bound_predeclared": true,
+          "moment_bound_source": "Analytic synthetic score-difference variance envelope fixed in protocol",
+          "moment_order": 2.0,
+          "sequence": {
+            "alpha": 0.025,
+            "application_version": "4.43.0",
+            "assumptions": [
+              "the target mean is constant over time; distributional shape and scale may vary",
+              "the conditional central p-th moment bound v_t applies at every time t given the past",
+              "every v_t is finite, predictable and declared before observing X_t",
+              "the lambda schedule is deterministic and uses only the predeclared maximum bound",
+              "the target is the mean, not the median or trimmed mean"
+            ],
+            "clinical_use_authorized": false,
+            "evaluated_all_prefixes": false,
+            "evaluation_times": [
+              5,
+              10,
+              20
+            ],
+            "guarantee_scope": "time-uniform nonasymptotic confidence sequence under the stated conditional moment-bound and common-mean assumptions",
+            "limitations": "invalid or post-selected bounds invalidate the guarantee; a changing mean is not covered; this is not a predictive calibration or clinical validity claim",
+            "method": "Catoni",
+            "method_version": "1.0.0",
+            "moment_bound_scope": "for every t, E[|X_t-mu|^p | F_{t-1}] <= v_t; common constant mean mu",
+            "moment_order": 2.0,
+            "moment_upper_bounds_summary": {
+              "constant_over_time": false,
+              "maximum": 0.11900000000000001,
+              "minimum": 0.1,
+              "predeclared": true,
+              "sha256_little_endian_float64": "d69958d498748052a49f67ce21a7f94304404fb89d76a8aeb508d798f85c0574",
+              "source": "Analytic synthetic score-difference variance envelope fixed in protocol"
+            },
+            "n_observations": 20,
+            "points": [
+              {
+                "contains_reference_mean_for_validation_only": null,
+                "cumulative_moment_penalty": 5.253399204003366,
+                "lambda_last": 1.2282278800390904,
+                "lower": -0.6511110335869098,
+                "max_bound_seen_by_time": 0.10400000000000001,
+                "sample_mean_descriptive_only": 0.020000000000000018,
+                "t": 5,
+                "upper": 0.6911110335869098,
+                "width": 1.3422220671738196
+              },
+              {
+                "contains_reference_mean_for_validation_only": null,
+                "cumulative_moment_penalty": 5.52181368506041,
+                "lambda_last": 0.9540670565334431,
+                "lower": -0.3980150216974378,
+                "max_bound_seen_by_time": 0.10900000000000001,
+                "sample_mean_descriptive_only": 0.020000000000000018,
+                "t": 10,
+                "upper": 0.43801502169743783,
+                "width": 0.8360300433948756
+              },
+              {
+                "contains_reference_mean_for_validation_only": null,
+                "cumulative_moment_penalty": 6.629934649610508,
+                "lambda_last": 1.4383145166194626,
+                "lower": -0.223291401742134,
+                "max_bound_seen_by_time": 0.11900000000000001,
+                "sample_mean_descriptive_only": 0.02000000000000001,
+                "t": 20,
+                "upper": 0.263291401742134,
+                "width": 0.48658280348426797
+              }
+            ],
+            "production_pooling_authorized": false,
+            "schema": "medusa.v443.endpoint-governed-predictable-catoni.v1",
+            "synthetic_only": true,
+            "time_uniform_confidence_level": 0.975
+          },
+          "status_at_final_reported_time": "no_directional_conclusion_under_declared_bound_assumption"
+        },
+        {
+          "alpha_after_bonferroni": 0.025,
+          "assumption_label": "1.5x_predeclared_envelope",
+          "moment_bound_max": 0.1785,
+          "moment_bound_min": 0.15,
+          "moment_bound_predeclared": true,
+          "moment_bound_source": "Analytic score-difference envelope multiplied by 1.5 before outcomes",
+          "moment_order": 2.0,
+          "sequence": {
+            "alpha": 0.025,
+            "application_version": "4.43.0",
+            "assumptions": [
+              "the target mean is constant over time; distributional shape and scale may vary",
+              "the conditional central p-th moment bound v_t applies at every time t given the past",
+              "every v_t is finite, predictable and declared before observing X_t",
+              "the lambda schedule is deterministic and uses only the predeclared maximum bound",
+              "the target is the mean, not the median or trimmed mean"
+            ],
+            "clinical_use_authorized": false,
+            "evaluated_all_prefixes": false,
+            "evaluation_times": [
+              5,
+              10,
+              20
+            ],
+            "guarantee_scope": "time-uniform nonasymptotic confidence sequence under the stated conditional moment-bound and common-mean assumptions",
+            "limitations": "invalid or post-selected bounds invalidate the guarantee; a changing mean is not covered; this is not a predictive calibration or clinical validity claim",
+            "method": "Catoni",
+            "method_version": "1.0.0",
+            "moment_bound_scope": "for every t, E[|X_t-mu|^p | F_{t-1}] <= v_t; common constant mean mu",
+            "moment_order": 2.0,
+            "moment_upper_bounds_summary": {
+              "constant_over_time": false,
+              "maximum": 0.1785,
+              "minimum": 0.15,
+              "predeclared": true,
+              "sha256_little_endian_float64": "be1a8aed4ac1b49b1a5f367d2cf0b81fb3a112f2f61d104620614b185e22e394",
+              "source": "Analytic score-difference envelope multiplied by 1.5 before outcomes"
+            },
+            "n_observations": 20,
+            "points": [
+              {
+                "contains_reference_mean_for_validation_only": null,
+                "cumulative_moment_penalty": 5.253399204003366,
+                "lambda_last": 1.0028438646520266,
+                "lower": -0.8019397965198768,
+                "max_bound_seen_by_time": 0.156,
+                "sample_mean_descriptive_only": 0.020000000000000018,
+                "t": 5,
+                "upper": 0.8419397965198768,
+                "width": 1.6438795930397536
+              },
+              {
+                "contains_reference_mean_for_validation_only": null,
+                "cumulative_moment_penalty": 5.52181368506041,
+                "lambda_last": 0.7789924896353358,
+                "lower": -0.4919617539885818,
+                "max_bound_seen_by_time": 0.1635,
+                "sample_mean_descriptive_only": 0.020000000000000018,
+                "t": 10,
+                "upper": 0.5319617539885821,
+                "width": 1.0239235079771638
+              },
+              {
+                "contains_reference_mean_for_validation_only": null,
+                "cumulative_moment_penalty": 6.629934649610508,
+                "lambda_last": 1.1743788851185062,
+                "lower": -0.2779698965373496,
+                "max_bound_seen_by_time": 0.1785,
+                "sample_mean_descriptive_only": 0.02000000000000001,
+                "t": 20,
+                "upper": 0.31796989653734964,
+                "width": 0.5959397930746992
+              }
+            ],
+            "production_pooling_authorized": false,
+            "schema": "medusa.v443.endpoint-governed-predictable-catoni.v1",
+            "synthetic_only": true,
+            "time_uniform_confidence_level": 0.975
+          },
+          "status_at_final_reported_time": "no_directional_conclusion_under_declared_bound_assumption"
+        }
+      ],
+      "candidate_method": "nagashima_parametric_bootstrap",
+      "confidence_level": null,
+      "endpoint_id": "k3_balanced_50_tau2_0.2_normal::crps::na::nagashima_parametric_bootstrap",
+      "familywise_alpha": 0.05,
+      "metric": "crps",
+      "orientation": "baseline_loss minus candidate_loss; positive favours candidate",
+      "per_assumption_alpha": 0.025,
+      "primary_status": "no_directional_conclusion_under_declared_bound_assumption",
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "sensitivity_status": "same_direction_across_all_declared_bound_assumptions",
+      "total_endpoint_bound_assumptions": 2
+    }
+  ],
+  "familywise_alpha": 0.05,
+  "fixture_classification": "unit_test_synthetic_fixture_only_not_operating_characteristic_evidence",
+  "interpretation": "sensitivity variants are separate conditional assumptions; do not select the most favourable bound after observing the stream; all guarantees fail if any claimed upper bound is invalid",
+  "method_version": "1.0.0",
+  "multiplicity_method": "Bonferroni across every endpoint x primary/sensitivity bound assumption",
+  "non_iid_scope": "independent non-identically distributed outer replications are allowed only with a common constant target mean and a valid predeclared conditional central-moment bound at each time; mean drift is not covered",
+  "production_pooling_authorized": false,
+  "schema": "medusa.v443.endpoint-governed-predictive-sequential-comparison.v1",
+  "synthetic_only": true
+}

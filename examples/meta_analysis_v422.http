@@ -1,0 +1,44 @@
+### Common-effect inverse-variance execution
+POST http://localhost:8000/biological-network/evidence-synthesis/eligibility-reviews/ELIGIBILITY-REVIEW-001/execute-meta-analysis
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "execution_id": "SYNTH-MA-COMMON-001",
+  "group_id": "G001",
+  "method": "common_effect_inverse_variance"
+}
+
+### Random-effects REML with modified Hartung-Knapp inference
+### The immutable plan must predeclare:
+### tau_squared_estimator:restricted_maximum_likelihood
+### random_effects_inference:modified_hartung_knapp
+### prediction_interval:cochrane_simple (only needed when prediction_interval=true)
+POST http://localhost:8000/biological-network/evidence-synthesis/eligibility-reviews/ELIGIBILITY-REVIEW-001/execute-meta-analysis
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "execution_id": "SYNTH-MA-REML-001",
+  "group_id": "G001",
+  "method": "random_effects_reml",
+  "inference_method": "modified_hartung_knapp",
+  "prediction_interval": true
+}
+
+### Paule-Mandel with standard Hartung-Knapp inference
+POST http://localhost:8000/biological-network/evidence-synthesis/eligibility-reviews/ELIGIBILITY-REVIEW-001/execute-meta-analysis
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "execution_id": "SYNTH-MA-PM-001",
+  "group_id": "G001",
+  "method": "random_effects_paule_mandel",
+  "inference_method": "hartung_knapp",
+  "prediction_interval": false
+}
+
+### Retrieve immutable meta-analysis execution
+GET http://localhost:8000/biological-network/evidence-synthesis/executions/SYNTH-MA-REML-001
+Authorization: Bearer {{viewer_token}}

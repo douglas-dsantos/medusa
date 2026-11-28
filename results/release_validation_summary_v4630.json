@@ -1,0 +1,30 @@
+{
+  "alembic_check_no_new_operations": true,
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "api_import_smoke": true,
+  "api_import_smoke_pending_final_cross_release": false,
+  "api_route_count": 241,
+  "api_version": "4.63.0",
+  "application_version": "4.63.0",
+  "base_version": "4.62.0",
+  "clinical_use_authorized": false,
+  "compileall": true,
+  "cross_release_new_test_modules_passed": 36,
+  "cross_release_test_group_counts": [
+    15,
+    10,
+    11
+  ],
+  "database_schema_change": false,
+  "external_r_validation_executed": false,
+  "historical_full_suite_executed": false,
+  "new_feature_tests": 4,
+  "postgresql_live_validation_executed": false,
+  "previous_release_regression_tests": 4,
+  "production_pooling_authorized": false,
+  "selected_tests_passed": 8,
+  "sqlite_foreign_key_violations": 0,
+  "sqlite_integrity": "ok",
+  "sqlite_live_validation": "completed",
+  "synthetic_only": true
+}

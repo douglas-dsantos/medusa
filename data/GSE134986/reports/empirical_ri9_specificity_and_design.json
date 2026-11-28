@@ -1,0 +1,3179 @@
+{
+  "analysis_mode": "historical-strict",
+  "bundle_sha256": "1c17d8b952f4afdf01ed11b441998a0968a12d897ea8870cb31dd5ca064747cc",
+  "bundle_zip": "data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip",
+  "calibration_gate": {
+    "eligible_for_parameter_calibration": false,
+    "reason": "RI9 quantifies transcript confounder specificity and in silico dose/noise design bounds only; empirical calibration remains blocked.",
+    "status": "blocked"
+  },
+  "derived_gmt_path": "data/GSE134986/reports/ri9_specificity_panels.gmt",
+  "derived_gmt_summary": {
+    "derived_ri9_sets": {
+      "DELE1_ONLY_INTERACTION": {
+        "description": "Genes significant only in DELE1_KD interaction contrast (GSE134986)",
+        "gene_count": 182,
+        "genes": [
+          "ABCD3",
+          "ACSL4",
+          "ACTG1",
+          "ACTR1B",
+          "ADAMTS1",
+          "ADSL",
+          "AKR1A1",
+          "ALDH1A2",
+          "ALG11",
+          "AMD1",
+          "ANKRD26",
+          "ANKRD46",
+          "ARPC5",
+          "ATF4",
+          "ATF6",
+          "BAG3",
+          "BCOR",
+          "BEX2",
+          "BEX3",
+          "BZW1",
+          "C5ORF63",
+          "CACYBP",
+          "CAP1",
+          "CAPRIN1",
+          "CCAR1",
+          "CCDC82",
+          "CEP170",
+          "CERS6",
+          "CETN3",
+          "CFDP1",
+          "CHD6",
+          "CLUAP1",
+          "CNN3",
+          "COX20",
+          "CRIPT",
+          "CSNK2A1",
+          "CYCS",
+          "DDX47",
+          "DMKN",
+          "E2F1",
+          "ECPAS",
+          "EEF1B2",
+          "EEF1D",
+          "ELP6",
+          "EMBP1",
+          "EPRS",
+          "ERCC6L",
+          "ERP29",
+          "EYA3",
+          "EZH2",
+          "FAM8A1",
+          "FKBP10",
+          "FRA10AC1",
+          "FSCN3",
+          "G3BP1",
+          "GLO1",
+          "GLUL",
+          "HIST1H1C",
+          "HIST1H1E",
+          "HMGCR",
+          "HOXD11",
+          "HSP90B1",
+          "HSPA13",
+          "HSPA5",
+          "HSPB1",
+          "IDI1",
+          "IGF2BP1",
+          "IGFBP2",
+          "IMPACT",
+          "KCTD12",
+          "KHDRBS1",
+          "KIAA0319L",
+          "LARP4",
+          "LRATD2",
+          "LSM6",
+          "LTA4H",
+          "MAF",
+          "MAN1A2",
+          "MAN2A1",
+          "MAP1LC3B",
+          "MAP3K4",
+          "MAPK1IP1L",
+          "MARCKSL1",
+          "MDM4",
+          "ME2",
+          "MEA1",
+          "MEX3D",
+          "MFSD14A",
+          "MNS1",
+          "MOB1A",
+          "MRPL18",
+          "MRPL33",
+          "MSH6",
+          "MSMO1",
+          "MT-ATP6",
+          "MT-ATP8",
+          "MT-ND3",
+          "MT-ND5",
+          "MTDH",
+          "MTND1P23",
+          "MTRNR2L1",
+          "MTRNR2L10",
+          "NBPF3",
+          "NDUFS2",
+          "NDUFS3",
+          "NKIRAS2",
+          "NMNAT3",
+          "NPHP3-ACAD11",
+          "NPIPA1",
+          "NUFIP2",
+          "NUP153",
+          "NUS1",
+          "PAIP2",
+          "PAPOLA",
+          "PCBP1",
+          "PCDH9",
+          "PCNA",
+          "PCNP",
+          "PFDN2",
+          "PHF2",
+          "PLAGL2",
+          "PNP",
+          "POLD2",
+          "POLR2A",
+          "PSPH",
+          "PYCR1",
+          "RAI1",
+          "RBM12",
+          "RPL12",
+          "RPL13A",
+          "RPL26",
+          "RPL36AL",
+          "RPL37A",
+          "RPL7",
+          "RPL8",
+          "RPLP0",
+          "RPN2",
+          "RPS12",
+          "RPS19",
+          "RPS2",
+          "RPS24",
+          "RPS27",
+          "RPS27A",
+          "SAMD12",
+          "SCAMP2",
+          "SEC61A1",
+          "SFXN1",
+          "SFXN4",
+          "SH3PXD2B",
+          "SIVA1",
+          "SLC1A5",
+          "SLC50A1",
+          "SLC5A3",
+          "SNRNP70",
+          "SNX27",
+          "SRP72",
+          "SSR1",
+          "SSR3",
+          "SUB1",
+          "SYNJ1",
+          "TACO1",
+          "TBC1D8B",
+          "TCF25",
+          "TES",
+          "TLE4",
+          "TMEM123",
+          "TMEM167A",
+          "TOP2A",
+          "TRIM56",
+          "TRMT10A",
+          "TSEN34",
+          "TTC19",
+          "TWF1",
+          "UBE3C",
+          "UBR1",
+          "UBXN6",
+          "UPF3B",
+          "UQCRB",
+          "WDR54",
+          "YARS",
+          "ZNF561",
+          "ZRANB3"
+        ]
+      },
+      "HRI_ONLY_INTERACTION": {
+        "description": "Genes significant only in HRI_KD interaction contrast (GSE134986)",
+        "gene_count": 26,
+        "genes": [
+          "AGA",
+          "AHDC1",
+          "ARL10",
+          "ATF3",
+          "CEBPG",
+          "CHAC1",
+          "CHD1L",
+          "CLIC4",
+          "DDIT3",
+          "DDR2",
+          "EIF4EBP1",
+          "HHIP",
+          "IARS",
+          "LRP1B",
+          "MTHFD2",
+          "MTRNR2L3",
+          "NHSL1",
+          "NPIPB4",
+          "NUTF2",
+          "QPRT",
+          "RNF4",
+          "SLC1A4",
+          "STIP1",
+          "TFAP2A",
+          "VDAC1",
+          "ZBED3"
+        ]
+      },
+      "OMA1_DELE1_HRI_CORE_ALL": {
+        "description": "Empirically derived OMA1 x DELE1 x HRI shared factorial interaction core (GSE134986)",
+        "gene_count": 31,
+        "genes": [
+          "CCNB1IP1",
+          "CCT6A",
+          "CEBPB",
+          "CIRBP",
+          "DHCR24",
+          "DNAJA1",
+          "FASN",
+          "FDFT1",
+          "HMGCS1",
+          "HSP90AA1",
+          "HSP90AB1",
+          "HSPA4",
+          "HSPA4L",
+          "HSPA8",
+          "HSPH1",
+          "INSIG1",
+          "LIMA1",
+          "MT-ND4L",
+          "MTRNR2L12",
+          "PCDH17",
+          "PRDX1",
+          "PSAT1",
+          "SEC63",
+          "SESN2",
+          "SLC3A2",
+          "SLC7A11",
+          "SQLE",
+          "STC2",
+          "TMSB10",
+          "TSC22D3",
+          "UTP3"
+        ]
+      },
+      "OMA1_DELE1_HRI_CORE_INDUCED": {
+        "description": "Oligomycin-induced & attenuated OMA1-DELE1-HRI core genes (GSE134986)",
+        "gene_count": 12,
+        "genes": [
+          "CCNB1IP1",
+          "CEBPB",
+          "CIRBP",
+          "MT-ND4L",
+          "MTRNR2L12",
+          "PSAT1",
+          "SEC63",
+          "SESN2",
+          "SLC3A2",
+          "SLC7A11",
+          "STC2",
+          "TSC22D3"
+        ]
+      },
+      "OMA1_DELE1_HRI_CORE_REPRESSED": {
+        "description": "Oligomycin-repressed & buffered OMA1-DELE1-HRI core genes (GSE134986)",
+        "gene_count": 19,
+        "genes": [
+          "CCT6A",
+          "DHCR24",
+          "DNAJA1",
+          "FASN",
+          "FDFT1",
+          "HMGCS1",
+          "HSP90AA1",
+          "HSP90AB1",
+          "HSPA4",
+          "HSPA4L",
+          "HSPA8",
+          "HSPH1",
+          "INSIG1",
+          "LIMA1",
+          "PCDH17",
+          "PRDX1",
+          "SQLE",
+          "TMSB10",
+          "UTP3"
+        ]
+      },
+      "OMA1_DELE1_HRI_DOX_INDEPENDENT": {
+        "description": "OMA1-DELE1-HRI core genes not significantly altered under DOX confounder (GSE134986)",
+        "gene_count": 23,
+        "genes": [
+          "CCNB1IP1",
+          "CCT6A",
+          "CIRBP",
+          "DHCR24",
+          "DNAJA1",
+          "FASN",
+          "FDFT1",
+          "HMGCS1",
+          "HSP90AB1",
+          "HSPA4",
+          "HSPA4L",
+          "HSPH1",
+          "INSIG1",
+          "LIMA1",
+          "MT-ND4L",
+          "MTRNR2L12",
+          "PCDH17",
+          "PRDX1",
+          "SEC63",
+          "SQLE",
+          "TMSB10",
+          "TSC22D3",
+          "UTP3"
+        ]
+      },
+      "OMA1_DELE1_HRI_DOX_INDEP_REPRESSED": {
+        "description": "DOX-independent oligomycin-repressed OMA1-DELE1-HRI core genes (GSE134986)",
+        "gene_count": 17,
+        "genes": [
+          "CCT6A",
+          "DHCR24",
+          "DNAJA1",
+          "FASN",
+          "FDFT1",
+          "HMGCS1",
+          "HSP90AB1",
+          "HSPA4",
+          "HSPA4L",
+          "HSPH1",
+          "INSIG1",
+          "LIMA1",
+          "PCDH17",
+          "PRDX1",
+          "SQLE",
+          "TMSB10",
+          "UTP3"
+        ]
+      },
+      "OMA1_DELE1_HRI_DOX_SHARED": {
+        "description": "OMA1-DELE1-HRI core genes shared with DOX response (GSE134986)",
+        "gene_count": 8,
+        "genes": [
+          "CEBPB",
+          "HSP90AA1",
+          "HSPA8",
+          "PSAT1",
+          "SESN2",
+          "SLC3A2",
+          "SLC7A11",
+          "STC2"
+        ]
+      },
+      "OMA1_ONLY_INTERACTION": {
+        "description": "Genes significant only in OMA1_KD interaction contrast (GSE134986)",
+        "gene_count": 19,
+        "genes": [
+          "BBC3",
+          "BCCIP",
+          "BCLAF1",
+          "COX6A1",
+          "DBI",
+          "EIF5B",
+          "FAM83A",
+          "HMGB1",
+          "KPNA3",
+          "PSMD1",
+          "PTPN1",
+          "SFPQ",
+          "SNRPD1",
+          "SOX4",
+          "TBC1D31",
+          "TOP1",
+          "VEGFA",
+          "WDR74",
+          "ZFHX4"
+        ]
+      }
+    },
+    "gmt_sha256": "39d73e32ab15436c066773b4275c0846abf97b8651098f8d834fa740ffa7a943",
+    "preserved_ri5_sets": [
+      "ISR_ATF4_RESPONSE_CANDIDATE",
+      "MTUPR_PROTEOSTASIS_CANDIDATE",
+      "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+      "ISR_ATF4_EXTENDED_CANDIDATE",
+      "OXPHOS_NUCLEAR_REFERENCE_SET"
+    ]
+  },
+  "integration_release": "4.98.0-RI9",
+  "live_ri9_api_audit": {
+    "api_catalog_extensions": {
+      "integrated_models_latest_extension": "4.98.0-RI9",
+      "supports_confounder_specificity_audit": true,
+      "supports_design_optimization": true,
+      "supports_noise_breakdown_sweep": true,
+      "supports_uploaded_gmt_attenuation_panels": true,
+      "transcriptomics_latest_extension": "4.98.0-RI9"
+    },
+    "derived_set_ora_enrichment": {},
+    "design_optimization_run": {
+      "design_optimization": {
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Multi-dose early-kinetic design optimization quantifies in silico uncertainty only; empirical calibration remains blocked until paired multi-layer measurements are acquired.",
+          "status": "blocked"
+        },
+        "effective_inputs": {
+          "environmental_stress": 0.8,
+          "precursor_load": 0.45,
+          "protein_synthesis_load": 0.4
+        },
+        "multi_stress_practical_identifiability": {
+          "baseline_sample_fractions": [
+            0.25,
+            0.5,
+            1.0
+          ],
+          "baseline_stress_levels": [
+            0.8
+          ],
+          "calibration_gate": {
+            "eligible_for_parameter_calibration": false,
+            "reason": "Multi-dose early-kinetic design optimization quantifies in silico uncertainty only; empirical calibration remains blocked until paired multi-layer measurements are acquired.",
+            "status": "blocked"
+          },
+          "comparative_summary": {
+            "bounded_count_baseline_multilayer": 3,
+            "bounded_count_optimized_multilayer": 4,
+            "bounded_count_optimized_transcript_only": 1,
+            "newly_bounded_by_multi_dose_early_kinetics": [
+              "stress_to_isr_coupling"
+            ],
+            "per_parameter_gain": {
+              "damage_rate": {
+                "baseline_max_delta_chi2": 1805.224949,
+                "baseline_single_dose_multilayer_classification": "practically_identifiable_bounded",
+                "ci95_width_narrowing_factor": 0.7955,
+                "newly_bounded_by_multi_dose_early_kinetics": false,
+                "optimized_multi_dose_multilayer_classification": "practically_identifiable_bounded",
+                "optimized_multi_dose_transcript_only_classification": "practically_unidentifiable_flat",
+                "optimized_multilayer_max_delta_chi2": 2984.757516
+              },
+              "energy_damage_sensitivity": {
+                "baseline_max_delta_chi2": 203.896248,
+                "baseline_single_dose_multilayer_classification": "practically_identifiable_bounded",
+                "ci95_width_narrowing_factor": 2.2089,
+                "newly_bounded_by_multi_dose_early_kinetics": false,
+                "optimized_multi_dose_multilayer_classification": "practically_identifiable_bounded",
+                "optimized_multi_dose_transcript_only_classification": "practically_unidentifiable_flat",
+                "optimized_multilayer_max_delta_chi2": 357.834904
+              },
+              "mitophagy_activation_rate": {
+                "baseline_max_delta_chi2": 1347.916728,
+                "baseline_single_dose_multilayer_classification": "practically_identifiable_bounded",
+                "ci95_width_narrowing_factor": 0.5541,
+                "newly_bounded_by_multi_dose_early_kinetics": false,
+                "optimized_multi_dose_multilayer_classification": "practically_identifiable_bounded",
+                "optimized_multi_dose_transcript_only_classification": "practically_unidentifiable_flat",
+                "optimized_multilayer_max_delta_chi2": 2891.641343
+              },
+              "stress_to_isr_coupling": {
+                "baseline_max_delta_chi2": 18.801103,
+                "baseline_single_dose_multilayer_classification": "one_sided_bounded",
+                "ci95_width_narrowing_factor": null,
+                "newly_bounded_by_multi_dose_early_kinetics": true,
+                "optimized_multi_dose_multilayer_classification": "practically_identifiable_bounded",
+                "optimized_multi_dose_transcript_only_classification": "practically_identifiable_bounded",
+                "optimized_multilayer_max_delta_chi2": 39.354882
+              }
+            },
+            "target_parameter_count": 4
+          },
+          "grid_points": 7,
+          "noise_sd": 0.015,
+          "optimized_sample_fractions": [
+            0.05,
+            0.15,
+            0.35,
+            0.7,
+            1.0
+          ],
+          "optimized_stress_levels": [
+            0.25,
+            0.8
+          ],
+          "protocols": {
+            "baseline_single_dose_coarse_multilayer": {
+              "bounded_parameter_count": 3,
+              "chi2_threshold_95_1df": 3.841459,
+              "design_id": "baseline_single_dose_coarse_multilayer",
+              "global_chi2": 87.577909,
+              "noise_sd": 0.015,
+              "nuisance_parameters_optimized": [
+                "energy_damage_sensitivity",
+                "damage_rate",
+                "stress_to_isr_coupling",
+                "mitophagy_activation_rate",
+                "isr_activation_rate",
+                "isr_deactivation_rate",
+                "mtupr_activation_rate",
+                "mtupr_deactivation_rate",
+                "damage_to_import_coupling",
+                "translation_activation_rate",
+                "proteostasis_induction_rate"
+              ],
+              "observables": [
+                "isr_activity",
+                "mtupr_program",
+                "translation_brake",
+                "import_competence",
+                "proteotoxic_burden",
+                "proteostasis_capacity",
+                "damaged_fraction",
+                "energy_capacity",
+                "mitophagy_engagement"
+              ],
+              "observation_count": 108,
+              "one_sided_bounded_count": 1,
+              "profiles": {
+                "damage_rate": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.079139,
+                  "ci95_upper": 0.080608,
+                  "ci95_width": 0.00147,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    1805.224949,
+                    649.387544,
+                    133.112644,
+                    0.054917,
+                    107.921724,
+                    372.025522,
+                    738.880507
+                  ],
+                  "grid_values": [
+                    0.028,
+                    0.045333,
+                    0.062667,
+                    0.08,
+                    0.097333,
+                    0.114667,
+                    0.132
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 1805.224949,
+                  "mle_estimate": 0.079628,
+                  "nominal_value": 0.08,
+                  "relative_ci95_width": 0.018374,
+                  "right_bounded": true
+                },
+                "energy_damage_sensitivity": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.148018,
+                  "ci95_upper": 0.179998,
+                  "ci95_width": 0.03198,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    203.896248,
+                    92.563612,
+                    28.922225,
+                    2.212803,
+                    4.41235,
+                    29.45609,
+                    72.699458
+                  ],
+                  "grid_values": [
+                    0.0525,
+                    0.085,
+                    0.1175,
+                    0.15,
+                    0.1825,
+                    0.215,
+                    0.2475
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 203.896248,
+                  "mle_estimate": 0.163166,
+                  "nominal_value": 0.15,
+                  "relative_ci95_width": 0.213201,
+                  "right_bounded": true
+                },
+                "mitophagy_activation_rate": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.198439,
+                  "ci95_upper": 0.202317,
+                  "ci95_width": 0.003877,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    1347.916728,
+                    502.009927,
+                    106.616331,
+                    0.001747,
+                    77.923163,
+                    274.849441,
+                    549.180834
+                  ],
+                  "grid_values": [
+                    0.07,
+                    0.113333,
+                    0.156667,
+                    0.2,
+                    0.243333,
+                    0.286667,
+                    0.33
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 1347.916728,
+                  "mle_estimate": 0.20019,
+                  "nominal_value": 0.2,
+                  "relative_ci95_width": 0.019387,
+                  "right_bounded": true
+                },
+                "stress_to_isr_coupling": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.256011,
+                  "ci95_upper": null,
+                  "ci95_width": null,
+                  "classification": "one_sided_bounded",
+                  "delta_chi2": [
+                    18.801103,
+                    7.500964,
+                    2.689513,
+                    0.732089,
+                    0.07615,
+                    0.027546,
+                    0.262237
+                  ],
+                  "grid_values": [
+                    0.1225,
+                    0.198333,
+                    0.274167,
+                    0.35,
+                    0.425833,
+                    0.501667,
+                    0.5775
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 18.801103,
+                  "mle_estimate": 0.470797,
+                  "nominal_value": 0.35,
+                  "relative_ci95_width": null,
+                  "right_bounded": false
+                }
+              },
+              "sample_fractions": [
+                0.25,
+                0.5,
+                1.0
+              ],
+              "stress_levels": [
+                0.8
+              ],
+              "unidentifiable_flat_count": 0
+            },
+            "optimized_multi_dose_early_multilayer": {
+              "bounded_parameter_count": 4,
+              "chi2_threshold_95_1df": 3.841459,
+              "design_id": "optimized_multi_dose_early_multilayer",
+              "global_chi2": 359.729165,
+              "noise_sd": 0.015,
+              "nuisance_parameters_optimized": [
+                "energy_damage_sensitivity",
+                "damage_rate",
+                "stress_to_isr_coupling",
+                "mitophagy_activation_rate",
+                "isr_activation_rate",
+                "isr_deactivation_rate",
+                "mtupr_activation_rate",
+                "mtupr_deactivation_rate",
+                "damage_to_import_coupling",
+                "translation_activation_rate",
+                "proteostasis_induction_rate"
+              ],
+              "observables": [
+                "isr_activity",
+                "mtupr_program",
+                "translation_brake",
+                "import_competence",
+                "proteotoxic_burden",
+                "proteostasis_capacity",
+                "damaged_fraction",
+                "energy_capacity",
+                "mitophagy_engagement"
+              ],
+              "observation_count": 360,
+              "one_sided_bounded_count": 0,
+              "profiles": {
+                "damage_rate": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.078366,
+                  "ci95_upper": 0.080214,
+                  "ci95_width": 0.001848,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    2984.757516,
+                    1064.653378,
+                    206.887168,
+                    1.242848,
+                    211.511928,
+                    695.03942,
+                    1361.488259
+                  ],
+                  "grid_values": [
+                    0.028,
+                    0.045333,
+                    0.062667,
+                    0.08,
+                    0.097333,
+                    0.114667,
+                    0.132
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 2984.757516,
+                  "mle_estimate": 0.078663,
+                  "nominal_value": 0.08,
+                  "relative_ci95_width": 0.023103,
+                  "right_bounded": true
+                },
+                "energy_damage_sensitivity": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.147736,
+                  "ci95_upper": 0.162214,
+                  "ci95_width": 0.014478,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    357.834904,
+                    154.424102,
+                    41.962095,
+                    0.986485,
+                    16.724326,
+                    77.836722,
+                    175.522675
+                  ],
+                  "grid_values": [
+                    0.0525,
+                    0.085,
+                    0.1175,
+                    0.15,
+                    0.1825,
+                    0.215,
+                    0.2475
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 357.834904,
+                  "mle_estimate": 0.156165,
+                  "nominal_value": 0.15,
+                  "relative_ci95_width": 0.096523,
+                  "right_bounded": true
+                },
+                "mitophagy_activation_rate": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.201046,
+                  "ci95_upper": 0.208042,
+                  "ci95_width": 0.006997,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    2891.641343,
+                    1149.65623,
+                    283.724217,
+                    4.537737,
+                    114.230352,
+                    483.15569,
+                    1026.299792
+                  ],
+                  "grid_values": [
+                    0.07,
+                    0.113333,
+                    0.156667,
+                    0.2,
+                    0.243333,
+                    0.286667,
+                    0.33
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 2891.641343,
+                  "mle_estimate": 0.206814,
+                  "nominal_value": 0.2,
+                  "relative_ci95_width": 0.034983,
+                  "right_bounded": true
+                },
+                "stress_to_isr_coupling": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.266711,
+                  "ci95_upper": 0.49292,
+                  "ci95_width": 0.226208,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    39.354882,
+                    13.298464,
+                    2.810293,
+                    0.022588,
+                    1.128075,
+                    4.19526,
+                    8.206644
+                  ],
+                  "grid_values": [
+                    0.1225,
+                    0.198333,
+                    0.274167,
+                    0.35,
+                    0.425833,
+                    0.501667,
+                    0.5775
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 39.354882,
+                  "mle_estimate": 0.358568,
+                  "nominal_value": 0.35,
+                  "relative_ci95_width": 0.646309,
+                  "right_bounded": true
+                }
+              },
+              "sample_fractions": [
+                0.05,
+                0.15,
+                0.35,
+                0.7,
+                1.0
+              ],
+              "stress_levels": [
+                0.25,
+                0.8
+              ],
+              "unidentifiable_flat_count": 0
+            },
+            "optimized_multi_dose_early_transcript_only": {
+              "bounded_parameter_count": 1,
+              "chi2_threshold_95_1df": 3.841459,
+              "design_id": "optimized_multi_dose_early_transcript_only",
+              "global_chi2": 116.859477,
+              "noise_sd": 0.015,
+              "nuisance_parameters_optimized": [
+                "energy_damage_sensitivity",
+                "damage_rate",
+                "stress_to_isr_coupling",
+                "mitophagy_activation_rate",
+                "isr_activation_rate",
+                "isr_deactivation_rate",
+                "mtupr_activation_rate",
+                "mtupr_deactivation_rate",
+                "damage_to_import_coupling",
+                "translation_activation_rate",
+                "proteostasis_induction_rate"
+              ],
+              "observables": [
+                "isr_activity",
+                "mtupr_program",
+                "import_competence"
+              ],
+              "observation_count": 120,
+              "one_sided_bounded_count": 0,
+              "profiles": {
+                "damage_rate": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": null,
+                  "ci95_upper": null,
+                  "ci95_width": null,
+                  "classification": "practically_unidentifiable_flat",
+                  "delta_chi2": [
+                    2.608888,
+                    0.526415,
+                    0.017702,
+                    0.047278,
+                    0.210364,
+                    0.372609,
+                    0.494655
+                  ],
+                  "grid_values": [
+                    0.028,
+                    0.045333,
+                    0.062667,
+                    0.08,
+                    0.097333,
+                    0.114667,
+                    0.132
+                  ],
+                  "left_bounded": false,
+                  "max_delta_chi2": 2.608888,
+                  "mle_estimate": 0.069134,
+                  "nominal_value": 0.08,
+                  "relative_ci95_width": null,
+                  "right_bounded": false
+                },
+                "energy_damage_sensitivity": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": null,
+                  "ci95_upper": null,
+                  "ci95_width": null,
+                  "classification": "practically_unidentifiable_flat",
+                  "delta_chi2": [
+                    0.031129,
+                    0.049902,
+                    0.068171,
+                    0.085149,
+                    0.098399,
+                    0.113759,
+                    0.129175
+                  ],
+                  "grid_values": [
+                    0.0525,
+                    0.085,
+                    0.1175,
+                    0.15,
+                    0.1825,
+                    0.215,
+                    0.2475
+                  ],
+                  "left_bounded": false,
+                  "max_delta_chi2": 0.129175,
+                  "mle_estimate": 0.000316,
+                  "nominal_value": 0.15,
+                  "relative_ci95_width": null,
+                  "right_bounded": false
+                },
+                "mitophagy_activation_rate": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": null,
+                  "ci95_upper": null,
+                  "ci95_width": null,
+                  "classification": "practically_unidentifiable_flat",
+                  "delta_chi2": [
+                    0.638544,
+                    0.594334,
+                    0.554291,
+                    0.517875,
+                    0.48474,
+                    0.454527,
+                    0.426798
+                  ],
+                  "grid_values": [
+                    0.07,
+                    0.113333,
+                    0.156667,
+                    0.2,
+                    0.243333,
+                    0.286667,
+                    0.33
+                  ],
+                  "left_bounded": false,
+                  "max_delta_chi2": 0.638544,
+                  "mle_estimate": 4.547576,
+                  "nominal_value": 0.2,
+                  "relative_ci95_width": null,
+                  "right_bounded": false
+                },
+                "stress_to_isr_coupling": {
+                  "chi2_threshold_95": 3.841459,
+                  "ci95_lower": 0.19183,
+                  "ci95_upper": 0.41956,
+                  "ci95_width": 0.22773,
+                  "classification": "practically_identifiable_bounded",
+                  "delta_chi2": [
+                    13.526051,
+                    2.933066,
+                    0.015041,
+                    1.139932,
+                    4.085075,
+                    7.762232,
+                    11.644743
+                  ],
+                  "grid_values": [
+                    0.1225,
+                    0.198333,
+                    0.274167,
+                    0.35,
+                    0.425833,
+                    0.501667,
+                    0.5775
+                  ],
+                  "left_bounded": true,
+                  "max_delta_chi2": 13.526051,
+                  "mle_estimate": 0.282118,
+                  "nominal_value": 0.35,
+                  "relative_ci95_width": 0.650658,
+                  "right_bounded": true
+                }
+              },
+              "sample_fractions": [
+                0.05,
+                0.15,
+                0.35,
+                0.7,
+                1.0
+              ],
+              "stress_levels": [
+                0.25,
+                0.8
+              ],
+              "unidentifiable_flat_count": 3
+            }
+          },
+          "relative_span": 0.65,
+          "scenario_labels": [
+            "baseline_stress",
+            "OMA1_KD_probe",
+            "DELE1_KD_probe",
+            "HRI_KD_probe"
+          ],
+          "schema": "medusa.biology.coupled_multi_stress_design_comparison.v1",
+          "scientific_scope": {
+            "biological_validation_claimed": false,
+            "clinical_use_authorized": false,
+            "parameter_calibration_performed": false,
+            "simulated_outputs_are_not_measurements": true
+          },
+          "seed": 2026,
+          "target_parameters": [
+            "energy_damage_sensitivity",
+            "damage_rate",
+            "stress_to_isr_coupling",
+            "mitophagy_activation_rate"
+          ]
+        },
+        "schema": "medusa.biology.coupled_design_optimization.v1",
+        "scientific_scope": {
+          "biological_validation_claimed": false,
+          "clinical_use_authorized": false,
+          "parameter_calibration_performed": false,
+          "simulated_outputs_are_not_measurements": true
+        },
+        "sequential_assay_schedule": {
+          "analyzed_parameters": [
+            "stress_to_isr_coupling",
+            "isr_activation_rate",
+            "isr_deactivation_rate",
+            "mtupr_activation_rate",
+            "mtupr_deactivation_rate",
+            "damage_to_import_coupling",
+            "translation_activation_rate",
+            "proteostasis_induction_rate",
+            "damage_rate",
+            "energy_damage_sensitivity",
+            "mitophagy_activation_rate"
+          ],
+          "base_observation_layer": "transcript_proxies_only",
+          "baseline_summary": {
+            "full_condition_number": 4541.573134,
+            "identifiable_parameters": [
+              "damage_rate",
+              "damage_to_import_coupling",
+              "energy_damage_sensitivity",
+              "isr_activation_rate",
+              "isr_deactivation_rate",
+              "mitophagy_activation_rate",
+              "mtupr_activation_rate",
+              "mtupr_deactivation_rate",
+              "proteostasis_induction_rate",
+              "stress_to_isr_coupling",
+              "translation_activation_rate"
+            ],
+            "log10_d_optimality": -35.179463,
+            "nullspace_dimension": 0,
+            "numerical_rank": 11,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence"
+            ],
+            "observation_count": 120,
+            "unidentifiable_parameters": []
+          },
+          "calibration_gate": {
+            "eligible_for_parameter_calibration": false,
+            "reason": "Sequential assay schedule ranks marginal in silico identifiability gains only; empirical calibration remains blocked until real wet-lab assays are executed.",
+            "status": "blocked"
+          },
+          "recommended_acquisition_order": [
+            "mitochondrial_damage_mitophagy",
+            "bioenergetics_ocr_atp",
+            "proteostasis_chaperone_burden",
+            "translation_eif2a_attenuation"
+          ],
+          "sample_fractions": [
+            0.05,
+            0.15,
+            0.35,
+            0.7,
+            1.0
+          ],
+          "scenario_labels": [
+            "baseline_stress",
+            "OMA1_KD_probe",
+            "DELE1_KD_probe",
+            "HRI_KD_probe"
+          ],
+          "schema": "medusa.biology.coupled_sequential_assay_schedule.v1",
+          "scientific_scope": {
+            "biological_validation_claimed": false,
+            "clinical_use_authorized": false,
+            "parameter_calibration_performed": false,
+            "simulated_outputs_are_not_measurements": true
+          },
+          "steps": [
+            {
+              "cumulative_full_condition_number": 343.958262,
+              "cumulative_log10_d_optimality": -20.345109,
+              "cumulative_nullspace_dimension": 0,
+              "cumulative_numerical_rank": 11,
+              "cumulative_observables": [
+                "isr_activity",
+                "mtupr_program",
+                "import_competence",
+                "damaged_fraction",
+                "mitophagy_engagement"
+              ],
+              "cumulative_observation_count": 200,
+              "description": "Damaged organelle fraction (TMRM/JC-1) and inhibitor-controlled mitophagic flux.",
+              "linked_medusa_modules": [
+                "mitochondrial_balance.simulate",
+                "proteostasis.FluxEvidence"
+              ],
+              "marginal_condition_number_reduction_factor": 13.2038,
+              "marginal_delta_log10_d_optimality": 14.834354,
+              "marginal_rank_gain": 0,
+              "newly_added_observables": [
+                "damaged_fraction",
+                "mitophagy_engagement"
+              ],
+              "newly_identifiable_parameters": [],
+              "remaining_unidentifiable_parameters": [],
+              "selected_assay_id": "mitochondrial_damage_mitophagy",
+              "step": 1
+            },
+            {
+              "cumulative_full_condition_number": 130.698127,
+              "cumulative_log10_d_optimality": -16.353672,
+              "cumulative_nullspace_dimension": 0,
+              "cumulative_numerical_rank": 11,
+              "cumulative_observables": [
+                "isr_activity",
+                "mtupr_program",
+                "import_competence",
+                "damaged_fraction",
+                "mitophagy_engagement",
+                "energy_capacity"
+              ],
+              "cumulative_observation_count": 240,
+              "description": "Cellular oxygen consumption rate (OCR) and bioenergetic ATP reserve readouts.",
+              "linked_medusa_modules": [
+                "bioenergetics.correct_ocr",
+                "mitochondrial_balance"
+              ],
+              "marginal_condition_number_reduction_factor": 2.6317,
+              "marginal_delta_log10_d_optimality": 3.991437,
+              "marginal_rank_gain": 0,
+              "newly_added_observables": [
+                "energy_capacity"
+              ],
+              "newly_identifiable_parameters": [],
+              "remaining_unidentifiable_parameters": [],
+              "selected_assay_id": "bioenergetics_ocr_atp",
+              "step": 2
+            },
+            {
+              "cumulative_full_condition_number": 34.40891,
+              "cumulative_log10_d_optimality": -11.438842,
+              "cumulative_nullspace_dimension": 0,
+              "cumulative_numerical_rank": 11,
+              "cumulative_observables": [
+                "isr_activity",
+                "mtupr_program",
+                "import_competence",
+                "damaged_fraction",
+                "mitophagy_engagement",
+                "energy_capacity",
+                "proteotoxic_burden",
+                "proteostasis_capacity"
+              ],
+              "cumulative_observation_count": 320,
+              "description": "Mitochondrial misfolded protein load and chaperone/protease functional capacity.",
+              "linked_medusa_modules": [
+                "proteostasis.summarize"
+              ],
+              "marginal_condition_number_reduction_factor": 3.7984,
+              "marginal_delta_log10_d_optimality": 4.91483,
+              "marginal_rank_gain": 0,
+              "newly_added_observables": [
+                "proteotoxic_burden",
+                "proteostasis_capacity"
+              ],
+              "newly_identifiable_parameters": [],
+              "remaining_unidentifiable_parameters": [],
+              "selected_assay_id": "proteostasis_chaperone_burden",
+              "step": 3
+            },
+            {
+              "cumulative_full_condition_number": 33.932472,
+              "cumulative_log10_d_optimality": -10.012818,
+              "cumulative_nullspace_dimension": 0,
+              "cumulative_numerical_rank": 11,
+              "cumulative_observables": [
+                "isr_activity",
+                "mtupr_program",
+                "import_competence",
+                "damaged_fraction",
+                "mitophagy_engagement",
+                "energy_capacity",
+                "proteotoxic_burden",
+                "proteostasis_capacity",
+                "translation_brake"
+              ],
+              "cumulative_observation_count": 360,
+              "description": "eIF2alpha Ser51 phosphorylation and nascent peptide synthesis rate assay.",
+              "linked_medusa_modules": [
+                "unmeasured_mechanistic_layers.eIF2a_Ser51_puromycin"
+              ],
+              "marginal_condition_number_reduction_factor": 1.014,
+              "marginal_delta_log10_d_optimality": 1.426024,
+              "marginal_rank_gain": 0,
+              "newly_added_observables": [
+                "translation_brake"
+              ],
+              "newly_identifiable_parameters": [],
+              "remaining_unidentifiable_parameters": [],
+              "selected_assay_id": "translation_eif2a_attenuation",
+              "step": 4
+            }
+          ],
+          "stress_levels": [
+            0.25,
+            0.8
+          ]
+        },
+        "warnings": []
+      },
+      "digest_valid": true,
+      "integration_release": "4.98.0-RI9",
+      "linkage_manifest_valid": true,
+      "run_digest": "59618eaf04025fc63fd8368711a24f1182009bb34c2d9e3679177f4fa9c4a151",
+      "run_id": "BIO-GSE134986-RI9-DESIGN-OPT"
+    },
+    "isolated_sqlite_db": "data/GSE134986/api_ingest/medusa_ri9_design.sqlite",
+    "noise_breakdown_sweep_run": {
+      "digest_valid": true,
+      "integration_release": "4.98.0-RI9",
+      "linkage_manifest_valid": true,
+      "noise_breakdown_sweep": {
+        "breakdown_summary": {
+          "multilayer_first_breakdown_noise_sd": 0.03,
+          "multilayer_max_noise_sd_all_bounded": 0.015,
+          "target_parameter_count": 4,
+          "transcript_only_max_noise_sd_all_bounded": null
+        },
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Noise-floor sweep estimates in silico replicate precision requirements only; empirical calibration remains blocked until measured replicates meet noise targets.",
+          "status": "blocked"
+        },
+        "effective_inputs": {
+          "environmental_stress": 0.8,
+          "precursor_load": 0.45,
+          "protein_synthesis_load": 0.4
+        },
+        "grid_points": 7,
+        "noise_sd_levels": [
+          0.005,
+          0.015,
+          0.03,
+          0.08
+        ],
+        "relative_span": 0.65,
+        "sample_fractions": [
+          0.05,
+          0.15,
+          0.35,
+          0.7,
+          1.0
+        ],
+        "scenario_labels": [
+          "baseline_stress",
+          "OMA1_KD_probe",
+          "DELE1_KD_probe",
+          "HRI_KD_probe"
+        ],
+        "schema": "medusa.biology.coupled_noise_breakdown_sweep.v1",
+        "scientific_scope": {
+          "biological_validation_claimed": false,
+          "clinical_use_authorized": false,
+          "parameter_calibration_performed": false,
+          "simulated_outputs_are_not_measurements": true
+        },
+        "seed": 2026,
+        "stress_levels": [
+          0.25,
+          0.8
+        ],
+        "sweep": [
+          {
+            "multilayer_bounded_count": 4,
+            "multilayer_classifications": {
+              "damage_rate": "practically_identifiable_bounded",
+              "energy_damage_sensitivity": "practically_identifiable_bounded",
+              "mitophagy_activation_rate": "practically_identifiable_bounded",
+              "stress_to_isr_coupling": "practically_identifiable_bounded"
+            },
+            "multilayer_max_delta_chi2": {
+              "damage_rate": 27848.161726,
+              "energy_damage_sensitivity": 3009.791788,
+              "mitophagy_activation_rate": 24837.578463,
+              "stress_to_isr_coupling": 409.140426
+            },
+            "multilayer_relative_ci95_widths": {
+              "damage_rate": 0.004331,
+              "energy_damage_sensitivity": 0.019257,
+              "mitophagy_activation_rate": 0.008577,
+              "stress_to_isr_coupling": 0.111734
+            },
+            "noise_sd": 0.005,
+            "transcript_only_bounded_count": 1,
+            "transcript_only_classifications": {
+              "damage_rate": "one_sided_bounded",
+              "energy_damage_sensitivity": "practically_unidentifiable_flat",
+              "mitophagy_activation_rate": "practically_unidentifiable_flat",
+              "stress_to_isr_coupling": "practically_identifiable_bounded"
+            }
+          },
+          {
+            "multilayer_bounded_count": 4,
+            "multilayer_classifications": {
+              "damage_rate": "practically_identifiable_bounded",
+              "energy_damage_sensitivity": "practically_identifiable_bounded",
+              "mitophagy_activation_rate": "practically_identifiable_bounded",
+              "stress_to_isr_coupling": "practically_identifiable_bounded"
+            },
+            "multilayer_max_delta_chi2": {
+              "damage_rate": 3072.817805,
+              "energy_damage_sensitivity": 360.786824,
+              "mitophagy_activation_rate": 2937.908685,
+              "stress_to_isr_coupling": 50.791712
+            },
+            "multilayer_relative_ci95_widths": {
+              "damage_rate": 0.017609,
+              "energy_damage_sensitivity": 0.094931,
+              "mitophagy_activation_rate": 0.030483,
+              "stress_to_isr_coupling": 0.617194
+            },
+            "noise_sd": 0.015,
+            "transcript_only_bounded_count": 1,
+            "transcript_only_classifications": {
+              "damage_rate": "one_sided_bounded",
+              "energy_damage_sensitivity": "practically_unidentifiable_flat",
+              "mitophagy_activation_rate": "practically_unidentifiable_flat",
+              "stress_to_isr_coupling": "practically_identifiable_bounded"
+            }
+          },
+          {
+            "multilayer_bounded_count": 3,
+            "multilayer_classifications": {
+              "damage_rate": "practically_identifiable_bounded",
+              "energy_damage_sensitivity": "practically_identifiable_bounded",
+              "mitophagy_activation_rate": "practically_identifiable_bounded",
+              "stress_to_isr_coupling": "one_sided_bounded"
+            },
+            "multilayer_max_delta_chi2": {
+              "damage_rate": 760.422207,
+              "energy_damage_sensitivity": 100.469173,
+              "mitophagy_activation_rate": 804.025895,
+              "stress_to_isr_coupling": 14.909614
+            },
+            "multilayer_relative_ci95_widths": {
+              "damage_rate": 0.048344,
+              "energy_damage_sensitivity": 0.285654,
+              "mitophagy_activation_rate": 0.083149,
+              "stress_to_isr_coupling": null
+            },
+            "noise_sd": 0.03,
+            "transcript_only_bounded_count": 0,
+            "transcript_only_classifications": {
+              "damage_rate": "practically_unidentifiable_flat",
+              "energy_damage_sensitivity": "practically_unidentifiable_flat",
+              "mitophagy_activation_rate": "practically_unidentifiable_flat",
+              "stress_to_isr_coupling": "one_sided_bounded"
+            }
+          },
+          {
+            "multilayer_bounded_count": 2,
+            "multilayer_classifications": {
+              "damage_rate": "practically_identifiable_bounded",
+              "energy_damage_sensitivity": "one_sided_bounded",
+              "mitophagy_activation_rate": "practically_identifiable_bounded",
+              "stress_to_isr_coupling": "practically_unidentifiable_flat"
+            },
+            "multilayer_max_delta_chi2": {
+              "damage_rate": 103.587518,
+              "energy_damage_sensitivity": 19.38911,
+              "mitophagy_activation_rate": 149.051153,
+              "stress_to_isr_coupling": 3.427669
+            },
+            "multilayer_relative_ci95_widths": {
+              "damage_rate": 0.240417,
+              "energy_damage_sensitivity": null,
+              "mitophagy_activation_rate": 0.340708,
+              "stress_to_isr_coupling": null
+            },
+            "noise_sd": 0.08,
+            "transcript_only_bounded_count": 0,
+            "transcript_only_classifications": {
+              "damage_rate": "practically_unidentifiable_flat",
+              "energy_damage_sensitivity": "practically_unidentifiable_flat",
+              "mitophagy_activation_rate": "practically_unidentifiable_flat",
+              "stress_to_isr_coupling": "practically_unidentifiable_flat"
+            }
+          }
+        ],
+        "target_parameters": [
+          "energy_damage_sensitivity",
+          "damage_rate",
+          "stress_to_isr_coupling",
+          "mitophagy_activation_rate"
+        ],
+        "warnings": []
+      },
+      "run_digest": "ac6429a927a072783378e3896bd9bf796344eb6d81be301e2ad375ba1ffeb9a6",
+      "run_id": "BIO-GSE134986-RI9-NOISE-SWEEP"
+    },
+    "specificity_audits": {
+      "DELE1_KD": {
+        "audit_digest": "a3568a6e64ab299ecf154b43c64bcd2e654916d25922e720c692a5d11801be63",
+        "audit_digest_valid": true,
+        "audit_id": "TXA-GSE134986-DELE1_KD-RI9",
+        "confounder_contrast_id": "control_dox50_vs_dox0",
+        "confounder_specificity": {
+          "baseline_significant_in_universe": 661,
+          "confounder_contrast_id": "control_dox50_vs_dox0",
+          "confounder_significant_in_universe": 25,
+          "fisher_overlap": {
+            "contingency_table_2x2": [
+              [
+                18,
+                643
+              ],
+              [
+                7,
+                10880
+              ]
+            ],
+            "fisher_p_greater": 0.0,
+            "fisher_p_two_sided": 0.0,
+            "group_a_count": 661,
+            "group_b_count": 25,
+            "odds_ratio": 43.510331,
+            "overlap_count": 18,
+            "universe_count": 11548
+          },
+          "shared_opposite_direction_count": 0,
+          "shared_same_direction_count": 18,
+          "shared_significant_count": 18,
+          "shared_universe_count": 11548
+        },
+        "panels": {
+          "DELE1_ONLY_INTERACTION": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 88,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    181
+                  ],
+                  [
+                    25,
+                    11342
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 181,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 181,
+              "mean_confounder_log2fc": -0.004683,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 182,
+            "mean_baseline_log2fc": -0.005475082262860847,
+            "mean_perturbed_log2fc": -0.10736696807064748,
+            "panel_source": "uploaded_gmt"
+          },
+          "HRI_ONLY_INTERACTION": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "heterogeneous_baseline_direction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    22
+                  ],
+                  [
+                    23,
+                    11501
+                  ]
+                ],
+                "fisher_p_greater": 0.001206149108,
+                "fisher_p_two_sided": 0.001206149108,
+                "group_a_count": 24,
+                "group_b_count": 25,
+                "odds_ratio": 45.458498,
+                "overlap_count": 2,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 24,
+              "mean_confounder_log2fc": 0.690115,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.7716813679162674,
+            "matched_gene_count": 26,
+            "mean_baseline_log2fc": 0.7777607719946557,
+            "mean_perturbed_log2fc": 0.1775772755502076,
+            "panel_source": "uploaded_gmt"
+          },
+          "ISR_ATF4_EXTENDED_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 5,
+              "baseline_only_specific_count": 5,
+              "confounder_significant_count": 5,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    20,
+                    11516
+                  ]
+                ],
+                "fisher_p_greater": 2.4e-11,
+                "fisher_p_two_sided": 2.4e-11,
+                "group_a_count": 12,
+                "group_b_count": 25,
+                "odds_ratio": 411.285714,
+                "overlap_count": 5,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 12,
+              "mean_confounder_log2fc": 1.38504,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 5,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.8086869808331573,
+            "matched_gene_count": 12,
+            "mean_baseline_log2fc": 1.5879387329875385,
+            "mean_perturbed_log2fc": 0.303793353259817,
+            "panel_source": "uploaded_gmt"
+          },
+          "ISR_ATF4_RESPONSE_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 3,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    23,
+                    11518
+                  ]
+                ],
+                "fisher_p_greater": 9.3866259e-05,
+                "fisher_p_two_sided": 9.3866259e-05,
+                "group_a_count": 7,
+                "group_b_count": 25,
+                "odds_ratio": 200.313043,
+                "overlap_count": 2,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 7,
+              "mean_confounder_log2fc": 1.585216,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.7439291868867561,
+            "matched_gene_count": 7,
+            "mean_baseline_log2fc": 1.9735104620515196,
+            "mean_perturbed_log2fc": 0.5053584287050261,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 0,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    25,
+                    11520
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 3,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 3,
+              "mean_confounder_log2fc": 0.082216,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "non_significant_in_baseline_and_confounder"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 3,
+            "mean_baseline_log2fc": -0.04624544419788033,
+            "mean_perturbed_log2fc": 0.00799139187381113,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "MTUPR_PROTEOSTASIS_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 3,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    25,
+                    11516
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 7,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 7,
+              "mean_confounder_log2fc": -0.043089,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 0.4817090387536608,
+            "matched_gene_count": 7,
+            "mean_baseline_log2fc": -0.1789966732913238,
+            "mean_perturbed_log2fc": -0.09277235786005715,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "OMA1_DELE1_HRI_CORE_ALL": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 8,
+              "baseline_only_specific_count": 22,
+              "confounder_significant_count": 8,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    8,
+                    23
+                  ],
+                  [
+                    17,
+                    11500
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 31,
+                "group_b_count": 25,
+                "odds_ratio": 235.294118,
+                "overlap_count": 8,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 31,
+              "mean_confounder_log2fc": 0.245915,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 8,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 31,
+            "mean_baseline_log2fc": -0.0701393088064912,
+            "mean_perturbed_log2fc": 0.01886957570601759,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_CORE_INDUCED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 6,
+              "baseline_only_specific_count": 5,
+              "confounder_significant_count": 6,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    19,
+                    11517
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 12,
+                "group_b_count": 25,
+                "odds_ratio": 606.157895,
+                "overlap_count": 6,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 12,
+              "mean_confounder_log2fc": 0.896824,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 6,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.9271636854671049,
+            "matched_gene_count": 12,
+            "mean_baseline_log2fc": 1.0832980276828335,
+            "mean_perturbed_log2fc": 0.07890343587717175,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_CORE_REPRESSED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    17
+                  ],
+                  [
+                    23,
+                    11506
+                  ]
+                ],
+                "fisher_p_greater": 0.000752260235,
+                "fisher_p_two_sided": 0.000752260235,
+                "group_a_count": 19,
+                "group_b_count": 25,
+                "odds_ratio": 58.85422,
+                "overlap_count": 2,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 19,
+              "mean_confounder_log2fc": -0.165185,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.9761508573836495,
+            "matched_gene_count": 19,
+            "mean_baseline_log2fc": -0.7986260476418543,
+            "mean_perturbed_log2fc": -0.01904654650734289,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_INDEPENDENT": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 22,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    23
+                  ],
+                  [
+                    25,
+                    11500
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 23,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 23,
+              "mean_confounder_log2fc": 0.000367,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 0.91332544418641,
+            "matched_gene_count": 23,
+            "mean_baseline_log2fc": -0.3994870972869305,
+            "mean_perturbed_log2fc": -0.0346253667106051,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_INDEP_REPRESSED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    17
+                  ],
+                  [
+                    25,
+                    11506
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 17,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 17,
+              "mean_confounder_log2fc": -0.108895,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 1.0026774423817986,
+            "matched_gene_count": 17,
+            "mean_baseline_log2fc": -0.7865432244582218,
+            "mean_perturbed_log2fc": 0.0021059241642809425,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_SHARED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 8,
+              "baseline_only_specific_count": 0,
+              "confounder_significant_count": 8,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    17,
+                    11523
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 8,
+                "group_b_count": 25,
+                "odds_ratio": "inf",
+                "overlap_count": 8,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 8,
+              "mean_confounder_log2fc": 0.951867,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 8,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.8030563165370213,
+            "matched_gene_count": 8,
+            "mean_baseline_log2fc": 0.8767355830747714,
+            "mean_perturbed_log2fc": 0.17266753515380787,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_ONLY_INTERACTION": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    18
+                  ],
+                  [
+                    25,
+                    11505
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 18,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 18,
+              "mean_confounder_log2fc": 0.010102,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 19,
+            "mean_baseline_log2fc": -0.07182049193272852,
+            "mean_perturbed_log2fc": -0.07619731349998629,
+            "panel_source": "uploaded_gmt"
+          },
+          "OXPHOS_NUCLEAR_REFERENCE_SET": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 1,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    25,
+                    11515
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 8,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11548
+              },
+              "matched_in_confounder_count": 8,
+              "mean_confounder_log2fc": -0.038234,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 8,
+            "mean_baseline_log2fc": -0.01831784664303988,
+            "mean_perturbed_log2fc": 0.03624173928971269,
+            "panel_source": "uploaded_gmt"
+          }
+        },
+        "proxy_check_summary": {
+          "coherent_aligned_consistent_count": 1,
+          "directionally_consistent_count": 2,
+          "discordant_or_ambiguous_count": 0,
+          "evaluated_count": 3,
+          "heterogeneous_or_polarity_discordant_count": 2
+        }
+      },
+      "HRI_KD": {
+        "audit_digest": "2a547e1869393a82f6cd7f732fd3ed3fac82be9a78c4c8f92c2ae438ed9b0c21",
+        "audit_digest_valid": true,
+        "audit_id": "TXA-GSE134986-HRI_KD-RI9",
+        "confounder_contrast_id": "control_dox50_vs_dox0",
+        "confounder_specificity": {
+          "baseline_significant_in_universe": 661,
+          "confounder_contrast_id": "control_dox50_vs_dox0",
+          "confounder_significant_in_universe": 25,
+          "fisher_overlap": {
+            "contingency_table_2x2": [
+              [
+                18,
+                643
+              ],
+              [
+                7,
+                10891
+              ]
+            ],
+            "fisher_p_greater": 0.0,
+            "fisher_p_two_sided": 0.0,
+            "group_a_count": 661,
+            "group_b_count": 25,
+            "odds_ratio": 43.554321,
+            "overlap_count": 18,
+            "universe_count": 11559
+          },
+          "shared_opposite_direction_count": 0,
+          "shared_same_direction_count": 18,
+          "shared_significant_count": 18,
+          "shared_universe_count": 11559
+        },
+        "panels": {
+          "DELE1_ONLY_INTERACTION": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 88,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    181
+                  ],
+                  [
+                    25,
+                    11353
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 181,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 181,
+              "mean_confounder_log2fc": -0.004683,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 182,
+            "mean_baseline_log2fc": -0.005475082262860847,
+            "mean_perturbed_log2fc": 0.00396097356309753,
+            "panel_source": "uploaded_gmt"
+          },
+          "HRI_ONLY_INTERACTION": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "heterogeneous_baseline_direction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    22
+                  ],
+                  [
+                    23,
+                    11512
+                  ]
+                ],
+                "fisher_p_greater": 0.001203887913,
+                "fisher_p_two_sided": 0.001203887913,
+                "group_a_count": 24,
+                "group_b_count": 25,
+                "odds_ratio": 45.501976,
+                "overlap_count": 2,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 24,
+              "mean_confounder_log2fc": 0.690115,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.9371104744562353,
+            "matched_gene_count": 26,
+            "mean_baseline_log2fc": 0.7777607719946557,
+            "mean_perturbed_log2fc": 0.0489130059372961,
+            "panel_source": "uploaded_gmt"
+          },
+          "ISR_ATF4_EXTENDED_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 5,
+              "baseline_only_specific_count": 5,
+              "confounder_significant_count": 5,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    20,
+                    11527
+                  ]
+                ],
+                "fisher_p_greater": 2.4e-11,
+                "fisher_p_two_sided": 2.4e-11,
+                "group_a_count": 12,
+                "group_b_count": 25,
+                "odds_ratio": 411.678571,
+                "overlap_count": 5,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 12,
+              "mean_confounder_log2fc": 1.38504,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 5,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.871928648922102,
+            "matched_gene_count": 12,
+            "mean_baseline_log2fc": 1.5879387329875385,
+            "mean_perturbed_log2fc": 0.20336945896263958,
+            "panel_source": "uploaded_gmt"
+          },
+          "ISR_ATF4_RESPONSE_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 3,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    23,
+                    11529
+                  ]
+                ],
+                "fisher_p_greater": 9.3688276e-05,
+                "fisher_p_two_sided": 9.3688276e-05,
+                "group_a_count": 7,
+                "group_b_count": 25,
+                "odds_ratio": 200.504348,
+                "overlap_count": 2,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 7,
+              "mean_confounder_log2fc": 1.585216,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.8438386896836398,
+            "matched_gene_count": 7,
+            "mean_baseline_log2fc": 1.9735104620515196,
+            "mean_perturbed_log2fc": 0.30818597967701067,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 0,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    25,
+                    11530
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 4,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 4,
+              "mean_confounder_log2fc": 0.083823,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "non_significant_in_baseline_and_confounder"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 4,
+            "mean_baseline_log2fc": 0.034691509328383746,
+            "mean_perturbed_log2fc": 0.16407926519650307,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "MTUPR_PROTEOSTASIS_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 3,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    25,
+                    11527
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 7,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 7,
+              "mean_confounder_log2fc": -0.043089,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 0.6994100935556786,
+            "matched_gene_count": 7,
+            "mean_baseline_log2fc": -0.1789966732913238,
+            "mean_perturbed_log2fc": -0.05380459327848378,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "OMA1_DELE1_HRI_CORE_ALL": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 8,
+              "baseline_only_specific_count": 22,
+              "confounder_significant_count": 8,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    8,
+                    23
+                  ],
+                  [
+                    17,
+                    11511
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 31,
+                "group_b_count": 25,
+                "odds_ratio": 235.519182,
+                "overlap_count": 8,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 31,
+              "mean_confounder_log2fc": 0.245915,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 8,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 31,
+            "mean_baseline_log2fc": -0.0701393088064912,
+            "mean_perturbed_log2fc": 0.004602370690787462,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_CORE_INDUCED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 6,
+              "baseline_only_specific_count": 5,
+              "confounder_significant_count": 6,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    19,
+                    11528
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 12,
+                "group_b_count": 25,
+                "odds_ratio": 606.736842,
+                "overlap_count": 6,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 12,
+              "mean_confounder_log2fc": 0.896824,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 6,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 1.0132088661822198,
+            "matched_gene_count": 12,
+            "mean_baseline_log2fc": 1.0832980276828335,
+            "mean_perturbed_log2fc": -0.014309138683125286,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_CORE_REPRESSED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    17
+                  ],
+                  [
+                    23,
+                    11517
+                  ]
+                ],
+                "fisher_p_greater": 0.000750845222,
+                "fisher_p_two_sided": 0.000750845222,
+                "group_a_count": 19,
+                "group_b_count": 25,
+                "odds_ratio": 58.910486,
+                "overlap_count": 2,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 19,
+              "mean_confounder_log2fc": -0.165185,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 1.020718685451306,
+            "matched_gene_count": 19,
+            "mean_baseline_log2fc": -0.7986260476418543,
+            "mean_perturbed_log2fc": 0.016546481874311264,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_INDEPENDENT": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 22,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    23
+                  ],
+                  [
+                    25,
+                    11511
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 23,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 23,
+              "mean_confounder_log2fc": 0.000367,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 0.9688730331560267,
+            "matched_gene_count": 23,
+            "mean_baseline_log2fc": -0.3994870972869305,
+            "mean_perturbed_log2fc": -0.012434821631845413,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_INDEP_REPRESSED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    17
+                  ],
+                  [
+                    25,
+                    11517
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 17,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 17,
+              "mean_confounder_log2fc": -0.108895,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 1.0266518731392122,
+            "matched_gene_count": 17,
+            "mean_baseline_log2fc": -0.7865432244582218,
+            "mean_perturbed_log2fc": 0.020962850236767427,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_SHARED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 8,
+              "baseline_only_specific_count": 0,
+              "confounder_significant_count": 8,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    17,
+                    11534
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 8,
+                "group_b_count": 25,
+                "odds_ratio": "inf",
+                "overlap_count": 8,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 8,
+              "mean_confounder_log2fc": 0.951867,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 8,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.9388820305086362,
+            "matched_gene_count": 8,
+            "mean_baseline_log2fc": 0.8767355830747714,
+            "mean_perturbed_log2fc": 0.05358429861835695,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_ONLY_INTERACTION": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    18
+                  ],
+                  [
+                    25,
+                    11516
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 18,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 18,
+              "mean_confounder_log2fc": 0.010102,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 19,
+            "mean_baseline_log2fc": -0.07182049193272852,
+            "mean_perturbed_log2fc": -0.06267260468386596,
+            "panel_source": "uploaded_gmt"
+          },
+          "OXPHOS_NUCLEAR_REFERENCE_SET": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 1,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    25,
+                    11526
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 8,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11559
+              },
+              "matched_in_confounder_count": 8,
+              "mean_confounder_log2fc": -0.038234,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 8,
+            "mean_baseline_log2fc": -0.01831784664303988,
+            "mean_perturbed_log2fc": -0.08320458707847397,
+            "panel_source": "uploaded_gmt"
+          }
+        },
+        "proxy_check_summary": {
+          "coherent_aligned_consistent_count": 1,
+          "directionally_consistent_count": 2,
+          "discordant_or_ambiguous_count": 0,
+          "evaluated_count": 3,
+          "heterogeneous_or_polarity_discordant_count": 2
+        }
+      },
+      "OMA1_KD": {
+        "audit_digest": "5619ab7446d689cfed4734413d0da41da63291b700c553117cf75c3c72a185d8",
+        "audit_digest_valid": true,
+        "audit_id": "TXA-GSE134986-OMA1_KD-RI9",
+        "confounder_contrast_id": "control_dox50_vs_dox0",
+        "confounder_specificity": {
+          "baseline_significant_in_universe": 661,
+          "confounder_contrast_id": "control_dox50_vs_dox0",
+          "confounder_significant_in_universe": 25,
+          "fisher_overlap": {
+            "contingency_table_2x2": [
+              [
+                18,
+                643
+              ],
+              [
+                7,
+                10887
+              ]
+            ],
+            "fisher_p_greater": 0.0,
+            "fisher_p_two_sided": 0.0,
+            "group_a_count": 661,
+            "group_b_count": 25,
+            "odds_ratio": 43.538325,
+            "overlap_count": 18,
+            "universe_count": 11555
+          },
+          "shared_opposite_direction_count": 0,
+          "shared_same_direction_count": 18,
+          "shared_significant_count": 18,
+          "shared_universe_count": 11555
+        },
+        "panels": {
+          "DELE1_ONLY_INTERACTION": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 88,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    181
+                  ],
+                  [
+                    25,
+                    11349
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 181,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 181,
+              "mean_confounder_log2fc": -0.004683,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 182,
+            "mean_baseline_log2fc": -0.005475082262860847,
+            "mean_perturbed_log2fc": 0.0028246233007745993,
+            "panel_source": "uploaded_gmt"
+          },
+          "HRI_ONLY_INTERACTION": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "heterogeneous_baseline_direction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    22
+                  ],
+                  [
+                    23,
+                    11508
+                  ]
+                ],
+                "fisher_p_greater": 0.00120470943,
+                "fisher_p_two_sided": 0.00120470943,
+                "group_a_count": 24,
+                "group_b_count": 25,
+                "odds_ratio": 45.486166,
+                "overlap_count": 2,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 24,
+              "mean_confounder_log2fc": 0.690115,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.627159389605664,
+            "matched_gene_count": 26,
+            "mean_baseline_log2fc": 0.7777607719946557,
+            "mean_perturbed_log2fc": 0.2899808009712574,
+            "panel_source": "uploaded_gmt"
+          },
+          "ISR_ATF4_EXTENDED_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 5,
+              "baseline_only_specific_count": 5,
+              "confounder_significant_count": 5,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    20,
+                    11523
+                  ]
+                ],
+                "fisher_p_greater": 2.4e-11,
+                "fisher_p_two_sided": 2.4e-11,
+                "group_a_count": 12,
+                "group_b_count": 25,
+                "odds_ratio": 411.535714,
+                "overlap_count": 5,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 12,
+              "mean_confounder_log2fc": 1.38504,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 5,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.5685626089061142,
+            "matched_gene_count": 12,
+            "mean_baseline_log2fc": 1.5879387329875385,
+            "mean_perturbed_log2fc": 0.6850961441770741,
+            "panel_source": "uploaded_gmt"
+          },
+          "ISR_ATF4_RESPONSE_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 3,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    23,
+                    11525
+                  ]
+                ],
+                "fisher_p_greater": 9.3752938e-05,
+                "fisher_p_two_sided": 9.3752938e-05,
+                "group_a_count": 7,
+                "group_b_count": 25,
+                "odds_ratio": 200.434783,
+                "overlap_count": 2,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 7,
+              "mean_confounder_log2fc": 1.585216,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.6087262622102698,
+            "matched_gene_count": 7,
+            "mean_baseline_log2fc": 1.9735104620515196,
+            "mean_perturbed_log2fc": 0.7721828150540355,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 0,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    25,
+                    11526
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 4,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 4,
+              "mean_confounder_log2fc": 0.083823,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "non_significant_in_baseline_and_confounder"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 4,
+            "mean_baseline_log2fc": 0.034691509328383746,
+            "mean_perturbed_log2fc": 0.09719392136020312,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "MTUPR_PROTEOSTASIS_CANDIDATE": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "overshoot_or_baseline_reversal",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 3,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    25,
+                    11523
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 7,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 7,
+              "mean_confounder_log2fc": -0.043089,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 1.5668196679869768,
+            "matched_gene_count": 7,
+            "mean_baseline_log2fc": -0.1789966732913238,
+            "mean_perturbed_log2fc": 0.1014588349257615,
+            "panel_source": "builtin_candidate_signature"
+          },
+          "OMA1_DELE1_HRI_CORE_ALL": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 8,
+              "baseline_only_specific_count": 22,
+              "confounder_significant_count": 8,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    8,
+                    23
+                  ],
+                  [
+                    17,
+                    11507
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 31,
+                "group_b_count": 25,
+                "odds_ratio": 235.43734,
+                "overlap_count": 8,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 31,
+              "mean_confounder_log2fc": 0.245915,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 8,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 31,
+            "mean_baseline_log2fc": -0.0701393088064912,
+            "mean_perturbed_log2fc": 0.05888210412888448,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_CORE_INDUCED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 6,
+              "baseline_only_specific_count": 5,
+              "confounder_significant_count": 6,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    19,
+                    11524
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 12,
+                "group_b_count": 25,
+                "odds_ratio": 606.526316,
+                "overlap_count": 6,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 12,
+              "mean_confounder_log2fc": 0.896824,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 6,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.6931438589118613,
+            "matched_gene_count": 12,
+            "mean_baseline_log2fc": 1.0832980276828335,
+            "mean_perturbed_log2fc": 0.332416652423146,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_CORE_REPRESSED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 2,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 2,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    2,
+                    17
+                  ],
+                  [
+                    23,
+                    11513
+                  ]
+                ],
+                "fisher_p_greater": 0.00075135931,
+                "fisher_p_two_sided": 0.00075135931,
+                "group_a_count": 19,
+                "group_b_count": 25,
+                "odds_ratio": 58.890026,
+                "overlap_count": 2,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 19,
+              "mean_confounder_log2fc": -0.165185,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 2,
+              "specificity_classification": "partially_shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.8574094117165961,
+            "matched_gene_count": 19,
+            "mean_baseline_log2fc": -0.7986260476418543,
+            "mean_perturbed_log2fc": -0.11387655795170176,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_INDEPENDENT": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 22,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    23
+                  ],
+                  [
+                    25,
+                    11507
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 23,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 23,
+              "mean_confounder_log2fc": 0.000367,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 0.8767950388678468,
+            "matched_gene_count": 23,
+            "mean_baseline_log2fc": -0.3994870972869305,
+            "mean_perturbed_log2fc": -0.04921879229403298,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_INDEP_REPRESSED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_repression_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    17
+                  ],
+                  [
+                    25,
+                    11513
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 17,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 17,
+              "mean_confounder_log2fc": -0.108895,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": 0.8660426540350267,
+            "matched_gene_count": 17,
+            "mean_baseline_log2fc": -0.7865432244582218,
+            "mean_perturbed_log2fc": -0.10536324283515566,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_DELE1_HRI_DOX_SHARED": {
+            "classification": "attenuated_toward_baseline",
+            "coherence_classification": "coherent_induction_attenuated",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 8,
+              "baseline_only_specific_count": 0,
+              "confounder_significant_count": 8,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    17,
+                    11530
+                  ]
+                ],
+                "fisher_p_greater": 0.0,
+                "fisher_p_two_sided": 0.0,
+                "group_a_count": 8,
+                "group_b_count": 25,
+                "odds_ratio": "inf",
+                "overlap_count": 8,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 8,
+              "mean_confounder_log2fc": 0.951867,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 8,
+              "specificity_classification": "shared_with_confounder"
+            },
+            "directional_attenuation_fraction": 0.5783538520835362,
+            "matched_gene_count": 8,
+            "mean_baseline_log2fc": 0.8767355830747714,
+            "mean_perturbed_log2fc": 0.3696721813447722,
+            "panel_source": "uploaded_gmt"
+          },
+          "OMA1_ONLY_INTERACTION": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 17,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    18
+                  ],
+                  [
+                    25,
+                    11512
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 18,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 18,
+              "mean_confounder_log2fc": 0.010102,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 19,
+            "mean_baseline_log2fc": -0.07182049193272852,
+            "mean_perturbed_log2fc": -0.0608907029636452,
+            "panel_source": "uploaded_gmt"
+          },
+          "OXPHOS_NUCLEAR_REFERENCE_SET": {
+            "classification": "insufficient_baseline_shift",
+            "coherence_classification": "insufficient_baseline_shift",
+            "confounder_overlap": {
+              "baseline_and_confounder_significant_count": 0,
+              "baseline_only_specific_count": 1,
+              "confounder_significant_count": 0,
+              "fisher_overlap_against_common_universe": {
+                "contingency_table_2x2": [
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    25,
+                    11522
+                  ]
+                ],
+                "fisher_p_greater": 1.0,
+                "fisher_p_two_sided": 1.0,
+                "group_a_count": 8,
+                "group_b_count": 25,
+                "odds_ratio": 0.0,
+                "overlap_count": 0,
+                "universe_count": 11555
+              },
+              "matched_in_confounder_count": 8,
+              "mean_confounder_log2fc": -0.038234,
+              "opposite_direction_from_baseline_count": 0,
+              "same_direction_as_baseline_count": 0,
+              "specificity_classification": "baseline_dominant_confounder_depleted"
+            },
+            "directional_attenuation_fraction": null,
+            "matched_gene_count": 8,
+            "mean_baseline_log2fc": -0.01831784664303988,
+            "mean_perturbed_log2fc": 0.11330400456415118,
+            "panel_source": "uploaded_gmt"
+          }
+        },
+        "proxy_check_summary": {
+          "coherent_aligned_consistent_count": 1,
+          "directionally_consistent_count": 2,
+          "discordant_or_ambiguous_count": 0,
+          "evaluated_count": 3,
+          "heterogeneous_or_polarity_discordant_count": 2
+        }
+      }
+    },
+    "transcriptomics_analysis_id": "TX-GSE134986-RI5-MULTI-HISTORICAL_STRICT"
+  },
+  "report_sha256": "23284efbc279ccc9ff93c592f9a21777ac08d1d552c39b5b131c9bc5e83004bd",
+  "schema": "medusa.gse134986.empirical_ri9_specificity_and_design.v1",
+  "scientific_scope": {
+    "clinical_use_authorized": false,
+    "mechanistic_validation_claimed": false,
+    "parameter_calibration_performed": false,
+    "statistics_computed_by_medusa": false
+  },
+  "study": "GSE134986"
+}

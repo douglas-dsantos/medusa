@@ -1,0 +1,180 @@
+{
+  "clinical_use_authorized": false,
+  "covariance_structure_comparison": {
+    "candidate_models": [
+      "independence_sampling_errors",
+      "compound_symmetry_estimated"
+    ],
+    "compound_symmetry_rho_estimates_mean": 0.3661888309319832,
+    "compound_symmetry_rho_estimates_sd": 0.26362719282936853,
+    "compound_symmetry_selected_by_AICc_rate": 0.2,
+    "interpretation": "AICc comparison is exploratory and only compares these two covariance structures under identical fixed effects; it is not a definitive identification test.",
+    "maximum_estimated_covariance_condition_number": 24.49054892889915,
+    "mean_AICc_difference_CS_minus_independence": 1.4016563341775998,
+    "minimum_estimated_covariance_eigenvalue": 0.025279643142253394,
+    "valid_model_comparisons": 100
+  },
+  "data_generating_process": {
+    "cluster_size_design": "balanced",
+    "independent_unit": "study_cluster",
+    "model": "y_gj = beta_0 + beta_1*x_g + u_g + epsilon_gj",
+    "observed_cluster_size_counts": {
+      "2": 1000
+    },
+    "random_intercept_distribution": "normal",
+    "sampling_distribution": "normal",
+    "true_random_intercept_variance_tau_squared": 0.15,
+    "true_sampling_error_correlation_rho": 0.35,
+    "true_sampling_error_structure": "compound_symmetry",
+    "within_study_se_design": "balanced"
+  },
+  "estimation_diagnostics": {
+    "failed_model_fits": {
+      "compound_symmetry_estimated": 0,
+      "independence_sampling_errors": 0,
+      "oracle_true_rho": 0
+    },
+    "maximum_tau_squared_boundary_rate": 0.11
+  },
+  "execution": {
+    "confidence_level_fixed_effect": 0.95,
+    "estimation_method": "profile_REML",
+    "fixed_effect_interval": "asymptotic_normal_using_REML_model_based_covariance",
+    "model_selection": "exploratory_REML_AIC_AICc_BIC_same_fixed_effect_design",
+    "optimizer": "scipy.optimize L-BFGS-B single informed start and bounded scalar minimization",
+    "replications": 100,
+    "rng": "numpy.default_rng/PCG64",
+    "seed": 20261107
+  },
+  "known_parameter_limits": [
+    "No confidence interval for tau-squared or rho is implemented; profile-likelihood intervals remain future work.",
+    "rho is bounded to the positive-definite compound-symmetry region determined by maximum cluster size, with upper bound 0.95.",
+    "Only independent study clusters and one study-level moderator are supported.",
+    "The rho parameter describes the within-study sampling-error correlation under an assumed compound-symmetry design; it is not the correlation of random effects.",
+    "The oracle comparator fixes rho at its known data-generating value and is not available for real evidence synthesis.",
+    "AICc structure selection is exploratory, not proof that the covariance structure is identified.",
+    "REML variance-component estimates may lie on boundaries and may be weakly identified with few clusters.",
+    "No real evidence, patient data, clinical prediction, or production dependent-effect pooling is used or authorized."
+  ],
+  "method_version": "1.0.0",
+  "model_results": [
+    {
+      "convergence_failures": 0,
+      "model": "independence_sampling_errors",
+      "parameters": {
+        "moderator_effect": {
+          "bias": -0.006569205899046819,
+          "bias_monte_carlo_se": 0.017685807060911742,
+          "convergence_failures": 0,
+          "coverage_monte_carlo_se": 0.021794494717703377,
+          "lower_boundary_rate": 0.0,
+          "mean_interval_width": 0.673496593636421,
+          "nominal_95_coverage": 0.95,
+          "root_mean_squared_error": 0.1760941334466536,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        },
+        "rho": {
+          "convergence_failures": null,
+          "note": "rho is fixed by this comparator and is not estimated.",
+          "valid_replications": 0
+        },
+        "tau_squared": {
+          "bias": 0.0608202474855205,
+          "bias_monte_carlo_se": 0.01444112906910774,
+          "convergence_failures": 0,
+          "interval_note": "No variance-component confidence interval is implemented in this release.",
+          "lower_boundary_rate": 0.07,
+          "nominal_95_coverage": null,
+          "root_mean_squared_error": 0.15602941124823935,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        }
+      }
+    },
+    {
+      "convergence_failures": 0,
+      "model": "compound_symmetry_estimated",
+      "parameters": {
+        "moderator_effect": {
+          "bias": -0.006569205899046854,
+          "bias_monte_carlo_se": 0.01768580706091174,
+          "convergence_failures": 0,
+          "coverage_monte_carlo_se": 0.019595917942265433,
+          "lower_boundary_rate": 0.0,
+          "mean_interval_width": 0.6789954171066377,
+          "nominal_95_coverage": 0.96,
+          "root_mean_squared_error": 0.17609413344665356,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        },
+        "rho": {
+          "bias": 0.016188830931983225,
+          "bias_monte_carlo_se": 0.026362719282936854,
+          "convergence_failures": 0,
+          "interval_note": "No variance-component confidence interval is implemented in this release.",
+          "lower_boundary_rate": 0.0,
+          "nominal_95_coverage": null,
+          "root_mean_squared_error": 0.26280483648145914,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        },
+        "tau_squared": {
+          "bias": 0.027044186966985437,
+          "bias_monte_carlo_se": 0.014392909172326019,
+          "convergence_failures": 0,
+          "interval_note": "No variance-component confidence interval is implemented in this release.",
+          "lower_boundary_rate": 0.11,
+          "nominal_95_coverage": null,
+          "root_mean_squared_error": 0.14573886118172147,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        }
+      }
+    },
+    {
+      "convergence_failures": 0,
+      "model": "oracle_true_rho",
+      "parameters": {
+        "moderator_effect": {
+          "bias": -0.006569205899046839,
+          "bias_monte_carlo_se": 0.017685807060911746,
+          "convergence_failures": 0,
+          "coverage_monte_carlo_se": 0.021794494717703377,
+          "lower_boundary_rate": 0.0,
+          "mean_interval_width": 0.6788089413082523,
+          "nominal_95_coverage": 0.95,
+          "root_mean_squared_error": 0.17609413344665362,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        },
+        "rho": {
+          "convergence_failures": null,
+          "note": "rho is fixed by this comparator and is not estimated.",
+          "valid_replications": 0
+        },
+        "tau_squared": {
+          "bias": 0.028349441028864598,
+          "bias_monte_carlo_se": 0.014034763517645796,
+          "convergence_failures": 0,
+          "interval_note": "No variance-component confidence interval is implemented in this release.",
+          "lower_boundary_rate": 0.11,
+          "nominal_95_coverage": null,
+          "root_mean_squared_error": 0.14249271882898779,
+          "upper_boundary_rate": 0.0,
+          "valid_replication_rate": 1.0,
+          "valid_replications": 100
+        }
+      }
+    }
+  ],
+  "production_pooling_authorized": false,
+  "schema": "medusa.synthetic-variance-components.v1",
+  "synthetic_only": true
+}

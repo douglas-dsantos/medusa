@@ -1,0 +1,19 @@
+{
+  "scenario_id": "k3_balanced_100_tau2_0.2_normal",
+  "methods": 10,
+  "all_crps_finite": true,
+  "all_widths_finite": true,
+  "elapsed_seconds": 0.04467589399996541,
+  "crps": {
+    "nagashima_parametric_bootstrap": 0.4043068831373382,
+    "pcd_full": 0.346346526497181,
+    "pcd_fixed": 0.34436052248926086,
+    "hts_dl_t_k_minus_2": 0.33718249571034953,
+    "hts_reml_t_k_minus_2": 0.31886052045697577,
+    "hts_hksj_reml_t_k_minus_2": 0.3792341225089684,
+    "hts_dl_t_k_minus_1": 0.3303498218775651,
+    "hts_hksj_reml_t_k_minus_1": 0.4017376569877193,
+    "hts_dl_z": 0.3331126527945516,
+    "wang_lee_ensemble": 0.46351499779573796
+  }
+}

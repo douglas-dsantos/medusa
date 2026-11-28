@@ -1,0 +1,1896 @@
+{
+  "schema": "medusa.v437.design-variable-pilot-summary.v1",
+  "application_version": "4.37.0",
+  "source_checkpoint": "results/v437_design_variable_pilot_checkpoint.json",
+  "configuration": {
+    "study_counts": [
+      3,
+      5
+    ],
+    "sample_size_designs": [
+      "mixed_50_100_500"
+    ],
+    "true_tau_squared_values": [
+      0.2
+    ],
+    "random_effect_distributions": [
+      "normal"
+    ],
+    "true_mu": 0.0,
+    "population_variance": 10.0,
+    "outer_replications": 10,
+    "replications_per_batch": 1,
+    "pcd_predictive_draws": 1000,
+    "nagashima_bootstrap_draws": 1000,
+    "nagashima_grid_size": 25,
+    "confidence_levels": [
+      95
+    ],
+    "seed": 20261117,
+    "score_target_draws": 64,
+    "rank_pit_ensemble_size": 20,
+    "scenario_count": 2,
+    "total_requested_outer_datasets": 20,
+    "estimated_draw_units_per_dataset": 16440,
+    "estimated_draw_units_per_batch": 32880,
+    "estimated_draw_units_total": 328800,
+    "published_design_coverage": {
+      "study_count_grid": [
+        3,
+        4,
+        5,
+        7,
+        10,
+        15,
+        20,
+        30,
+        100
+      ],
+      "sample_size_designs": [
+        "balanced_30",
+        "balanced_50",
+        "balanced_100",
+        "balanced_200",
+        "balanced_500",
+        "balanced_1000",
+        "balanced_2000",
+        "mixed_50_100_500"
+      ],
+      "true_tau_squared_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "random_effect_distributions": [
+        "normal",
+        "skew_normal_0_5",
+        "skew_normal_0_75",
+        "skew_normal_0_99",
+        "bimodal",
+        "uniform"
+      ],
+      "note": "The six published DGP families are parameterized from the authors' public Base_parameters.R: normal, skew-normal at skewness 0.50/0.75/0.99, EnvStats-style equal-weight bimodal mixture, and uniform. The MEDUSA two-arm generator follows Sim_Cont_Many.R. A campaign is an exact factorial reproduction only when all published K, N, tau-squared and distribution levels plus method-specific outer/bootstrap budgets are matched; the included 72-scenario template is a subset."
+    }
+  },
+  "status": "complete",
+  "summary": {
+    "scenario_count": 2,
+    "total_requested_outer_datasets": 20,
+    "total_completed_replications": 20,
+    "total_valid_replications": 20,
+    "total_failures": 0,
+    "batches_run_this_invocation": 10,
+    "status": "complete",
+    "scenarios": {
+      "k3_mixed_50_100_500_tau2_0.2_normal": {
+        "scenario": {
+          "study_count": 3,
+          "sample_size_design": "mixed_50_100_500",
+          "true_tau_squared": 0.2,
+          "random_effect_distribution": "normal",
+          "scenario_seed": 3364247281,
+          "sample_variances_generated_and_then_conditioned_on": true,
+          "generating_distribution_matches_analysis_model": true,
+          "misspecification_stress_test": false
+        },
+        "completed_replications": 10,
+        "valid_replications": 10,
+        "failures": 0,
+        "failure_types": {},
+        "status": "complete",
+        "actual_total_sample_size_range": [
+          50,
+          500
+        ],
+        "mean_observed_se": 0.6064180780638793,
+        "mean_theoretical_se": 0.6032418118360702,
+        "mean_observed_to_theoretical_se_ratio": 1.0024333096058722,
+        "conditional_coverage_distribution_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9952696085960675,
+              "mean_monte_carlo_se": 0.003172114256885303,
+              "median_conditional_coverage": 0.9999570773181896,
+              "standard_deviation_across_datasets": 0.010031106050050014,
+              "skewness_across_datasets": -2.0007106306532014,
+              "coverage_quantiles": {
+                "0.05": 0.9762543045920649,
+                "0.25": 0.9996470962823751,
+                "0.5": 0.9999570773181896,
+                "0.75": 0.9999999940988107,
+                "0.95": 1.0
+              },
+              "fraction_below_nominal": 0.0,
+              "fraction_within_2_5_percentage_points": 0.1,
+              "fraction_above_nominal": 1.0,
+              "mean_conditional_coverage_mcse": 0.003172114256885303
+            }
+          },
+          "pcd_full": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9960829668972163,
+              "mean_monte_carlo_se": 0.0035754174304929963,
+              "median_conditional_coverage": 0.9999999766374874,
+              "standard_deviation_across_datasets": 0.011306462666224633,
+              "skewness_across_datasets": -3.124865828707186,
+              "coverage_quantiles": {
+                "0.05": 0.978879915320986,
+                "0.25": 0.9998488754409766,
+                "0.5": 0.9999999766374874,
+                "0.75": 0.9999999999051259,
+                "0.95": 1.0
+              },
+              "fraction_below_nominal": 0.0,
+              "fraction_within_2_5_percentage_points": 0.1,
+              "fraction_above_nominal": 1.0,
+              "mean_conditional_coverage_mcse": 0.0035754174304929963
+            }
+          },
+          "pcd_fixed": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.793181898120793,
+              "mean_monte_carlo_se": 0.05518947526338489,
+              "median_conditional_coverage": 0.8181650930545082,
+              "standard_deviation_across_datasets": 0.17452444470181744,
+              "skewness_across_datasets": -0.2716085420079785,
+              "coverage_quantiles": {
+                "0.05": 0.5526977066369421,
+                "0.25": 0.6426869880420901,
+                "0.5": 0.8181650930545082,
+                "0.75": 0.9436139537638321,
+                "0.95": 0.9999539013888248
+              },
+              "fraction_below_nominal": 0.7,
+              "fraction_within_2_5_percentage_points": 0.1,
+              "fraction_above_nominal": 0.3,
+              "mean_conditional_coverage_mcse": 0.05518947526338489
+            }
+          },
+          "hts_dl_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9999999998952263,
+              "mean_monte_carlo_se": 5.481032979241138e-11,
+              "median_conditional_coverage": 0.9999999999642049,
+              "standard_deviation_across_datasets": 1.7332548144900388e-10,
+              "skewness_across_datasets": -2.3477842027162246,
+              "coverage_quantiles": {
+                "0.05": 0.9999999996082278,
+                "0.25": 0.9999999998629596,
+                "0.5": 0.9999999999642049,
+                "0.75": 1.0,
+                "0.95": 1.0
+              },
+              "fraction_below_nominal": 0.0,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 1.0,
+              "mean_conditional_coverage_mcse": 5.481032979241138e-11
+            }
+          },
+          "hts_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9999999975391634,
+              "mean_monte_carlo_se": 2.3450295673839727e-09,
+              "median_conditional_coverage": 0.9999999999373234,
+              "standard_deviation_across_datasets": 7.415634613372657e-09,
+              "skewness_across_datasets": -3.159212608875361,
+              "coverage_quantiles": {
+                "0.05": 0.9999999867908574,
+                "0.25": 0.9999999998181186,
+                "0.5": 0.9999999999373234,
+                "0.75": 0.9999999999959112,
+                "0.95": 1.0
+              },
+              "fraction_below_nominal": 0.0,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 1.0,
+              "mean_conditional_coverage_mcse": 2.3450295673839727e-09
+            }
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9998985282165608,
+              "mean_monte_carlo_se": 9.144310419749755e-05,
+              "median_conditional_coverage": 0.9999994799435596,
+              "standard_deviation_across_datasets": 0.00028916848558019586,
+              "skewness_across_datasets": -3.1346669228000628,
+              "coverage_quantiles": {
+                "0.05": 0.9994647295665726,
+                "0.25": 0.9999794635301076,
+                "0.5": 0.9999994799435596,
+                "0.75": 0.9999999999880695,
+                "0.95": 1.0
+              },
+              "fraction_below_nominal": 0.0,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 1.0,
+              "mean_conditional_coverage_mcse": 9.144310419749755e-05
+            }
+          },
+          "hts_dl_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9735670708611105,
+              "mean_monte_carlo_se": 0.0073890438685757865,
+              "median_conditional_coverage": 0.9679568449936578,
+              "standard_deviation_across_datasets": 0.02336620835560135,
+              "skewness_across_datasets": 0.10954964260710852,
+              "coverage_quantiles": {
+                "0.05": 0.9455394400873736,
+                "0.25": 0.9540237918574446,
+                "0.5": 0.9679568449936578,
+                "0.75": 0.9989408399724566,
+                "0.95": 0.9999999999942136
+              },
+              "fraction_below_nominal": 0.2,
+              "fraction_within_2_5_percentage_points": 0.6,
+              "fraction_above_nominal": 0.8,
+              "mean_conditional_coverage_mcse": 0.0073890438685757865
+            }
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.8854052518465018,
+              "mean_monte_carlo_se": 0.030380155863866172,
+              "median_conditional_coverage": 0.8823456316574343,
+              "standard_deviation_across_datasets": 0.0960704882007374,
+              "skewness_across_datasets": -0.49333936962736263,
+              "coverage_quantiles": {
+                "0.05": 0.7487713179729776,
+                "0.25": 0.8338814904842892,
+                "0.5": 0.8823456316574343,
+                "0.75": 0.969715253198246,
+                "0.95": 0.9999987860859358
+              },
+              "fraction_below_nominal": 0.7,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.3,
+              "mean_conditional_coverage_mcse": 0.030380155863866172
+            }
+          },
+          "hts_dl_z": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.7369426459754068,
+              "mean_monte_carlo_se": 0.04973270994700453,
+              "median_conditional_coverage": 0.6641313950599674,
+              "standard_deviation_across_datasets": 0.15726863764504617,
+              "skewness_across_datasets": 0.9661288635618978,
+              "coverage_quantiles": {
+                "0.05": 0.5972312525528951,
+                "0.25": 0.6129458089458603,
+                "0.5": 0.6641313950599674,
+                "0.75": 0.8056483744227849,
+                "0.95": 0.9990202442109946
+              },
+              "fraction_below_nominal": 0.8,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.2,
+              "mean_conditional_coverage_mcse": 0.04973270994700453
+            }
+          },
+          "wang_lee_ensemble": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.14392929176049069,
+              "mean_monte_carlo_se": 0.09005755399427842,
+              "median_conditional_coverage": 0.0,
+              "standard_deviation_across_datasets": 0.28478699112551425,
+              "skewness_across_datasets": 2.1244611993235476,
+              "coverage_quantiles": {
+                "0.05": 0.0,
+                "0.25": 0.0,
+                "0.5": 0.0,
+                "0.75": 0.10976016597926072,
+                "0.95": 0.6664501209261725
+              },
+              "fraction_below_nominal": 1.0,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.0,
+              "mean_conditional_coverage_mcse": 0.09005755399427842
+            }
+          }
+        },
+        "interval_width_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 5.539870436656628,
+              "median_width": 4.317210919528095,
+              "mean_width_outer_mcse": 0.9028020857200373
+            }
+          },
+          "pcd_full": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 5.981097503268013,
+              "median_width": 5.332859151676774,
+              "mean_width_outer_mcse": 0.882747085132427
+            }
+          },
+          "pcd_fixed": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 2.097739267187534,
+              "median_width": 1.3614677757523308,
+              "mean_width_outer_mcse": 0.4247876222657407
+            }
+          },
+          "hts_dl_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 10.52551074462509,
+              "median_width": 6.427873768215665,
+              "mean_width_outer_mcse": 2.357258041746202
+            }
+          },
+          "hts_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 9.107857632440108,
+              "median_width": 6.318804691937034,
+              "mean_width_outer_mcse": 2.348930139388097
+            }
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 8.28669227183959,
+              "median_width": 4.971011388769965,
+              "mean_width_outer_mcse": 2.563964611422398
+            }
+          },
+          "hts_dl_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 3.5642127982114227,
+              "median_width": 2.1766459135164564,
+              "mean_width_outer_mcse": 0.7982291296761079
+            }
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 2.8060903994813584,
+              "median_width": 1.6833142677619053,
+              "mean_width_outer_mcse": 0.8682253720428266
+            }
+          },
+          "hts_dl_z": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 1.6235864608431658,
+              "median_width": 0.9915156684831854,
+              "mean_width_outer_mcse": 0.36361297177404855
+            }
+          },
+          "wang_lee_ensemble": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 0.2501534587387426,
+              "median_width": 0.0,
+              "mean_width_outer_mcse": 0.17555167184480477
+            }
+          }
+        },
+        "crps_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3492135810575663,
+            "standard_deviation_across_datasets": 0.05456596248913535,
+            "outer_monte_carlo_se": 0.01725527241849785,
+            "quantiles": {
+              "0.05": 0.2869204186393714,
+              "0.25": 0.32165433498987267,
+              "0.5": 0.34014018110910704,
+              "0.75": 0.36491983059355204,
+              "0.95": 0.43772685711985293
+            },
+            "mean_target_mcse": 0.02380875897851038
+          },
+          "pcd_full": {
+            "outer_datasets": 10,
+            "mean_crps": 0.36091150641163006,
+            "standard_deviation_across_datasets": 0.056481765858208445,
+            "outer_monte_carlo_se": 0.017861102638027364,
+            "quantiles": {
+              "0.05": 0.2863110793387015,
+              "0.25": 0.32540661340805943,
+              "0.5": 0.3570940374734308,
+              "0.75": 0.4028817089893765,
+              "0.95": 0.43540040832206456
+            },
+            "mean_target_mcse": 0.02438654815858746
+          },
+          "pcd_fixed": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3482640558036159,
+            "standard_deviation_across_datasets": 0.037605294241832295,
+            "outer_monte_carlo_se": 0.011891838188500484,
+            "quantiles": {
+              "0.05": 0.29417072170196706,
+              "0.25": 0.3306047774217224,
+              "0.5": 0.3503600590649627,
+              "0.75": 0.36490656419280565,
+              "0.95": 0.4000241832683019
+            },
+            "mean_target_mcse": 0.029505844567397948
+          },
+          "hts_dl_t_k_minus_2": {
+            "outer_datasets": 10,
+            "mean_crps": 0.37147686746245406,
+            "standard_deviation_across_datasets": 0.08095926024348188,
+            "outer_monte_carlo_se": 0.025601566005172077,
+            "quantiles": {
+              "0.05": 0.2950104875667263,
+              "0.25": 0.3263023698276595,
+              "0.5": 0.34157907538893606,
+              "0.75": 0.3962881274535682,
+              "0.95": 0.5087579236477614
+            },
+            "mean_target_mcse": 0.023812212537710938
+          },
+          "hts_reml_t_k_minus_2": {
+            "outer_datasets": 10,
+            "mean_crps": 0.35618137960676466,
+            "standard_deviation_across_datasets": 0.08710137351635286,
+            "outer_monte_carlo_se": 0.027543872764074436,
+            "quantiles": {
+              "0.05": 0.2892226387064687,
+              "0.25": 0.3026649575400828,
+              "0.5": 0.3309258505490912,
+              "0.75": 0.3653035346810624,
+              "0.95": 0.5034043216752642
+            },
+            "mean_target_mcse": 0.024402819319758618
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "outer_datasets": 10,
+            "mean_crps": 0.36389877782258795,
+            "standard_deviation_across_datasets": 0.10026934384549292,
+            "outer_monte_carlo_se": 0.031707950604234404,
+            "quantiles": {
+              "0.05": 0.28813839245151074,
+              "0.25": 0.3070244872393534,
+              "0.5": 0.33191741130448704,
+              "0.75": 0.3703584383885059,
+              "0.95": 0.5355551255440106
+            },
+            "mean_target_mcse": 0.026044666962654874
+          },
+          "hts_dl_t_k_minus_1": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3365489576534558,
+            "standard_deviation_across_datasets": 0.05228710445577822,
+            "outer_monte_carlo_se": 0.016534634233539798,
+            "quantiles": {
+              "0.05": 0.27739497928963086,
+              "0.25": 0.30673118163748453,
+              "0.5": 0.3235646928556384,
+              "0.75": 0.3685163462927914,
+              "0.95": 0.4181672042751975
+            },
+            "mean_target_mcse": 0.02643244037248043
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "outer_datasets": 10,
+            "mean_crps": 0.34587852362358984,
+            "standard_deviation_across_datasets": 0.05989276064319793,
+            "outer_monte_carlo_se": 0.018939753898779672,
+            "quantiles": {
+              "0.05": 0.2758584786669975,
+              "0.25": 0.30330878722492816,
+              "0.5": 0.3331797992819405,
+              "0.75": 0.38207064171852306,
+              "0.95": 0.43774388867618624
+            },
+            "mean_target_mcse": 0.02941601611726135
+          },
+          "hts_dl_z": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3376422318594443,
+            "standard_deviation_across_datasets": 0.04514712227918712,
+            "outer_monte_carlo_se": 0.014276773620436355,
+            "quantiles": {
+              "0.05": 0.27545329789871714,
+              "0.25": 0.31105995448106616,
+              "0.5": 0.34111646022852693,
+              "0.75": 0.3462211734078691,
+              "0.95": 0.40539000435611355
+            },
+            "mean_target_mcse": 0.03031642056957985
+          },
+          "wang_lee_ensemble": {
+            "outer_datasets": 10,
+            "mean_crps": 0.42080691716703517,
+            "standard_deviation_across_datasets": 0.08076068640402155,
+            "outer_monte_carlo_se": 0.02553877144353015,
+            "quantiles": {
+              "0.05": 0.3172963224002212,
+              "0.25": 0.38237688585809676,
+              "0.5": 0.4116853786109307,
+              "0.75": 0.44807424445883787,
+              "0.95": 0.5433400366208492
+            },
+            "mean_target_mcse": 0.036709950096705336
+          }
+        },
+        "paired_crps_differences_vs_pcd_full": {
+          "nagashima_parametric_bootstrap": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.011697925354063776,
+            "paired_monte_carlo_se": 0.011363795507458108,
+            "normal_approximation_95_percent_interval": [
+              -0.03397096454868167,
+              0.010575113840554116
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "pcd_full": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.0,
+            "paired_monte_carlo_se": 0.0,
+            "normal_approximation_95_percent_interval": [
+              0.0,
+              0.0
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "pcd_fixed": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.012647450608014144,
+            "paired_monte_carlo_se": 0.012857202404345361,
+            "normal_approximation_95_percent_interval": [
+              -0.03784756732053105,
+              0.012552666104502765
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_dl_t_k_minus_2": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.010565361050824012,
+            "paired_monte_carlo_se": 0.019162671104964123,
+            "normal_approximation_95_percent_interval": [
+              -0.026993474314905667,
+              0.048124196416553695
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_reml_t_k_minus_2": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.004730126804865381,
+            "paired_monte_carlo_se": 0.02377288970240857,
+            "normal_approximation_95_percent_interval": [
+              -0.05132499062158618,
+              0.04186473701185541
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.0029872714109579314,
+            "paired_monte_carlo_se": 0.02663102852579165,
+            "normal_approximation_95_percent_interval": [
+              -0.0492095444995937,
+              0.05518408732150957
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_dl_t_k_minus_1": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.024362548758174195,
+            "paired_monte_carlo_se": 0.016642165267168857,
+            "normal_approximation_95_percent_interval": [
+              -0.05698119268182515,
+              0.008256095165476762
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.015032982788040184,
+            "paired_monte_carlo_se": 0.021559712130438693,
+            "normal_approximation_95_percent_interval": [
+              -0.05729001856370002,
+              0.027224052987619658
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_dl_z": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.023269274552185727,
+            "paired_monte_carlo_se": 0.02256343443960164,
+            "normal_approximation_95_percent_interval": [
+              -0.06749360605380494,
+              0.02095505694943349
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "wang_lee_ensemble": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.05989541075540515,
+            "paired_monte_carlo_se": 0.03406459399522128,
+            "normal_approximation_95_percent_interval": [
+              -0.006871193475228549,
+              0.12666201498603885
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          }
+        },
+        "randomized_rank_pit_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "pit_count": 640,
+            "histogram_counts": [
+              79,
+              98,
+              68,
+              53,
+              65,
+              77,
+              58,
+              58,
+              64,
+              20
+            ],
+            "histogram_frequencies": [
+              0.1234375,
+              0.153125,
+              0.10625,
+              0.0828125,
+              0.1015625,
+              0.1203125,
+              0.090625,
+              0.090625,
+              0.1,
+              0.03125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.43955435782360697,
+            "variance_pit": 0.07548267156053304,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "pcd_full": {
+            "pit_count": 640,
+            "histogram_counts": [
+              80,
+              93,
+              81,
+              79,
+              51,
+              59,
+              59,
+              72,
+              43,
+              23
+            ],
+            "histogram_frequencies": [
+              0.125,
+              0.1453125,
+              0.1265625,
+              0.1234375,
+              0.0796875,
+              0.0921875,
+              0.0921875,
+              0.1125,
+              0.0671875,
+              0.0359375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.42476573398038686,
+            "variance_pit": 0.07332325636913559,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "pcd_fixed": {
+            "pit_count": 640,
+            "histogram_counts": [
+              183,
+              50,
+              52,
+              47,
+              44,
+              55,
+              49,
+              53,
+              58,
+              49
+            ],
+            "histogram_frequencies": [
+              0.2859375,
+              0.078125,
+              0.08125,
+              0.0734375,
+              0.06875,
+              0.0859375,
+              0.0765625,
+              0.0828125,
+              0.090625,
+              0.0765625
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.4097622157281049,
+            "variance_pit": 0.10385583555648512,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_dl_t_k_minus_2": {
+            "pit_count": 640,
+            "histogram_counts": [
+              66,
+              102,
+              78,
+              62,
+              57,
+              67,
+              54,
+              60,
+              63,
+              31
+            ],
+            "histogram_frequencies": [
+              0.103125,
+              0.159375,
+              0.121875,
+              0.096875,
+              0.0890625,
+              0.1046875,
+              0.084375,
+              0.09375,
+              0.0984375,
+              0.0484375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.44530834103457223,
+            "variance_pit": 0.07685232807942735,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_reml_t_k_minus_2": {
+            "pit_count": 640,
+            "histogram_counts": [
+              68,
+              94,
+              77,
+              62,
+              58,
+              55,
+              57,
+              60,
+              70,
+              39
+            ],
+            "histogram_frequencies": [
+              0.10625,
+              0.146875,
+              0.1203125,
+              0.096875,
+              0.090625,
+              0.0859375,
+              0.0890625,
+              0.09375,
+              0.109375,
+              0.0609375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.4570493005889792,
+            "variance_pit": 0.08189957323705088,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "pit_count": 640,
+            "histogram_counts": [
+              88,
+              96,
+              71,
+              54,
+              62,
+              48,
+              40,
+              48,
+              69,
+              64
+            ],
+            "histogram_frequencies": [
+              0.1375,
+              0.15,
+              0.1109375,
+              0.084375,
+              0.096875,
+              0.075,
+              0.0625,
+              0.075,
+              0.1078125,
+              0.1
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.4535515004099551,
+            "variance_pit": 0.0923407385185124,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_dl_t_k_minus_1": {
+            "pit_count": 640,
+            "histogram_counts": [
+              100,
+              85,
+              65,
+              50,
+              63,
+              57,
+              55,
+              57,
+              47,
+              61
+            ],
+            "histogram_frequencies": [
+              0.15625,
+              0.1328125,
+              0.1015625,
+              0.078125,
+              0.0984375,
+              0.0890625,
+              0.0859375,
+              0.0890625,
+              0.0734375,
+              0.0953125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.4468502978493425,
+            "variance_pit": 0.09125067981319548,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "pit_count": 640,
+            "histogram_counts": [
+              152,
+              71,
+              47,
+              43,
+              51,
+              39,
+              55,
+              38,
+              49,
+              95
+            ],
+            "histogram_frequencies": [
+              0.2375,
+              0.1109375,
+              0.0734375,
+              0.0671875,
+              0.0796875,
+              0.0609375,
+              0.0859375,
+              0.059375,
+              0.0765625,
+              0.1484375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.4431515362405952,
+            "variance_pit": 0.11249498726514096,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_dl_z": {
+            "pit_count": 640,
+            "histogram_counts": [
+              169,
+              50,
+              34,
+              52,
+              58,
+              52,
+              41,
+              44,
+              48,
+              92
+            ],
+            "histogram_frequencies": [
+              0.2640625,
+              0.078125,
+              0.053125,
+              0.08125,
+              0.090625,
+              0.08125,
+              0.0640625,
+              0.06875,
+              0.075,
+              0.14375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.44266492090405374,
+            "variance_pit": 0.11650772902270695,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "wang_lee_ensemble": {
+            "pit_count": 640,
+            "histogram_counts": [
+              312,
+              3,
+              10,
+              8,
+              17,
+              12,
+              24,
+              15,
+              4,
+              235
+            ],
+            "histogram_frequencies": [
+              0.4875,
+              0.0046875,
+              0.015625,
+              0.0125,
+              0.0265625,
+              0.01875,
+              0.0375,
+              0.0234375,
+              0.00625,
+              0.3671875
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.44855137347592533,
+            "variance_pit": 0.19654927614700152,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          }
+        }
+      },
+      "k5_mixed_50_100_500_tau2_0.2_normal": {
+        "scenario": {
+          "study_count": 5,
+          "sample_size_design": "mixed_50_100_500",
+          "true_tau_squared": 0.2,
+          "random_effect_distribution": "normal",
+          "scenario_seed": 3754327062,
+          "sample_variances_generated_and_then_conditioned_on": true,
+          "generating_distribution_matches_analysis_model": true,
+          "misspecification_stress_test": false
+        },
+        "completed_replications": 10,
+        "valid_replications": 10,
+        "failures": 0,
+        "failure_types": {},
+        "status": "complete",
+        "actual_total_sample_size_range": [
+          50,
+          500
+        ],
+        "mean_observed_se": 0.6593416781777368,
+        "mean_theoretical_se": 0.6673216317083605,
+        "mean_observed_to_theoretical_se_ratio": 0.9925411167348106,
+        "conditional_coverage_distribution_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.98581774167149,
+              "mean_monte_carlo_se": 0.012671630995668565,
+              "median_conditional_coverage": 0.9999999683299332,
+              "standard_deviation_across_datasets": 0.0400712156154999,
+              "skewness_across_datasets": -3.092428380449937,
+              "coverage_quantiles": {
+                "0.05": 0.9234382336980982,
+                "0.25": 0.9999865774857759,
+                "0.5": 0.9999999683299332,
+                "0.75": 0.9999999974406093,
+                "0.95": 0.9999999997059342
+              },
+              "fraction_below_nominal": 0.1,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.9,
+              "mean_conditional_coverage_mcse": 0.012671630995668565
+            }
+          },
+          "pcd_full": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9682517445545319,
+              "mean_monte_carlo_se": 0.02166055262870268,
+              "median_conditional_coverage": 0.9999999618282295,
+              "standard_deviation_across_datasets": 0.06849668168464795,
+              "skewness_across_datasets": -1.9743252213549074,
+              "coverage_quantiles": {
+                "0.05": 0.8381744002669773,
+                "0.25": 0.9999895941961217,
+                "0.5": 0.9999999618282295,
+                "0.75": 0.9999999990128883,
+                "0.95": 0.9999999999895584
+              },
+              "fraction_below_nominal": 0.2,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.8,
+              "mean_conditional_coverage_mcse": 0.02166055262870268
+            }
+          },
+          "pcd_fixed": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9235398385281316,
+              "mean_monte_carlo_se": 0.04320582147975317,
+              "median_conditional_coverage": 0.9984392486963249,
+              "standard_deviation_across_datasets": 0.13662880405464659,
+              "skewness_across_datasets": -1.8165859749471287,
+              "coverage_quantiles": {
+                "0.05": 0.6666425145095422,
+                "0.25": 0.9431912889307529,
+                "0.5": 0.9984392486963249,
+                "0.75": 0.9998591835180174,
+                "0.95": 0.9999711254331505
+              },
+              "fraction_below_nominal": 0.3,
+              "fraction_within_2_5_percentage_points": 0.2,
+              "fraction_above_nominal": 0.7,
+              "mean_conditional_coverage_mcse": 0.04320582147975317
+            }
+          },
+          "hts_dl_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9765160462360768,
+              "mean_monte_carlo_se": 0.014670578254513069,
+              "median_conditional_coverage": 0.9999998862720626,
+              "standard_deviation_across_datasets": 0.0463924418759987,
+              "skewness_across_datasets": -1.833581264363272,
+              "coverage_quantiles": {
+                "0.05": 0.8882964763085325,
+                "0.25": 0.9901145346113285,
+                "0.5": 0.9999998862720626,
+                "0.75": 0.9999999868834863,
+                "0.95": 0.9999999998051802
+              },
+              "fraction_below_nominal": 0.2,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.8,
+              "mean_conditional_coverage_mcse": 0.014670578254513069
+            }
+          },
+          "hts_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9595894692141576,
+              "mean_monte_carlo_se": 0.021521824164866456,
+              "median_conditional_coverage": 0.9999999541596412,
+              "standard_deviation_across_datasets": 0.06805798376262918,
+              "skewness_across_datasets": -1.3973968541600583,
+              "coverage_quantiles": {
+                "0.05": 0.8438364845706038,
+                "0.25": 0.9272663278051657,
+                "0.5": 0.9999999541596412,
+                "0.75": 0.9999999933203795,
+                "0.95": 0.9999999999974722
+              },
+              "fraction_below_nominal": 0.3,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.7,
+              "mean_conditional_coverage_mcse": 0.021521824164866456
+            }
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9317667472986241,
+              "mean_monte_carlo_se": 0.037411041976958256,
+              "median_conditional_coverage": 0.9999999146636492,
+              "standard_deviation_across_datasets": 0.11830410228735659,
+              "skewness_across_datasets": -1.556512387328498,
+              "coverage_quantiles": {
+                "0.05": 0.7230282337797156,
+                "0.25": 0.8960162934247795,
+                "0.5": 0.9999999146636492,
+                "0.75": 0.9999999947065661,
+                "0.95": 0.9999999999977961
+              },
+              "fraction_below_nominal": 0.3,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.7,
+              "mean_conditional_coverage_mcse": 0.037411041976958256
+            }
+          },
+          "hts_dl_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9635537485945296,
+              "mean_monte_carlo_se": 0.021534842512320303,
+              "median_conditional_coverage": 0.9999955629914712,
+              "standard_deviation_across_datasets": 0.0680991513919548,
+              "skewness_across_datasets": -1.7552811440057796,
+              "coverage_quantiles": {
+                "0.05": 0.834812058408474,
+                "0.25": 0.9753147864893399,
+                "0.5": 0.9999955629914712,
+                "0.75": 0.9999992848846974,
+                "0.95": 0.9999999731428975
+              },
+              "fraction_below_nominal": 0.2,
+              "fraction_within_2_5_percentage_points": 0.1,
+              "fraction_above_nominal": 0.8,
+              "mean_conditional_coverage_mcse": 0.021534842512320303
+            }
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9123298386851865,
+              "mean_monte_carlo_se": 0.04658325260602484,
+              "median_conditional_coverage": 0.9999971045963639,
+              "standard_deviation_across_datasets": 0.1473091790540128,
+              "skewness_across_datasets": -1.3954342005788754,
+              "coverage_quantiles": {
+                "0.05": 0.6579163712219183,
+                "0.25": 0.8497295144014763,
+                "0.5": 0.9999971045963639,
+                "0.75": 0.9999996004151022,
+                "0.95": 0.9999999991143751
+              },
+              "fraction_below_nominal": 0.3,
+              "fraction_within_2_5_percentage_points": 0.0,
+              "fraction_above_nominal": 0.7,
+              "mean_conditional_coverage_mcse": 0.04658325260602484
+            }
+          },
+          "hts_dl_z": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.9144099135703534,
+              "mean_monte_carlo_se": 0.04232839473667433,
+              "median_conditional_coverage": 0.9984417014735754,
+              "standard_deviation_across_datasets": 0.13385413706657406,
+              "skewness_across_datasets": -1.4169945843068135,
+              "coverage_quantiles": {
+                "0.05": 0.6728541919585228,
+                "0.25": 0.8837288317508133,
+                "0.5": 0.9984417014735754,
+                "0.75": 0.9995287417416964,
+                "0.95": 0.9999165298234243
+              },
+              "fraction_below_nominal": 0.4,
+              "fraction_within_2_5_percentage_points": 0.1,
+              "fraction_above_nominal": 0.6,
+              "mean_conditional_coverage_mcse": 0.04232839473667433
+            }
+          },
+          "wang_lee_ensemble": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_conditional_coverage": 0.6251766629460395,
+              "mean_monte_carlo_se": 0.1397198575250938,
+              "median_conditional_coverage": 0.8854709690268321,
+              "standard_deviation_across_datasets": 0.44183298413351296,
+              "skewness_across_datasets": -0.8792762105249637,
+              "coverage_quantiles": {
+                "0.05": 0.0,
+                "0.25": 0.1613328479096469,
+                "0.5": 0.8854709690268321,
+                "0.75": 0.9337265485365103,
+                "0.95": 0.9865543314084648
+              },
+              "fraction_below_nominal": 0.8,
+              "fraction_within_2_5_percentage_points": 0.2,
+              "fraction_above_nominal": 0.2,
+              "mean_conditional_coverage_mcse": 0.1397198575250938
+            }
+          }
+        },
+        "interval_width_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 4.495590398156271,
+              "median_width": 5.102380513387837,
+              "mean_width_outer_mcse": 0.47506582604688713
+            }
+          },
+          "pcd_full": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 4.581775756949955,
+              "median_width": 5.122066844680116,
+              "mean_width_outer_mcse": 0.5561160895516076
+            }
+          },
+          "pcd_fixed": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 2.7443076994272437,
+              "median_width": 2.9966821766071288,
+              "mean_width_outer_mcse": 0.36414254060522466
+            }
+          },
+          "hts_dl_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 4.1315375963135095,
+              "median_width": 5.13495954979261,
+              "mean_width_outer_mcse": 0.5491330235809619
+            }
+          },
+          "hts_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 4.193970445059683,
+              "median_width": 5.06227350573223,
+              "mean_width_outer_mcse": 0.6433500917321677
+            }
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 4.119571230250506,
+              "median_width": 5.018927369971571,
+              "mean_width_outer_mcse": 0.6835449096154169
+            }
+          },
+          "hts_dl_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 3.604455892053987,
+              "median_width": 4.4798660966376875,
+              "mean_width_outer_mcse": 0.47907727237770575
+            }
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 3.5940161374452537,
+              "median_width": 4.378636744496008,
+              "mean_width_outer_mcse": 0.5963415361741369
+            }
+          },
+          "hts_dl_z": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 2.5444780878481392,
+              "median_width": 3.1624526588096864,
+              "mean_width_outer_mcse": 0.3381929640582959
+            }
+          },
+          "wang_lee_ensemble": {
+            "95": {
+              "outer_datasets": 10,
+              "mean_width": 1.2179261937853336,
+              "median_width": 1.5419033619657685,
+              "mean_width_outer_mcse": 0.287843713046669
+            }
+          }
+        },
+        "crps_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "outer_datasets": 10,
+            "mean_crps": 0.32657713061938115,
+            "standard_deviation_across_datasets": 0.03416010315932684,
+            "outer_monte_carlo_se": 0.010802373108978653,
+            "quantiles": {
+              "0.05": 0.26769499880644115,
+              "0.25": 0.3160817905864749,
+              "0.5": 0.3379482660130268,
+              "0.75": 0.3481285164531689,
+              "0.95": 0.359821946356251
+            },
+            "mean_target_mcse": 0.01925565775894794
+          },
+          "pcd_full": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3241880773789564,
+            "standard_deviation_across_datasets": 0.027673532735258046,
+            "outer_monte_carlo_se": 0.008751139434664486,
+            "quantiles": {
+              "0.05": 0.2817776129973133,
+              "0.25": 0.32123539722946887,
+              "0.5": 0.3241234701644906,
+              "0.75": 0.34233146795252534,
+              "0.95": 0.35038511126829464
+            },
+            "mean_target_mcse": 0.01848640037100477
+          },
+          "pcd_fixed": {
+            "outer_datasets": 10,
+            "mean_crps": 0.31201827926525205,
+            "standard_deviation_across_datasets": 0.02213421849916568,
+            "outer_monte_carlo_se": 0.00699945446851973,
+            "quantiles": {
+              "0.05": 0.27865474058024625,
+              "0.25": 0.3059087920603195,
+              "0.5": 0.3123409364314802,
+              "0.75": 0.3247445707205449,
+              "0.95": 0.3378028048559613
+            },
+            "mean_target_mcse": 0.020249345999023352
+          },
+          "hts_dl_t_k_minus_2": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3201753342304351,
+            "standard_deviation_across_datasets": 0.03363333723592774,
+            "outer_monte_carlo_se": 0.01063579509780836,
+            "quantiles": {
+              "0.05": 0.2603915487477702,
+              "0.25": 0.3187126323955644,
+              "0.5": 0.3296704941691053,
+              "0.75": 0.34075991333889244,
+              "0.95": 0.35329194895307625
+            },
+            "mean_target_mcse": 0.019515092482424744
+          },
+          "hts_reml_t_k_minus_2": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3295014002785857,
+            "standard_deviation_across_datasets": 0.03610464512102927,
+            "outer_monte_carlo_se": 0.011417291269453811,
+            "quantiles": {
+              "0.05": 0.26471875213959517,
+              "0.25": 0.3297448440002718,
+              "0.5": 0.3378019421867551,
+              "0.75": 0.3507807052202244,
+              "0.95": 0.3639986995093957
+            },
+            "mean_target_mcse": 0.020039303761009996
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "outer_datasets": 10,
+            "mean_crps": 0.32694108263927263,
+            "standard_deviation_across_datasets": 0.027056072969593812,
+            "outer_monte_carlo_se": 0.008555881512363205,
+            "quantiles": {
+              "0.05": 0.27899096367700943,
+              "0.25": 0.3187338508667926,
+              "0.5": 0.3395921448237833,
+              "0.75": 0.34346813144004795,
+              "0.95": 0.3489742698270917
+            },
+            "mean_target_mcse": 0.020386922704743633
+          },
+          "hts_dl_t_k_minus_1": {
+            "outer_datasets": 10,
+            "mean_crps": 0.31051160695261737,
+            "standard_deviation_across_datasets": 0.029059657041048337,
+            "outer_monte_carlo_se": 0.00918947042730619,
+            "quantiles": {
+              "0.05": 0.263161978114764,
+              "0.25": 0.29965967420937356,
+              "0.5": 0.31471678591952595,
+              "0.75": 0.3305308866169787,
+              "0.95": 0.3422724637492129
+            },
+            "mean_target_mcse": 0.01959991763595866
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "outer_datasets": 10,
+            "mean_crps": 0.32354682025753856,
+            "standard_deviation_across_datasets": 0.025616664600929234,
+            "outer_monte_carlo_se": 0.008100700619554464,
+            "quantiles": {
+              "0.05": 0.28154622919078004,
+              "0.25": 0.3117424173536902,
+              "0.5": 0.3290757405512663,
+              "0.75": 0.3409730123643603,
+              "0.95": 0.3506859673524917
+            },
+            "mean_target_mcse": 0.02046916139644323
+          },
+          "hts_dl_z": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3037811210539059,
+            "standard_deviation_across_datasets": 0.023577339278070594,
+            "outer_monte_carlo_se": 0.00745580932852531,
+            "quantiles": {
+              "0.05": 0.27283400305968053,
+              "0.25": 0.28485727539498795,
+              "0.5": 0.3059269849380952,
+              "0.75": 0.32084203643463094,
+              "0.95": 0.3347258608783221
+            },
+            "mean_target_mcse": 0.02152669514566105
+          },
+          "wang_lee_ensemble": {
+            "outer_datasets": 10,
+            "mean_crps": 0.3396290121691589,
+            "standard_deviation_across_datasets": 0.05697547505975955,
+            "outer_monte_carlo_se": 0.018017227195895828,
+            "quantiles": {
+              "0.05": 0.28075312235206146,
+              "0.25": 0.313963895358197,
+              "0.5": 0.31989780255843053,
+              "0.75": 0.3602357118852378,
+              "0.95": 0.43061473421301155
+            },
+            "mean_target_mcse": 0.024189152843601673
+          }
+        },
+        "paired_crps_differences_vs_pcd_full": {
+          "nagashima_parametric_bootstrap": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.0023890532404248323,
+            "paired_monte_carlo_se": 0.006536256195524042,
+            "normal_approximation_95_percent_interval": [
+              -0.010422008902802291,
+              0.015200115383651954
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "pcd_full": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.0,
+            "paired_monte_carlo_se": 0.0,
+            "normal_approximation_95_percent_interval": [
+              0.0,
+              0.0
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "pcd_fixed": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.01216979811370431,
+            "paired_monte_carlo_se": 0.004496725950313658,
+            "normal_approximation_95_percent_interval": [
+              -0.020983380976319077,
+              -0.0033562152510895425
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_dl_t_k_minus_2": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.004012743148521214,
+            "paired_monte_carlo_se": 0.005432124498979771,
+            "normal_approximation_95_percent_interval": [
+              -0.014659707166521563,
+              0.006634220869479136
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_reml_t_k_minus_2": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.005313322899629308,
+            "paired_monte_carlo_se": 0.00747751189322373,
+            "normal_approximation_95_percent_interval": [
+              -0.009342600411089204,
+              0.01996924621034782
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.002753005260316288,
+            "paired_monte_carlo_se": 0.00545944797639741,
+            "normal_approximation_95_percent_interval": [
+              -0.007947512773422635,
+              0.013453523294055213
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_dl_t_k_minus_1": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.01367647042633901,
+            "paired_monte_carlo_se": 0.006061064496112225,
+            "normal_approximation_95_percent_interval": [
+              -0.025556156838718973,
+              -0.0017967840139590501
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.0006412571214178487,
+            "paired_monte_carlo_se": 0.0053136878926775405,
+            "normal_approximation_95_percent_interval": [
+              -0.011056085391065828,
+              0.00977357114823013
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "hts_dl_z": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": -0.020406956325050452,
+            "paired_monte_carlo_se": 0.006695147874883547,
+            "normal_approximation_95_percent_interval": [
+              -0.0335294461598222,
+              -0.007284466490278701
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          },
+          "wang_lee_ensemble": {
+            "paired_datasets": 10,
+            "baseline_method": "pcd_full",
+            "mean_crps_difference_vs_baseline": 0.015440934790202554,
+            "paired_monte_carlo_se": 0.02110597055841298,
+            "normal_approximation_95_percent_interval": [
+              -0.025926767504286886,
+              0.05680863708469199
+            ],
+            "direction": "lower_crps_is_better; negative_difference_favors_candidate",
+            "multiplicity_adjustment": "none; descriptive paired comparisons only"
+          }
+        },
+        "randomized_rank_pit_by_method": {
+          "nagashima_parametric_bootstrap": {
+            "pit_count": 640,
+            "histogram_counts": [
+              22,
+              32,
+              50,
+              69,
+              80,
+              78,
+              92,
+              93,
+              74,
+              50
+            ],
+            "histogram_frequencies": [
+              0.034375,
+              0.05,
+              0.078125,
+              0.1078125,
+              0.125,
+              0.121875,
+              0.14375,
+              0.1453125,
+              0.115625,
+              0.078125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5645522898968961,
+            "variance_pit": 0.060015582798252864,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "pcd_full": {
+            "pit_count": 640,
+            "histogram_counts": [
+              15,
+              35,
+              57,
+              65,
+              86,
+              80,
+              102,
+              84,
+              58,
+              58
+            ],
+            "histogram_frequencies": [
+              0.0234375,
+              0.0546875,
+              0.0890625,
+              0.1015625,
+              0.134375,
+              0.125,
+              0.159375,
+              0.13125,
+              0.090625,
+              0.090625
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5633399384242306,
+            "variance_pit": 0.05721919922766988,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "pcd_fixed": {
+            "pit_count": 640,
+            "histogram_counts": [
+              26,
+              32,
+              54,
+              63,
+              74,
+              78,
+              85,
+              86,
+              56,
+              86
+            ],
+            "histogram_frequencies": [
+              0.040625,
+              0.05,
+              0.084375,
+              0.0984375,
+              0.115625,
+              0.121875,
+              0.1328125,
+              0.134375,
+              0.0875,
+              0.134375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5740138880698356,
+            "variance_pit": 0.06669365583426767,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_dl_t_k_minus_2": {
+            "pit_count": 640,
+            "histogram_counts": [
+              23,
+              37,
+              42,
+              64,
+              86,
+              97,
+              85,
+              80,
+              76,
+              50
+            ],
+            "histogram_frequencies": [
+              0.0359375,
+              0.0578125,
+              0.065625,
+              0.1,
+              0.134375,
+              0.1515625,
+              0.1328125,
+              0.125,
+              0.11875,
+              0.078125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5614351212285014,
+            "variance_pit": 0.05982357479829231,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_reml_t_k_minus_2": {
+            "pit_count": 640,
+            "histogram_counts": [
+              28,
+              45,
+              44,
+              61,
+              87,
+              90,
+              77,
+              63,
+              72,
+              73
+            ],
+            "histogram_frequencies": [
+              0.04375,
+              0.0703125,
+              0.06875,
+              0.0953125,
+              0.1359375,
+              0.140625,
+              0.1203125,
+              0.0984375,
+              0.1125,
+              0.1140625
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5586414010919735,
+            "variance_pit": 0.06746996848058934,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_hksj_reml_t_k_minus_2": {
+            "pit_count": 640,
+            "histogram_counts": [
+              32,
+              29,
+              54,
+              67,
+              77,
+              87,
+              66,
+              68,
+              68,
+              92
+            ],
+            "histogram_frequencies": [
+              0.05,
+              0.0453125,
+              0.084375,
+              0.1046875,
+              0.1203125,
+              0.1359375,
+              0.103125,
+              0.10625,
+              0.10625,
+              0.14375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.57037279127752,
+            "variance_pit": 0.07173611693736587,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_dl_t_k_minus_1": {
+            "pit_count": 640,
+            "histogram_counts": [
+              28,
+              40,
+              57,
+              56,
+              76,
+              82,
+              92,
+              86,
+              62,
+              61
+            ],
+            "histogram_frequencies": [
+              0.04375,
+              0.0625,
+              0.0890625,
+              0.0875,
+              0.11875,
+              0.128125,
+              0.14375,
+              0.134375,
+              0.096875,
+              0.0953125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5551443608666384,
+            "variance_pit": 0.06421368460622406,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_hksj_reml_t_k_minus_1": {
+            "pit_count": 640,
+            "histogram_counts": [
+              36,
+              28,
+              43,
+              65,
+              74,
+              80,
+              97,
+              67,
+              65,
+              85
+            ],
+            "histogram_frequencies": [
+              0.05625,
+              0.04375,
+              0.0671875,
+              0.1015625,
+              0.115625,
+              0.125,
+              0.1515625,
+              0.1046875,
+              0.1015625,
+              0.1328125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5749366605558985,
+            "variance_pit": 0.06991776513134818,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "hts_dl_z": {
+            "pit_count": 640,
+            "histogram_counts": [
+              27,
+              39,
+              52,
+              71,
+              62,
+              78,
+              92,
+              69,
+              52,
+              98
+            ],
+            "histogram_frequencies": [
+              0.0421875,
+              0.0609375,
+              0.08125,
+              0.1109375,
+              0.096875,
+              0.121875,
+              0.14375,
+              0.1078125,
+              0.08125,
+              0.153125
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5692799214854739,
+            "variance_pit": 0.07207677871856705,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          },
+          "wang_lee_ensemble": {
+            "pit_count": 640,
+            "histogram_counts": [
+              84,
+              25,
+              43,
+              59,
+              54,
+              61,
+              68,
+              51,
+              28,
+              167
+            ],
+            "histogram_frequencies": [
+              0.13125,
+              0.0390625,
+              0.0671875,
+              0.0921875,
+              0.084375,
+              0.0953125,
+              0.10625,
+              0.0796875,
+              0.04375,
+              0.2609375
+            ],
+            "uniform_reference_frequency": 0.1,
+            "mean_pit": 0.5685090581635625,
+            "variance_pit": 0.1074367802351689,
+            "interpretation": "descriptive pooled randomized ensemble-rank PIT; marginal diagnostic only"
+          }
+        }
+      }
+    },
+    "interpretation": "synthetic design-variable benchmark; conditional coverage, interval length, CRPS and randomized rank-PIT are distinct diagnostics; pilot results do not establish nominal coverage or method superiority"
+  },
+  "method_comparison": [
+    "nagashima_parametric_bootstrap",
+    "pcd_full",
+    "pcd_fixed",
+    "hts_dl_t_k_minus_2",
+    "hts_reml_t_k_minus_2",
+    "hts_hksj_reml_t_k_minus_2",
+    "hts_dl_t_k_minus_1",
+    "hts_hksj_reml_t_k_minus_1",
+    "hts_dl_z",
+    "wang_lee_ensemble"
+  ],
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "interpretation": "Functional pilot only; 10 outer meta-analyses per scenario do not establish nominal coverage, method superiority, or stable CRPS/PIT conclusions."
+}

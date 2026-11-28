@@ -1,0 +1,39 @@
+{
+  "baseline_method": "pcd_full",
+  "candidate_methods": ["nagashima_parametric_bootstrap"],
+  "metrics": ["crps"],
+  "confidence_levels": [95],
+  "alpha": 0.05,
+  "predeclared": true,
+  "evaluation_times": [5, 10, 20],
+  "superiority_margin": 0.0,
+  "moment_specs": {
+    "REPLACE_WITH_SCENARIO_ID::crps::na::nagashima_parametric_bootstrap": {
+      "primary": {
+        "moment_order": 2.0,
+        "moment_upper_bounds": [
+          1.0, 1.0, 1.0, 1.0, 1.0,
+          1.0, 1.0, 1.0, 1.0, 1.0,
+          1.0, 1.0, 1.0, 1.0, 1.0,
+          1.0, 1.0, 1.0, 1.0, 1.0
+        ],
+        "bound_source": "REPLACE with documented analytic or external upper bound justification fixed before seeing outcomes",
+        "predeclared": true
+      },
+      "sensitivity": [
+        {
+          "label": "REPLACE_WITH_SECOND_PREDECLARED_BOUND_SCENARIO",
+          "moment_order": 2.0,
+          "moment_upper_bounds": [
+            1.5, 1.5, 1.5, 1.5, 1.5,
+            1.5, 1.5, 1.5, 1.5, 1.5,
+            1.5, 1.5, 1.5, 1.5, 1.5,
+            1.5, 1.5, 1.5, 1.5, 1.5
+          ],
+          "bound_source": "REPLACE with separate documented analytic or external justification fixed before seeing outcomes",
+          "predeclared": true
+        }
+      ]
+    }
+  }
+}

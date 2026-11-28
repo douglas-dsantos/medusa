@@ -1,0 +1,38 @@
+### Descriptive mechanism map
+GET {{baseUrl}}/biological-network/mechanism-maps?scope_type=mechanism&mechanism_codes=AGE-07
+Authorization: Bearer {{token}}
+
+### Cross-domain context between two domains
+GET {{baseUrl}}/biological-network/cross-organ-context?source_domain_code=DOM-001&target_domain_code=DOM-002
+Authorization: Bearer {{token}}
+
+### Create immutable map snapshot (curator/admin)
+POST {{baseUrl}}/biological-network/mechanism-maps/snapshots
+Authorization: Bearer {{curatorToken}}
+Content-Type: application/json
+
+{
+  "scope_type": "combined",
+  "mechanism_codes": ["AGE-07", "AGE-11"],
+  "domain_codes": ["DOM-001", "DOM-002"],
+  "limit": 1000
+}
+
+### Create a non-executable hypothesis candidate
+POST {{baseUrl}}/biological-network/mechanistic-hypothesis-candidates
+Authorization: Bearer {{researcherToken}}
+Content-Type: application/json
+
+{
+  "candidate_id": "CANDIDATE-EXAMPLE-001",
+  "edge_id": "EDGE-EXAMPLE-001",
+  "mechanism_code": "AGE-07",
+  "source_domain_code": "DOM-001",
+  "target_domain_code": "DOM-002",
+  "hypothesis_statement": "Hypothesis: the registered relation may reflect a context-dependent mechanism worth evaluating in future model design.",
+  "limitations": ["Candidate is a hypothesis only and does not establish physiological cross-talk.", "No kinetic law, parameters or initial conditions are defined."]
+}
+
+### Query candidates and verify digests
+GET {{baseUrl}}/biological-network/mechanistic-hypothesis-candidates?mechanism_code=AGE-07
+Authorization: Bearer {{token}}

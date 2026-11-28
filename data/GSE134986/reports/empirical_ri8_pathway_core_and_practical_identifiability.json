@@ -1,0 +1,2012 @@
+{
+  "analysis_mode": "historical-strict",
+  "integration_release": "4.97.0-RI8",
+  "live_ri8_api_diagnostics": {
+    "api_catalog_extensions": {
+      "integrated_models_latest_extension": "4.97.0-RI8",
+      "supports_assay_design_ranking": true,
+      "supports_panel_coherence_diagnostics": true,
+      "supports_practical_identifiability": true,
+      "transcriptomics_latest_extension": "4.97.0-RI8"
+    },
+    "assay_design_ranking_run": {
+      "assay_design_ranking": {
+        "analyzed_parameters": [
+          "stress_to_isr_coupling",
+          "isr_activation_rate",
+          "isr_deactivation_rate",
+          "mtupr_activation_rate",
+          "mtupr_deactivation_rate",
+          "damage_to_import_coupling",
+          "translation_activation_rate",
+          "proteostasis_induction_rate",
+          "damage_rate",
+          "energy_damage_sensitivity",
+          "mitophagy_activation_rate"
+        ],
+        "base_observation_layer": "transcript_proxies_only",
+        "baseline_summary": {
+          "effective_condition_number": 1640.291441,
+          "full_condition_number": 20133.12166,
+          "log10_d_optimality": -32.187565,
+          "nullspace_dimension": 1,
+          "numerical_rank": 10,
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence"
+          ],
+          "observation_count": 36,
+          "unidentifiable_parameters": [
+            "energy_damage_sensitivity"
+          ]
+        },
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Assay prioritization ranks in silico identifiability gains only; empirical calibration remains blocked until measured multi-layer datasets exist.",
+          "status": "blocked"
+        },
+        "effective_inputs": {
+          "environmental_stress": 0.8,
+          "precursor_load": 0.45,
+          "protein_synthesis_load": 0.4
+        },
+        "ranked_assays": [
+          {
+            "added_observables": [
+              "translation_brake",
+              "proteotoxic_burden",
+              "proteostasis_capacity",
+              "damaged_fraction",
+              "energy_capacity",
+              "mitophagy_engagement"
+            ],
+            "added_observation_count": 72,
+            "assay_id": "full_multilayer_panel",
+            "combined_observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "translation_brake",
+              "proteotoxic_burden",
+              "proteostasis_capacity",
+              "damaged_fraction",
+              "energy_capacity",
+              "mitophagy_engagement"
+            ],
+            "condition_number_reduction_factor": 550.1234,
+            "delta_log10_d_optimality": 18.321141,
+            "description": "Complete multi-layer bioenergetic, proteostasis, translation, and mitophagy assay bundle.",
+            "effective_condition_number": 36.597466,
+            "full_condition_number": 36.597466,
+            "linked_medusa_modules": [
+              "bioenergetics",
+              "proteostasis",
+              "mitochondrial_balance"
+            ],
+            "log10_d_optimality": -13.866424,
+            "nullspace_dimension": 0,
+            "numerical_rank": 11,
+            "observation_count": 108,
+            "rank_gain": 1,
+            "rank_position": 1,
+            "remaining_unidentifiable_parameters": [],
+            "resolved_unidentifiable_parameters": [
+              "energy_damage_sensitivity"
+            ]
+          },
+          {
+            "added_observables": [
+              "energy_capacity",
+              "proteotoxic_burden",
+              "proteostasis_capacity"
+            ],
+            "added_observation_count": 36,
+            "assay_id": "bioenergetics_plus_proteostasis",
+            "combined_observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity",
+              "proteotoxic_burden",
+              "proteostasis_capacity"
+            ],
+            "condition_number_reduction_factor": 76.107,
+            "delta_log10_d_optimality": 10.153288,
+            "description": "Combined Seahorse OCR/ATP bioenergetics plus mitochondrial chaperone/burden panel.",
+            "effective_condition_number": 264.536946,
+            "full_condition_number": 264.536946,
+            "linked_medusa_modules": [
+              "bioenergetics.correct_ocr",
+              "proteostasis.summarize"
+            ],
+            "log10_d_optimality": -22.034277,
+            "nullspace_dimension": 0,
+            "numerical_rank": 11,
+            "observation_count": 72,
+            "rank_gain": 1,
+            "rank_position": 2,
+            "remaining_unidentifiable_parameters": [],
+            "resolved_unidentifiable_parameters": [
+              "energy_damage_sensitivity"
+            ]
+          },
+          {
+            "added_observables": [
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "added_observation_count": 24,
+            "assay_id": "mitochondrial_damage_mitophagy",
+            "combined_observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "condition_number_reduction_factor": 33.399,
+            "delta_log10_d_optimality": 7.767393,
+            "description": "Damaged organelle fraction (TMRM/JC-1) and inhibitor-controlled mitophagic flux.",
+            "effective_condition_number": 602.80576,
+            "full_condition_number": 602.80576,
+            "linked_medusa_modules": [
+              "mitochondrial_balance.simulate",
+              "proteostasis.FluxEvidence"
+            ],
+            "log10_d_optimality": -24.420172,
+            "nullspace_dimension": 0,
+            "numerical_rank": 11,
+            "observation_count": 60,
+            "rank_gain": 1,
+            "rank_position": 3,
+            "remaining_unidentifiable_parameters": [],
+            "resolved_unidentifiable_parameters": [
+              "energy_damage_sensitivity"
+            ]
+          },
+          {
+            "added_observables": [
+              "energy_capacity"
+            ],
+            "added_observation_count": 12,
+            "assay_id": "bioenergetics_ocr_atp",
+            "combined_observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity"
+            ],
+            "condition_number_reduction_factor": 25.2494,
+            "delta_log10_d_optimality": 3.351636,
+            "description": "Cellular oxygen consumption rate (OCR) and bioenergetic ATP reserve readouts.",
+            "effective_condition_number": 797.369443,
+            "full_condition_number": 797.369443,
+            "linked_medusa_modules": [
+              "bioenergetics.correct_ocr",
+              "mitochondrial_balance"
+            ],
+            "log10_d_optimality": -28.835929,
+            "nullspace_dimension": 0,
+            "numerical_rank": 11,
+            "observation_count": 48,
+            "rank_gain": 1,
+            "rank_position": 4,
+            "remaining_unidentifiable_parameters": [],
+            "resolved_unidentifiable_parameters": [
+              "energy_damage_sensitivity"
+            ]
+          },
+          {
+            "added_observables": [
+              "proteotoxic_burden",
+              "proteostasis_capacity"
+            ],
+            "added_observation_count": 24,
+            "assay_id": "proteostasis_chaperone_burden",
+            "combined_observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "proteotoxic_burden",
+              "proteostasis_capacity"
+            ],
+            "condition_number_reduction_factor": 1.1169,
+            "delta_log10_d_optimality": 7.346158,
+            "description": "Mitochondrial misfolded protein load and chaperone/protease functional capacity.",
+            "effective_condition_number": 1357.833298,
+            "full_condition_number": 18026.560368,
+            "linked_medusa_modules": [
+              "proteostasis.summarize"
+            ],
+            "log10_d_optimality": -24.841407,
+            "nullspace_dimension": 1,
+            "numerical_rank": 10,
+            "observation_count": 60,
+            "rank_gain": 0,
+            "rank_position": 5,
+            "remaining_unidentifiable_parameters": [
+              "energy_damage_sensitivity",
+              "mitophagy_activation_rate"
+            ],
+            "resolved_unidentifiable_parameters": []
+          },
+          {
+            "added_observables": [
+              "translation_brake"
+            ],
+            "added_observation_count": 12,
+            "assay_id": "translation_eif2a_attenuation",
+            "combined_observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "translation_brake"
+            ],
+            "condition_number_reduction_factor": 0.9181,
+            "delta_log10_d_optimality": 4.134343,
+            "description": "eIF2alpha Ser51 phosphorylation and nascent peptide synthesis rate assay.",
+            "effective_condition_number": 1835.642548,
+            "full_condition_number": 21928.431187,
+            "linked_medusa_modules": [
+              "unmeasured_mechanistic_layers.eIF2a_Ser51_puromycin"
+            ],
+            "log10_d_optimality": -28.053222,
+            "nullspace_dimension": 1,
+            "numerical_rank": 10,
+            "observation_count": 48,
+            "rank_gain": 0,
+            "rank_position": 6,
+            "remaining_unidentifiable_parameters": [
+              "energy_damage_sensitivity",
+              "mitophagy_activation_rate"
+            ],
+            "resolved_unidentifiable_parameters": []
+          }
+        ],
+        "sample_fractions": [
+          0.25,
+          0.5,
+          1.0
+        ],
+        "scenario_labels": [
+          "baseline_stress",
+          "OMA1_KD_probe",
+          "DELE1_KD_probe",
+          "HRI_KD_probe"
+        ],
+        "schema": "medusa.biology.coupled_assay_design_ranking.v1",
+        "scientific_scope": {
+          "biological_validation_claimed": false,
+          "clinical_use_authorized": false,
+          "parameter_calibration_performed": false,
+          "simulated_outputs_are_not_measurements": true
+        },
+        "top_recommended_single_focus_assay": "mitochondrial_damage_mitophagy",
+        "warnings": []
+      },
+      "digest_valid": true,
+      "linkage_manifest_valid": true,
+      "run_digest": "c578d5e259f65983d76ae155b2f04499083a9b6d2d83fbf61cecaded456d3e65",
+      "run_id": "BIO-GSE134986-RI8-ASSAY-RANK"
+    },
+    "isolated_sqlite_db": "data/GSE134986/api_ingest/medusa_ri8_practical.sqlite",
+    "practical_identifiability_run": {
+      "digest_valid": true,
+      "linkage_manifest_valid": true,
+      "practical_identifiability": {
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Synthetic profile likelihood quantifies practical uncertainty under assumed observation noise; real paired proteomic, translation, and bioenergetic Data Core measurements remain required.",
+          "status": "blocked"
+        },
+        "comparative_summary": {
+          "bounded_count_multilayer": 3,
+          "bounded_count_transcript_only": 0,
+          "newly_practically_identifiable_parameters": [
+            "energy_damage_sensitivity",
+            "damage_rate",
+            "mitophagy_activation_rate"
+          ],
+          "per_parameter_gain": {
+            "damage_rate": {
+              "ci95_width_narrowing_factor": null,
+              "multilayer_classification": "practically_identifiable_bounded",
+              "multilayer_max_delta_chi2": 938.5399,
+              "newly_practically_identifiable": true,
+              "transcript_only_classification": "practically_unidentifiable_flat",
+              "transcript_only_max_delta_chi2": 2.161991
+            },
+            "energy_damage_sensitivity": {
+              "ci95_width_narrowing_factor": null,
+              "multilayer_classification": "practically_identifiable_bounded",
+              "multilayer_max_delta_chi2": 90.002003,
+              "newly_practically_identifiable": true,
+              "transcript_only_classification": "practically_unidentifiable_flat",
+              "transcript_only_max_delta_chi2": 0.000692
+            },
+            "mitophagy_activation_rate": {
+              "ci95_width_narrowing_factor": null,
+              "multilayer_classification": "practically_identifiable_bounded",
+              "multilayer_max_delta_chi2": 779.481494,
+              "newly_practically_identifiable": true,
+              "transcript_only_classification": "practically_unidentifiable_flat",
+              "transcript_only_max_delta_chi2": 0.001166
+            },
+            "stress_to_isr_coupling": {
+              "ci95_width_narrowing_factor": null,
+              "multilayer_classification": "one_sided_bounded",
+              "multilayer_max_delta_chi2": 4.218848,
+              "newly_practically_identifiable": false,
+              "transcript_only_classification": "practically_unidentifiable_flat",
+              "transcript_only_max_delta_chi2": 2.346517
+            }
+          }
+        },
+        "designs": {
+          "multilayer_bioenergetic_proteostasis": {
+            "bounded_parameter_count": 3,
+            "chi2_threshold_95_1df": 3.841459,
+            "design_id": "multi_perturbation_timecourse_multilayer_readouts",
+            "global_chi2": 127.123445,
+            "noise_sd": 0.015,
+            "nuisance_parameters_optimized": [
+              "energy_damage_sensitivity",
+              "damage_rate",
+              "stress_to_isr_coupling",
+              "mitophagy_activation_rate",
+              "isr_activation_rate",
+              "isr_deactivation_rate",
+              "mtupr_activation_rate",
+              "mtupr_deactivation_rate",
+              "damage_to_import_coupling",
+              "translation_activation_rate",
+              "proteostasis_induction_rate"
+            ],
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "translation_brake",
+              "import_competence",
+              "proteotoxic_burden",
+              "proteostasis_capacity",
+              "damaged_fraction",
+              "energy_capacity",
+              "mitophagy_engagement"
+            ],
+            "observation_count": 108,
+            "one_sided_bounded_count": 1,
+            "profiles": {
+              "damage_rate": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": 0.07912,
+                "ci95_upper": 0.081055,
+                "ci95_width": 0.001935,
+                "classification": "practically_identifiable_bounded",
+                "delta_chi2": [
+                  938.5399,
+                  474.219097,
+                  190.986278,
+                  43.669264,
+                  0.000465,
+                  36.393353,
+                  135.220492,
+                  283.047059,
+                  469.46098
+                ],
+                "grid_values": [
+                  0.04,
+                  0.05,
+                  0.06,
+                  0.07,
+                  0.08,
+                  0.09,
+                  0.1,
+                  0.11,
+                  0.12
+                ],
+                "left_bounded": true,
+                "max_delta_chi2": 938.5399,
+                "mle_estimate": 0.080035,
+                "nominal_value": 0.08,
+                "relative_ci95_width": 0.024187,
+                "right_bounded": true
+              },
+              "energy_damage_sensitivity": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": 0.134821,
+                "ci95_upper": 0.1659,
+                "ci95_width": 0.031079,
+                "classification": "practically_identifiable_bounded",
+                "delta_chi2": [
+                  90.002003,
+                  47.932571,
+                  20.169209,
+                  4.744997,
+                  0.00062,
+                  4.529937,
+                  17.136062,
+                  36.795828,
+                  62.630939
+                ],
+                "grid_values": [
+                  0.075,
+                  0.09375,
+                  0.1125,
+                  0.13125,
+                  0.15,
+                  0.16875,
+                  0.1875,
+                  0.20625,
+                  0.225
+                ],
+                "left_bounded": true,
+                "max_delta_chi2": 90.002003,
+                "mle_estimate": 0.149781,
+                "nominal_value": 0.15,
+                "relative_ci95_width": 0.207194,
+                "right_bounded": true
+              },
+              "mitophagy_activation_rate": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": 0.199143,
+                "ci95_upper": 0.203473,
+                "ci95_width": 0.004331,
+                "classification": "practically_identifiable_bounded",
+                "delta_chi2": [
+                  779.481494,
+                  413.405551,
+                  180.915743,
+                  51.661272,
+                  2.143345,
+                  14.365763,
+                  74.568546,
+                  172.1973,
+                  299.111454
+                ],
+                "grid_values": [
+                  0.1,
+                  0.125,
+                  0.15,
+                  0.175,
+                  0.2,
+                  0.225,
+                  0.25,
+                  0.275,
+                  0.3
+                ],
+                "left_bounded": true,
+                "max_delta_chi2": 779.481494,
+                "mle_estimate": 0.206758,
+                "nominal_value": 0.2,
+                "relative_ci95_width": 0.021653,
+                "right_bounded": true
+              },
+              "stress_to_isr_coupling": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": null,
+                "ci95_upper": 0.507722,
+                "ci95_width": null,
+                "classification": "one_sided_bounded",
+                "delta_chi2": [
+                  3.162652,
+                  0.877288,
+                  0.062181,
+                  0.100469,
+                  0.621238,
+                  1.401772,
+                  2.30882,
+                  3.263272,
+                  4.218848
+                ],
+                "grid_values": [
+                  0.175,
+                  0.21875,
+                  0.2625,
+                  0.30625,
+                  0.35,
+                  0.39375,
+                  0.4375,
+                  0.48125,
+                  0.525
+                ],
+                "left_bounded": false,
+                "max_delta_chi2": 4.218848,
+                "mle_estimate": 0.280731,
+                "nominal_value": 0.35,
+                "relative_ci95_width": null,
+                "right_bounded": true
+              }
+            },
+            "unidentifiable_flat_count": 0
+          },
+          "transcript_proxies_only": {
+            "bounded_parameter_count": 0,
+            "chi2_threshold_95_1df": 3.841459,
+            "design_id": "multi_perturbation_timecourse_transcript_proxies",
+            "global_chi2": 42.99283,
+            "noise_sd": 0.015,
+            "nuisance_parameters_optimized": [
+              "energy_damage_sensitivity",
+              "damage_rate",
+              "stress_to_isr_coupling",
+              "mitophagy_activation_rate",
+              "isr_activation_rate",
+              "isr_deactivation_rate",
+              "mtupr_activation_rate",
+              "mtupr_deactivation_rate",
+              "damage_to_import_coupling",
+              "translation_activation_rate",
+              "proteostasis_induction_rate"
+            ],
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence"
+            ],
+            "observation_count": 36,
+            "one_sided_bounded_count": 0,
+            "profiles": {
+              "damage_rate": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": null,
+                "ci95_upper": null,
+                "ci95_width": null,
+                "classification": "practically_unidentifiable_flat",
+                "delta_chi2": [
+                  0.834456,
+                  1.153181,
+                  1.4189,
+                  1.633869,
+                  1.803706,
+                  1.935744,
+                  2.036124,
+                  2.109903,
+                  2.161991
+                ],
+                "grid_values": [
+                  0.04,
+                  0.05,
+                  0.06,
+                  0.07,
+                  0.08,
+                  0.09,
+                  0.1,
+                  0.11,
+                  0.12
+                ],
+                "left_bounded": false,
+                "max_delta_chi2": 2.161991,
+                "mle_estimate": 0.010365,
+                "nominal_value": 0.08,
+                "relative_ci95_width": null,
+                "right_bounded": false
+              },
+              "energy_damage_sensitivity": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": null,
+                "ci95_upper": null,
+                "ci95_width": null,
+                "classification": "practically_unidentifiable_flat",
+                "delta_chi2": [
+                  0.000192,
+                  0.000272,
+                  0.000321,
+                  0.000385,
+                  0.000454,
+                  0.00051,
+                  0.000571,
+                  0.000631,
+                  0.000692
+                ],
+                "grid_values": [
+                  0.075,
+                  0.09375,
+                  0.1125,
+                  0.13125,
+                  0.15,
+                  0.16875,
+                  0.1875,
+                  0.20625,
+                  0.225
+                ],
+                "left_bounded": false,
+                "max_delta_chi2": 0.000692,
+                "mle_estimate": 0.005955,
+                "nominal_value": 0.15,
+                "relative_ci95_width": null,
+                "right_bounded": false
+              },
+              "mitophagy_activation_rate": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": null,
+                "ci95_upper": null,
+                "ci95_width": null,
+                "classification": "practically_unidentifiable_flat",
+                "delta_chi2": [
+                  0.001166,
+                  0.000909,
+                  0.00069,
+                  0.000505,
+                  0.000351,
+                  0.000226,
+                  0.000128,
+                  5.3e-05,
+                  0.0
+                ],
+                "grid_values": [
+                  0.1,
+                  0.125,
+                  0.15,
+                  0.175,
+                  0.2,
+                  0.225,
+                  0.25,
+                  0.275,
+                  0.3
+                ],
+                "left_bounded": false,
+                "max_delta_chi2": 0.001166,
+                "mle_estimate": 0.357634,
+                "nominal_value": 0.2,
+                "relative_ci95_width": null,
+                "right_bounded": false
+              },
+              "stress_to_isr_coupling": {
+                "chi2_threshold_95": 3.841459,
+                "ci95_lower": null,
+                "ci95_upper": null,
+                "ci95_width": null,
+                "classification": "practically_unidentifiable_flat",
+                "delta_chi2": [
+                  1.87268,
+                  0.660426,
+                  0.106185,
+                  0.009784,
+                  0.219858,
+                  0.625611,
+                  1.148435,
+                  1.734077,
+                  2.346517
+                ],
+                "grid_values": [
+                  0.175,
+                  0.21875,
+                  0.2625,
+                  0.30625,
+                  0.35,
+                  0.39375,
+                  0.4375,
+                  0.48125,
+                  0.525
+                ],
+                "left_bounded": false,
+                "max_delta_chi2": 2.346517,
+                "mle_estimate": 0.29547,
+                "nominal_value": 0.35,
+                "relative_ci95_width": null,
+                "right_bounded": false
+              }
+            },
+            "unidentifiable_flat_count": 4
+          }
+        },
+        "effective_inputs": {
+          "environmental_stress": 0.8,
+          "precursor_load": 0.45,
+          "protein_synthesis_load": 0.4
+        },
+        "grid_points": 9,
+        "noise_sd": 0.015,
+        "relative_span": 0.5,
+        "sample_fractions": [
+          0.25,
+          0.5,
+          1.0
+        ],
+        "scenario_labels": [
+          "baseline_stress",
+          "OMA1_KD_probe",
+          "DELE1_KD_probe",
+          "HRI_KD_probe"
+        ],
+        "schema": "medusa.biology.coupled_practical_identifiability.v1",
+        "scientific_scope": {
+          "biological_validation_claimed": false,
+          "clinical_use_authorized": false,
+          "parameter_calibration_performed": false,
+          "simulated_outputs_are_not_measurements": true
+        },
+        "seed": 2026,
+        "target_parameters": [
+          "energy_damage_sensitivity",
+          "damage_rate",
+          "stress_to_isr_coupling",
+          "mitophagy_activation_rate"
+        ],
+        "warnings": []
+      },
+      "run_digest": "6a2b9dfcec655ae088c96a6fc790f0f9702694a02d4882be878b8b6a364298b8",
+      "run_id": "BIO-GSE134986-RI8-PRACTICAL"
+    },
+    "transcriptomics_coherence_audit": {
+      "analysis_id": "TX-GSE134986-RI5-MULTI-HISTORICAL_STRICT",
+      "bundle_sha256": "1c17d8b952f4afdf01ed11b441998a0968a12d897ea8870cb31dd5ca064747cc",
+      "bundle_zip": "data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip",
+      "perturbation_audits": {
+        "DELE1_KD": {
+          "audit_digest": "e253db20152949531cdc6a8faee1dfa342e57fb6bfe80d1690ce37dbb1d3d6a3",
+          "audit_digest_valid": true,
+          "audit_id": "TXA-GSE134986-DELE1_KD",
+          "panels": {
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "baseline_direction_coherence": 1.0,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_negative_count": 0,
+              "baseline_positive_count": 7,
+              "classification": "attenuated_toward_baseline",
+              "coherence_classification": "coherent_induction_attenuated",
+              "directional_attenuation_fraction": 0.7439291868867561,
+              "matched_gene_count": 7
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "baseline_direction_coherence": 0.666667,
+              "baseline_dominant_direction": "mixed",
+              "baseline_negative_count": 1,
+              "baseline_positive_count": 2,
+              "classification": "insufficient_baseline_shift",
+              "coherence_classification": "insufficient_baseline_shift",
+              "directional_attenuation_fraction": null,
+              "matched_gene_count": 3
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "baseline_direction_coherence": 0.714286,
+              "baseline_dominant_direction": "downregulated",
+              "baseline_negative_count": 5,
+              "baseline_positive_count": 2,
+              "classification": "attenuated_toward_baseline",
+              "coherence_classification": "coherent_repression_attenuated",
+              "directional_attenuation_fraction": 0.4817090387536608,
+              "matched_gene_count": 7
+            }
+          },
+          "proxy_check_summary": {
+            "coherent_aligned_consistent_count": 1,
+            "directionally_consistent_count": 2,
+            "discordant_or_ambiguous_count": 0,
+            "evaluated_count": 3,
+            "heterogeneous_or_polarity_discordant_count": 2
+          },
+          "qualitative_proxy_checks": [
+            {
+              "baseline_direction_coherence": 1.0,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "isr_activity",
+              "coherence_classification": "coherent_induction_attenuated",
+              "directional_attenuation_fraction": 0.7439291868867561,
+              "empirical_baseline_polarity_aligned_with_proxy": true,
+              "qualitative_status": "directionally_consistent_attenuation",
+              "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE",
+              "simulated_baseline_final": 0.49836222108615763,
+              "simulated_baseline_stress_delta": 0.3983622210861576,
+              "simulated_delta": -0.3676422865626279,
+              "simulated_perturbed_final": 0.13071993452352973,
+              "transcript_panel_classification": "attenuated_toward_baseline"
+            },
+            {
+              "baseline_direction_coherence": 0.714286,
+              "baseline_dominant_direction": "downregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "mtupr_program",
+              "coherence_classification": "coherent_repression_attenuated",
+              "directional_attenuation_fraction": 0.4817090387536608,
+              "empirical_baseline_polarity_aligned_with_proxy": false,
+              "qualitative_status": "directionally_consistent_attenuation",
+              "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE",
+              "simulated_baseline_final": 0.4171854869273824,
+              "simulated_baseline_stress_delta": 0.31718548692738235,
+              "simulated_delta": -0.19895999208903997,
+              "simulated_perturbed_final": 0.21822549483834242,
+              "transcript_panel_classification": "attenuated_toward_baseline"
+            },
+            {
+              "baseline_direction_coherence": 0.666667,
+              "baseline_dominant_direction": "mixed",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "import_competence",
+              "coherence_classification": "insufficient_baseline_shift",
+              "directional_attenuation_fraction": null,
+              "empirical_baseline_polarity_aligned_with_proxy": false,
+              "qualitative_status": "not_strongly_differentiated",
+              "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+              "simulated_baseline_final": 0.5366917350215944,
+              "simulated_baseline_stress_delta": -0.3633082649784056,
+              "simulated_delta": 0.034123815757928555,
+              "simulated_perturbed_final": 0.570815550779523,
+              "transcript_panel_classification": "insufficient_baseline_shift"
+            }
+          ]
+        },
+        "HRI_KD": {
+          "audit_digest": "9ab80fcdbd22a3acf3d1588b13a3f87aae97ad57f76d62609994ee5495435627",
+          "audit_digest_valid": true,
+          "audit_id": "TXA-GSE134986-HRI_KD",
+          "panels": {
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "baseline_direction_coherence": 1.0,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_negative_count": 0,
+              "baseline_positive_count": 7,
+              "classification": "attenuated_toward_baseline",
+              "coherence_classification": "coherent_induction_attenuated",
+              "directional_attenuation_fraction": 0.8438386896836398,
+              "matched_gene_count": 7
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "baseline_direction_coherence": 0.75,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_negative_count": 1,
+              "baseline_positive_count": 3,
+              "classification": "insufficient_baseline_shift",
+              "coherence_classification": "insufficient_baseline_shift",
+              "directional_attenuation_fraction": null,
+              "matched_gene_count": 4
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "baseline_direction_coherence": 0.714286,
+              "baseline_dominant_direction": "downregulated",
+              "baseline_negative_count": 5,
+              "baseline_positive_count": 2,
+              "classification": "attenuated_toward_baseline",
+              "coherence_classification": "coherent_repression_attenuated",
+              "directional_attenuation_fraction": 0.6994100935556786,
+              "matched_gene_count": 7
+            }
+          },
+          "proxy_check_summary": {
+            "coherent_aligned_consistent_count": 1,
+            "directionally_consistent_count": 2,
+            "discordant_or_ambiguous_count": 0,
+            "evaluated_count": 3,
+            "heterogeneous_or_polarity_discordant_count": 2
+          },
+          "qualitative_proxy_checks": [
+            {
+              "baseline_direction_coherence": 1.0,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "isr_activity",
+              "coherence_classification": "coherent_induction_attenuated",
+              "directional_attenuation_fraction": 0.8438386896836398,
+              "empirical_baseline_polarity_aligned_with_proxy": true,
+              "qualitative_status": "directionally_consistent_attenuation",
+              "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE",
+              "simulated_baseline_final": 0.49836222108615763,
+              "simulated_baseline_stress_delta": 0.3983622210861576,
+              "simulated_delta": -0.38243032788472003,
+              "simulated_perturbed_final": 0.11593189320143761,
+              "transcript_panel_classification": "attenuated_toward_baseline"
+            },
+            {
+              "baseline_direction_coherence": 0.714286,
+              "baseline_dominant_direction": "downregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "mtupr_program",
+              "coherence_classification": "coherent_repression_attenuated",
+              "directional_attenuation_fraction": 0.6994100935556786,
+              "empirical_baseline_polarity_aligned_with_proxy": false,
+              "qualitative_status": "directionally_consistent_attenuation",
+              "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE",
+              "simulated_baseline_final": 0.4171854869273824,
+              "simulated_baseline_stress_delta": 0.31718548692738235,
+              "simulated_delta": -0.17199920098612012,
+              "simulated_perturbed_final": 0.24518628594126227,
+              "transcript_panel_classification": "attenuated_toward_baseline"
+            },
+            {
+              "baseline_direction_coherence": 0.75,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "import_competence",
+              "coherence_classification": "insufficient_baseline_shift",
+              "directional_attenuation_fraction": null,
+              "empirical_baseline_polarity_aligned_with_proxy": false,
+              "qualitative_status": "not_strongly_differentiated",
+              "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+              "simulated_baseline_final": 0.5366917350215944,
+              "simulated_baseline_stress_delta": -0.3633082649784056,
+              "simulated_delta": 0.0030501929976886055,
+              "simulated_perturbed_final": 0.539741928019283,
+              "transcript_panel_classification": "insufficient_baseline_shift"
+            }
+          ]
+        },
+        "OMA1_KD": {
+          "audit_digest": "07211aa5b99cd535b898b4583f55d397b341d26b486c6afd8e955fedc6833db9",
+          "audit_digest_valid": true,
+          "audit_id": "TXA-GSE134986-OMA1_KD",
+          "panels": {
+            "ISR_ATF4_RESPONSE_CANDIDATE": {
+              "baseline_direction_coherence": 1.0,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_negative_count": 0,
+              "baseline_positive_count": 7,
+              "classification": "attenuated_toward_baseline",
+              "coherence_classification": "coherent_induction_attenuated",
+              "directional_attenuation_fraction": 0.6087262622102698,
+              "matched_gene_count": 7
+            },
+            "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+              "baseline_direction_coherence": 0.75,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_negative_count": 1,
+              "baseline_positive_count": 3,
+              "classification": "insufficient_baseline_shift",
+              "coherence_classification": "insufficient_baseline_shift",
+              "directional_attenuation_fraction": null,
+              "matched_gene_count": 4
+            },
+            "MTUPR_PROTEOSTASIS_CANDIDATE": {
+              "baseline_direction_coherence": 0.714286,
+              "baseline_dominant_direction": "downregulated",
+              "baseline_negative_count": 5,
+              "baseline_positive_count": 2,
+              "classification": "attenuated_toward_baseline",
+              "coherence_classification": "overshoot_or_baseline_reversal",
+              "directional_attenuation_fraction": 1.5668196679869768,
+              "matched_gene_count": 7
+            }
+          },
+          "proxy_check_summary": {
+            "coherent_aligned_consistent_count": 1,
+            "directionally_consistent_count": 2,
+            "discordant_or_ambiguous_count": 0,
+            "evaluated_count": 3,
+            "heterogeneous_or_polarity_discordant_count": 2
+          },
+          "qualitative_proxy_checks": [
+            {
+              "baseline_direction_coherence": 1.0,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "isr_activity",
+              "coherence_classification": "coherent_induction_attenuated",
+              "directional_attenuation_fraction": 0.6087262622102698,
+              "empirical_baseline_polarity_aligned_with_proxy": true,
+              "qualitative_status": "directionally_consistent_attenuation",
+              "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE",
+              "simulated_baseline_final": 0.49836222108615763,
+              "simulated_baseline_stress_delta": 0.3983622210861576,
+              "simulated_delta": -0.37275262916269347,
+              "simulated_perturbed_final": 0.12560959192346413,
+              "transcript_panel_classification": "attenuated_toward_baseline"
+            },
+            {
+              "baseline_direction_coherence": 0.714286,
+              "baseline_dominant_direction": "downregulated",
+              "baseline_reversal_or_overshoot": true,
+              "candidate_model_proxy": "mtupr_program",
+              "coherence_classification": "overshoot_or_baseline_reversal",
+              "directional_attenuation_fraction": 1.5668196679869768,
+              "empirical_baseline_polarity_aligned_with_proxy": false,
+              "qualitative_status": "directionally_consistent_attenuation",
+              "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE",
+              "simulated_baseline_final": 0.4171854869273824,
+              "simulated_baseline_stress_delta": 0.31718548692738235,
+              "simulated_delta": -0.18843668815013517,
+              "simulated_perturbed_final": 0.22874879877724721,
+              "transcript_panel_classification": "attenuated_toward_baseline"
+            },
+            {
+              "baseline_direction_coherence": 0.75,
+              "baseline_dominant_direction": "upregulated",
+              "baseline_reversal_or_overshoot": false,
+              "candidate_model_proxy": "import_competence",
+              "coherence_classification": "insufficient_baseline_shift",
+              "directional_attenuation_fraction": null,
+              "empirical_baseline_polarity_aligned_with_proxy": false,
+              "qualitative_status": "not_strongly_differentiated",
+              "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE",
+              "simulated_baseline_final": 0.5366917350215944,
+              "simulated_baseline_stress_delta": -0.3633082649784056,
+              "simulated_delta": 0.04605665781814694,
+              "simulated_perturbed_final": 0.5827483928397413,
+              "transcript_panel_classification": "insufficient_baseline_shift"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pathway_core_discovery": {
+    "analysis_mode": "historical-strict",
+    "candidate_panel_core_recovery": {
+      "ISR_ATF4_RESPONSE_CANDIDATE": {
+        "candidate_model_proxy": "isr_activity",
+        "genes": [
+          {
+            "control_oligomycin_log2fc": 1.814896,
+            "gene_id": "ENSG00000162772",
+            "gene_symbol": "ATF3",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": true,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 1.712726,
+            "gene_id": "ENSG00000070669",
+            "gene_symbol": "ASNS",
+            "in_dele1_sig": true,
+            "in_dox_sig": true,
+            "in_hri_sig": true,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 3.403363,
+            "gene_id": "ENSG00000128965",
+            "gene_symbol": "CHAC1",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": true,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 2.801176,
+            "gene_id": "ENSG00000175197",
+            "gene_symbol": "DDIT3",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": true,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 1.590688,
+            "gene_id": "ENSG00000151012",
+            "gene_symbol": "SLC7A11",
+            "in_dele1_sig": true,
+            "in_dox_sig": true,
+            "in_hri_sig": true,
+            "in_oma1_sig": true,
+            "in_shared_all_three": true
+          },
+          {
+            "control_oligomycin_log2fc": 1.807016,
+            "gene_id": "ENSG00000101255",
+            "gene_symbol": "TRIB3",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 0.684708,
+            "gene_id": "ENSG00000087074",
+            "gene_symbol": "PPP1R15A",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          }
+        ],
+        "in_any_union": 5,
+        "in_dele1_sig": 2,
+        "in_hri_sig": 5,
+        "in_oma1_sig": 1,
+        "in_shared_all_three": 1,
+        "panel_size": 7
+      },
+      "MITO_IMPORT_ISR_CONTEXT_CANDIDATE": {
+        "candidate_model_proxy": "import_competence",
+        "genes": [
+          {
+            "control_oligomycin_log2fc": -0.436452,
+            "gene_id": "ENSG00000162600",
+            "gene_symbol": "OMA1",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 0.277502,
+            "gene_id": "ENSG00000081791",
+            "gene_symbol": "DELE1",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 0.118756,
+            "gene_id": "ENSG00000086232",
+            "gene_symbol": "EIF2AK1",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 0.178959,
+            "gene_id": "ENSG00000132676",
+            "gene_symbol": "DAP3",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          }
+        ],
+        "in_any_union": 0,
+        "in_dele1_sig": 0,
+        "in_hri_sig": 0,
+        "in_oma1_sig": 0,
+        "in_shared_all_three": 0,
+        "panel_size": 4
+      },
+      "MTUPR_PROTEOSTASIS_CANDIDATE": {
+        "candidate_model_proxy": "mtupr_program",
+        "genes": [
+          {
+            "control_oligomycin_log2fc": -0.942237,
+            "gene_id": "ENSG00000169136",
+            "gene_symbol": "ATF5",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": -0.366073,
+            "gene_id": "ENSG00000144381",
+            "gene_symbol": "HSPD1",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": true,
+            "in_oma1_sig": true,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": -0.561103,
+            "gene_id": "ENSG00000115541",
+            "gene_symbol": "HSPE1",
+            "in_dele1_sig": true,
+            "in_dox_sig": false,
+            "in_hri_sig": true,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 0.07896,
+            "gene_id": "ENSG00000113013",
+            "gene_symbol": "HSPA9",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": 0.885827,
+            "gene_id": "ENSG00000196365",
+            "gene_symbol": "LONP1",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": -0.274804,
+            "gene_id": "ENSG00000125656",
+            "gene_symbol": "CLPP",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          },
+          {
+            "control_oligomycin_log2fc": -0.073547,
+            "gene_id": "ENSG00000103423",
+            "gene_symbol": "DNAJA3",
+            "in_dele1_sig": false,
+            "in_dox_sig": false,
+            "in_hri_sig": false,
+            "in_oma1_sig": false,
+            "in_shared_all_three": false
+          }
+        ],
+        "in_any_union": 2,
+        "in_dele1_sig": 1,
+        "in_hri_sig": 2,
+        "in_oma1_sig": 1,
+        "in_shared_all_three": 0,
+        "panel_size": 7
+      }
+    },
+    "dox_confounder_overlap": {
+      "dox_contrast": "control_dox50_vs_dox0",
+      "shared_3kd_core_on_non_na_padj_universe": {
+        "contingency_table_rows_ab": [
+          [
+            8,
+            20
+          ],
+          [
+            12,
+            3080
+          ]
+        ],
+        "fisher_enrichment_greater_pvalue": 0.0,
+        "fisher_two_sided_pvalue": 0.0,
+        "group_a_count": 28,
+        "group_b_count": 20,
+        "odds_ratio": 102.666667,
+        "overlap_count": 8,
+        "overlapping_gene_ids": [
+          "ENSG00000080824",
+          "ENSG00000109971",
+          "ENSG00000113739",
+          "ENSG00000130766",
+          "ENSG00000135069",
+          "ENSG00000151012",
+          "ENSG00000168003",
+          "ENSG00000172216"
+        ],
+        "overlapping_gene_symbols": [
+          "HSP90AA1",
+          "HSPA8",
+          "STC2",
+          "SESN2",
+          "PSAT1",
+          "SLC7A11",
+          "SLC3A2",
+          "CEBPB"
+        ],
+        "universe_gene_count": 3120
+      },
+      "shared_3kd_core_on_tested_universe": {
+        "contingency_table_rows_ab": [
+          [
+            8,
+            23
+          ],
+          [
+            17,
+            11854
+          ]
+        ],
+        "fisher_enrichment_greater_pvalue": 0.0,
+        "fisher_two_sided_pvalue": 0.0,
+        "group_a_count": 31,
+        "group_b_count": 25,
+        "odds_ratio": 242.537084,
+        "overlap_count": 8,
+        "overlapping_gene_ids": [
+          "ENSG00000080824",
+          "ENSG00000109971",
+          "ENSG00000113739",
+          "ENSG00000130766",
+          "ENSG00000135069",
+          "ENSG00000151012",
+          "ENSG00000168003",
+          "ENSG00000172216"
+        ],
+        "overlapping_gene_symbols": [
+          "HSP90AA1",
+          "HSPA8",
+          "STC2",
+          "SESN2",
+          "PSAT1",
+          "SLC7A11",
+          "SLC3A2",
+          "CEBPB"
+        ],
+        "universe_gene_count": 11902
+      },
+      "union_any_kd_on_tested_universe": {
+        "contingency_table_rows_ab": [
+          [
+            16,
+            310
+          ],
+          [
+            9,
+            11567
+          ]
+        ],
+        "fisher_enrichment_greater_pvalue": 0.0,
+        "fisher_two_sided_pvalue": 0.0,
+        "group_a_count": 326,
+        "group_b_count": 25,
+        "odds_ratio": 66.33405,
+        "overlap_count": 16,
+        "overlapping_gene_ids": [
+          "ENSG00000060982",
+          "ENSG00000065911",
+          "ENSG00000070669",
+          "ENSG00000080824",
+          "ENSG00000103257",
+          "ENSG00000109971",
+          "ENSG00000113739",
+          "ENSG00000116761",
+          "ENSG00000130766",
+          "ENSG00000135069",
+          "ENSG00000151012",
+          "ENSG00000166123",
+          "ENSG00000168003",
+          "ENSG00000172216",
+          "ENSG00000182199",
+          "ENSG00000187840"
+        ],
+        "overlapping_gene_symbols": [
+          "BCAT1",
+          "MTHFD2",
+          "ASNS",
+          "HSP90AA1",
+          "SLC7A5",
+          "HSPA8",
+          "STC2",
+          "CTH",
+          "SESN2",
+          "PSAT1",
+          "SLC7A11",
+          "GPT2",
+          "SLC3A2",
+          "CEBPB",
+          "SHMT2",
+          "EIF4EBP1"
+        ],
+        "universe_gene_count": 11902
+      }
+    },
+    "exclusive_partition_counts": {
+      "dele1_hri_only": 57,
+      "dele1_only": 182,
+      "hri_only": 26,
+      "oma1_dele1_only": 5,
+      "oma1_hri_only": 11,
+      "oma1_only": 19,
+      "shared_all_three": 31
+    },
+    "interaction_universe_gene_count": 15674,
+    "pairwise_intersections": {
+      "dele1_and_hri": 88,
+      "oma1_and_dele1": 36,
+      "oma1_and_hri": 42
+    },
+    "per_knockdown_significant_counts": {
+      "DELE1_KD": 275,
+      "HRI_KD": 125,
+      "OMA1_KD": 66,
+      "dox50_vs_dox0_total_significant": 26,
+      "shared_all_three": 31,
+      "union_any_knockdown": 331
+    },
+    "shared_core_all_gene_ids": [
+      "ENSG00000025796",
+      "ENSG00000034510",
+      "ENSG00000050405",
+      "ENSG00000079459",
+      "ENSG00000080824",
+      "ENSG00000086061",
+      "ENSG00000096384",
+      "ENSG00000099622",
+      "ENSG00000100814",
+      "ENSG00000104549",
+      "ENSG00000109971",
+      "ENSG00000112972",
+      "ENSG00000113739",
+      "ENSG00000116133",
+      "ENSG00000117450",
+      "ENSG00000118946",
+      "ENSG00000120694",
+      "ENSG00000130766",
+      "ENSG00000132467",
+      "ENSG00000135069",
+      "ENSG00000146731",
+      "ENSG00000151012",
+      "ENSG00000157514",
+      "ENSG00000164070",
+      "ENSG00000168003",
+      "ENSG00000169710",
+      "ENSG00000170606",
+      "ENSG00000172216",
+      "ENSG00000186480",
+      "ENSG00000212907",
+      "ENSG00000269028"
+    ],
+    "shared_core_direction_breakdown": {
+      "baseline_induced_attenuated": 12,
+      "baseline_repressed_buffered": 19,
+      "mixed_or_discordant_interaction_direction": 0
+    },
+    "shared_core_top_genes": [
+      {
+        "control_oligomycin_log2fc": -1.135642,
+        "control_oligomycin_padj": 4.22836117458804e-86,
+        "dele1_interaction_log2fc": 0.897879,
+        "dele1_interaction_padj": 2.13503372438613e-10,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.727158,
+        "dox50_vs_dox0_padj": 4.00943366723254e-06,
+        "gene_id": "ENSG00000109971",
+        "gene_symbol": "HSPA8",
+        "hri_interaction_log2fc": 0.903503,
+        "hri_interaction_padj": 3.77780803932325e-10,
+        "max_interaction_padj": 2.27288707188006e-06,
+        "mean_abs_interaction_log2fc": 0.853421,
+        "oma1_interaction_log2fc": 0.75888,
+        "oma1_interaction_padj": 2.27288707188006e-06,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 2.059555,
+        "control_oligomycin_padj": 1.4218011013822e-72,
+        "dele1_interaction_log2fc": -2.058645,
+        "dele1_interaction_padj": 2.75956774455178e-17,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 1.790621,
+        "dox50_vs_dox0_padj": 9.30388884965403e-17,
+        "gene_id": "ENSG00000130766",
+        "gene_symbol": "SESN2",
+        "hri_interaction_log2fc": -1.854766,
+        "hri_interaction_padj": 8.11489477784844e-14,
+        "max_interaction_padj": 4.85594325921484e-06,
+        "mean_abs_interaction_log2fc": 1.720855,
+        "oma1_interaction_log2fc": -1.249155,
+        "oma1_interaction_padj": 4.85594325921484e-06,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.964932,
+        "control_oligomycin_padj": 5.36182217853415e-21,
+        "dele1_interaction_log2fc": 0.910561,
+        "dele1_interaction_padj": 1.28008098042785e-07,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.222181,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000104549",
+        "gene_symbol": "SQLE",
+        "hri_interaction_log2fc": 0.977931,
+        "hri_interaction_padj": 9.83095935973673e-09,
+        "max_interaction_padj": 1.69557067948955e-05,
+        "mean_abs_interaction_log2fc": 0.898488,
+        "oma1_interaction_log2fc": 0.806971,
+        "oma1_interaction_padj": 1.69557067948955e-05,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.664676,
+        "control_oligomycin_padj": 3.49223112519141e-39,
+        "dele1_interaction_log2fc": 0.541236,
+        "dele1_interaction_padj": 2.03484838374144e-05,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.114337,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000096384",
+        "gene_symbol": "HSP90AB1",
+        "hri_interaction_log2fc": 0.658519,
+        "hri_interaction_padj": 3.90587193047104e-08,
+        "max_interaction_padj": 2.03484838374144e-05,
+        "mean_abs_interaction_log2fc": 0.599265,
+        "oma1_interaction_log2fc": 0.59804,
+        "oma1_interaction_padj": 3.39645160791029e-06,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.923177,
+        "control_oligomycin_padj": 6.97458605385892e-25,
+        "dele1_interaction_log2fc": 0.87229,
+        "dele1_interaction_padj": 6.3759428797009e-11,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.376935,
+        "dox50_vs_dox0_padj": 0.644868886306794,
+        "gene_id": "ENSG00000086061",
+        "gene_symbol": "DNAJA1",
+        "hri_interaction_log2fc": 0.687937,
+        "hri_interaction_padj": 7.11185185081535e-07,
+        "max_interaction_padj": 2.96306245134089e-05,
+        "mean_abs_interaction_log2fc": 0.729549,
+        "oma1_interaction_log2fc": 0.62842,
+        "oma1_interaction_padj": 2.96306245134089e-05,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.949604,
+        "control_oligomycin_padj": 8.52300751079192e-44,
+        "dele1_interaction_log2fc": 0.867127,
+        "dele1_interaction_padj": 1.05741206164978e-07,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.283956,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000120694",
+        "gene_symbol": "HSPH1",
+        "hri_interaction_log2fc": 0.989162,
+        "hri_interaction_padj": 6.3012407706285e-10,
+        "max_interaction_padj": 0.000171137660317437,
+        "mean_abs_interaction_log2fc": 0.850903,
+        "oma1_interaction_log2fc": 0.69642,
+        "oma1_interaction_padj": 0.000171137660317437,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.667018,
+        "control_oligomycin_padj": 6.04636331589534e-46,
+        "dele1_interaction_log2fc": 0.500977,
+        "dele1_interaction_padj": 0.000408411429210072,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.560136,
+        "dox50_vs_dox0_padj": 0.000957399321371023,
+        "gene_id": "ENSG00000080824",
+        "gene_symbol": "HSP90AA1",
+        "hri_interaction_log2fc": 0.845972,
+        "hri_interaction_padj": 2.19464363856479e-11,
+        "max_interaction_padj": 0.000408411429210072,
+        "mean_abs_interaction_log2fc": 0.667017,
+        "oma1_interaction_log2fc": 0.654102,
+        "oma1_interaction_padj": 3.04437963097092e-06,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.709089,
+        "control_oligomycin_padj": 3.16822794474216e-10,
+        "dele1_interaction_log2fc": 0.673035,
+        "dele1_interaction_padj": 0.000208104220693106,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": 0.378438,
+        "dox50_vs_dox0_padj": 0.666464965761476,
+        "gene_id": "ENSG00000169710",
+        "gene_symbol": "FASN",
+        "hri_interaction_log2fc": 0.615961,
+        "hri_interaction_padj": 0.00152859065084621,
+        "max_interaction_padj": 0.00152859065084621,
+        "mean_abs_interaction_log2fc": 0.668635,
+        "oma1_interaction_log2fc": 0.716909,
+        "oma1_interaction_padj": 0.000171137660317437,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 0.948782,
+        "control_oligomycin_padj": 1.38532533538042e-09,
+        "dele1_interaction_log2fc": -1.060704,
+        "dele1_interaction_padj": 0.000532791439998803,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 0.875631,
+        "dox50_vs_dox0_padj": 0.0486352221671775,
+        "gene_id": "ENSG00000168003",
+        "gene_symbol": "SLC3A2",
+        "hri_interaction_log2fc": -1.224463,
+        "hri_interaction_padj": 3.23057437760224e-05,
+        "max_interaction_padj": 0.00188546002445335,
+        "mean_abs_interaction_log2fc": 1.103369,
+        "oma1_interaction_log2fc": -1.024939,
+        "oma1_interaction_padj": 0.00188546002445335,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 1.479767,
+        "control_oligomycin_padj": 4.80574874423537e-45,
+        "dele1_interaction_log2fc": -1.174212,
+        "dele1_interaction_padj": 3.48137798568369e-07,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 1.795121,
+        "dox50_vs_dox0_padj": 6.3040583366085e-13,
+        "gene_id": "ENSG00000113739",
+        "gene_symbol": "STC2",
+        "hri_interaction_log2fc": -1.107629,
+        "hri_interaction_padj": 2.44891177556348e-06,
+        "max_interaction_padj": 0.00188546002445335,
+        "mean_abs_interaction_log2fc": 1.044577,
+        "oma1_interaction_log2fc": -0.85189,
+        "oma1_interaction_padj": 0.00188546002445335,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 1.442073,
+        "control_oligomycin_padj": 1.22302964861966e-52,
+        "dele1_interaction_log2fc": -1.08189,
+        "dele1_interaction_padj": 1.11830202810549e-07,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 0.954795,
+        "dox50_vs_dox0_padj": 0.503942561386898,
+        "gene_id": "ENSG00000157514",
+        "gene_symbol": "TSC22D3",
+        "hri_interaction_log2fc": -1.122891,
+        "hri_interaction_padj": 2.13567549780976e-08,
+        "max_interaction_padj": 0.00299349186614326,
+        "mean_abs_interaction_log2fc": 0.978609,
+        "oma1_interaction_log2fc": -0.731047,
+        "oma1_interaction_padj": 0.00299349186614326,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 1.584814,
+        "control_oligomycin_padj": 2.23625834600993e-19,
+        "dele1_interaction_log2fc": -1.178928,
+        "dele1_interaction_padj": 0.00144524035025873,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 0.975575,
+        "dox50_vs_dox0_padj": 0.0311234198486144,
+        "gene_id": "ENSG00000172216",
+        "gene_symbol": "CEBPB",
+        "hri_interaction_log2fc": -1.54319,
+        "hri_interaction_padj": 5.07121297110458e-06,
+        "max_interaction_padj": 0.00489155265058053,
+        "mean_abs_interaction_log2fc": 1.284372,
+        "oma1_interaction_log2fc": -1.130997,
+        "oma1_interaction_padj": 0.00489155265058053,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 0.986742,
+        "control_oligomycin_padj": 6.70370931709846e-16,
+        "dele1_interaction_log2fc": -1.025716,
+        "dele1_interaction_padj": 7.97665273336831e-07,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 0.407555,
+        "dox50_vs_dox0_padj": 0.840873622285372,
+        "gene_id": "ENSG00000099622",
+        "gene_symbol": "CIRBP",
+        "hri_interaction_log2fc": -1.007457,
+        "hri_interaction_padj": 1.37699967768889e-06,
+        "max_interaction_padj": 0.00522559328149237,
+        "mean_abs_interaction_log2fc": 0.912304,
+        "oma1_interaction_log2fc": -0.703738,
+        "oma1_interaction_padj": 0.00522559328149237,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.707296,
+        "control_oligomycin_padj": 0.000135403147149446,
+        "dele1_interaction_log2fc": 0.89298,
+        "dele1_interaction_padj": 0.000120055365598404,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.032979,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000079459",
+        "gene_symbol": "FDFT1",
+        "hri_interaction_log2fc": 0.713582,
+        "hri_interaction_padj": 0.00571698073139844,
+        "max_interaction_padj": 0.00944897639546065,
+        "mean_abs_interaction_log2fc": 0.774143,
+        "oma1_interaction_log2fc": 0.715867,
+        "oma1_interaction_padj": 0.00944897639546065,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 0.567268,
+        "control_oligomycin_padj": 3.86760283981152e-06,
+        "dele1_interaction_log2fc": -0.764906,
+        "dele1_interaction_padj": 2.39153991958301e-05,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 0.501812,
+        "dox50_vs_dox0_padj": 0.775576655428068,
+        "gene_id": "ENSG00000025796",
+        "gene_symbol": "SEC63",
+        "hri_interaction_log2fc": -0.779978,
+        "hri_interaction_padj": 1.28624712130505e-05,
+        "max_interaction_padj": 0.00944897639546065,
+        "mean_abs_interaction_log2fc": 0.705805,
+        "oma1_interaction_log2fc": -0.572531,
+        "oma1_interaction_padj": 0.00944897639546065,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.637771,
+        "control_oligomycin_padj": 1.18136888927152e-05,
+        "dele1_interaction_log2fc": 0.745261,
+        "dele1_interaction_padj": 0.00046233549525895,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.158442,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000164070",
+        "gene_symbol": "HSPA4L",
+        "hri_interaction_log2fc": 0.657674,
+        "hri_interaction_padj": 0.00571698073139844,
+        "max_interaction_padj": 0.011114574980567,
+        "mean_abs_interaction_log2fc": 0.683534,
+        "oma1_interaction_log2fc": 0.647667,
+        "oma1_interaction_padj": 0.011114574980567,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.455217,
+        "control_oligomycin_padj": 1.20134645203759e-11,
+        "dele1_interaction_log2fc": 0.311962,
+        "dele1_interaction_padj": 0.0114299684283399,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.306556,
+        "dox50_vs_dox0_padj": 0.778296080577515,
+        "gene_id": "ENSG00000146731",
+        "gene_symbol": "CCT6A",
+        "hri_interaction_log2fc": 0.406025,
+        "hri_interaction_padj": 0.000407080612625918,
+        "max_interaction_padj": 0.0114299684283399,
+        "mean_abs_interaction_log2fc": 0.377625,
+        "oma1_interaction_log2fc": 0.414888,
+        "oma1_interaction_padj": 0.000500763914575285,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.639279,
+        "control_oligomycin_padj": 3.19788654380085e-11,
+        "dele1_interaction_log2fc": 0.516059,
+        "dele1_interaction_padj": 0.00942984479612448,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.368228,
+        "dox50_vs_dox0_padj": 0.719961722289881,
+        "gene_id": "ENSG00000170606",
+        "gene_symbol": "HSPA4",
+        "hri_interaction_log2fc": 0.580104,
+        "hri_interaction_padj": 0.0038132234447684,
+        "max_interaction_padj": 0.0128881755011013,
+        "mean_abs_interaction_log2fc": 0.547268,
+        "oma1_interaction_log2fc": 0.54564,
+        "oma1_interaction_padj": 0.0128881755011013,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.795069,
+        "control_oligomycin_padj": 8.36344396272804e-06,
+        "dele1_interaction_log2fc": 0.641536,
+        "dele1_interaction_padj": 0.0139162733299081,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.315271,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000132467",
+        "gene_symbol": "UTP3",
+        "hri_interaction_log2fc": 0.710122,
+        "hri_interaction_padj": 0.00587756566375721,
+        "max_interaction_padj": 0.0139162733299081,
+        "mean_abs_interaction_log2fc": 0.708587,
+        "oma1_interaction_log2fc": 0.774102,
+        "oma1_interaction_padj": 0.00299349186614326,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.874838,
+        "control_oligomycin_padj": 7.21337010984553e-06,
+        "dele1_interaction_log2fc": 1.092157,
+        "dele1_interaction_padj": 6.16803820513943e-05,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.012929,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000112972",
+        "gene_symbol": "HMGCS1",
+        "hri_interaction_log2fc": 0.991497,
+        "hri_interaction_padj": 0.000462106479356909,
+        "max_interaction_padj": 0.0156584037912258,
+        "mean_abs_interaction_log2fc": 0.965224,
+        "oma1_interaction_log2fc": 0.812016,
+        "oma1_interaction_padj": 0.0156584037912258,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -1.140766,
+        "control_oligomycin_padj": 1.08830181054686e-11,
+        "dele1_interaction_log2fc": 1.756288,
+        "dele1_interaction_padj": 2.10042535508297e-09,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.098233,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000186480",
+        "gene_symbol": "INSIG1",
+        "hri_interaction_log2fc": 1.324195,
+        "hri_interaction_padj": 3.52782010150862e-05,
+        "max_interaction_padj": 0.0195206053277648,
+        "mean_abs_interaction_log2fc": 1.342572,
+        "oma1_interaction_log2fc": 0.947233,
+        "oma1_interaction_padj": 0.0195206053277648,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 0.928318,
+        "control_oligomycin_padj": 8.49789854134572e-08,
+        "dele1_interaction_log2fc": -1.082664,
+        "dele1_interaction_padj": 4.18800022438714e-05,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 0.376654,
+        "dox50_vs_dox0_padj": null,
+        "gene_id": "ENSG00000100814",
+        "gene_symbol": "CCNB1IP1",
+        "hri_interaction_log2fc": -0.756244,
+        "hri_interaction_padj": 0.0205966514957505,
+        "max_interaction_padj": 0.0205966514957505,
+        "mean_abs_interaction_log2fc": 0.887911,
+        "oma1_interaction_log2fc": -0.824825,
+        "oma1_interaction_padj": 0.0106503273690782,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.543791,
+        "control_oligomycin_padj": 9.17522577142419e-05,
+        "dele1_interaction_log2fc": 0.602028,
+        "dele1_interaction_padj": 0.00525519868632253,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": 0.00753,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000034510",
+        "gene_symbol": "TMSB10",
+        "hri_interaction_log2fc": 0.705725,
+        "hri_interaction_padj": 0.000655136498948494,
+        "max_interaction_padj": 0.0382973001752146,
+        "mean_abs_interaction_log2fc": 0.615914,
+        "oma1_interaction_log2fc": 0.539988,
+        "oma1_interaction_padj": 0.0382973001752146,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 1.152939,
+        "control_oligomycin_padj": 4.5938893724983e-47,
+        "dele1_interaction_log2fc": -0.757628,
+        "dele1_interaction_padj": 0.000271121080697305,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 1.562506,
+        "dox50_vs_dox0_padj": 7.73970114126168e-14,
+        "gene_id": "ENSG00000135069",
+        "gene_symbol": "PSAT1",
+        "hri_interaction_log2fc": -1.122329,
+        "hri_interaction_padj": 2.06480700444052e-09,
+        "max_interaction_padj": 0.0435377108437466,
+        "mean_abs_interaction_log2fc": 0.805964,
+        "oma1_interaction_log2fc": -0.537936,
+        "oma1_interaction_padj": 0.0435377108437466,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.975497,
+        "control_oligomycin_padj": 1.19686630299376e-08,
+        "dele1_interaction_log2fc": 0.723927,
+        "dele1_interaction_padj": 0.00341625779970037,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": 0.344396,
+        "dox50_vs_dox0_padj": 0.644868886306794,
+        "gene_id": "ENSG00000116133",
+        "gene_symbol": "DHCR24",
+        "hri_interaction_log2fc": 0.826764,
+        "hri_interaction_padj": 0.000630653436800653,
+        "max_interaction_padj": 0.0435377108437466,
+        "mean_abs_interaction_log2fc": 0.72099,
+        "oma1_interaction_log2fc": 0.612278,
+        "oma1_interaction_padj": 0.0435377108437466,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 0.144496,
+        "control_oligomycin_padj": 0.00805263697951812,
+        "dele1_interaction_log2fc": -0.636437,
+        "dele1_interaction_padj": 1.81587548811896e-07,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": -0.032035,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000269028",
+        "gene_symbol": "MTRNR2L12",
+        "hri_interaction_log2fc": -0.631309,
+        "hri_interaction_padj": 2.80038426272148e-07,
+        "max_interaction_padj": 0.0435377108437466,
+        "mean_abs_interaction_log2fc": 0.540071,
+        "oma1_interaction_log2fc": -0.352466,
+        "oma1_interaction_padj": 0.0435377108437466,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 0.114135,
+        "control_oligomycin_padj": 0.372859230354754,
+        "dele1_interaction_log2fc": -0.442055,
+        "dele1_interaction_padj": 0.00629644822802674,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": -0.349127,
+        "dox50_vs_dox0_padj": 0.871326397665272,
+        "gene_id": "ENSG00000212907",
+        "gene_symbol": "MT-ND4L",
+        "hri_interaction_log2fc": -0.56296,
+        "hri_interaction_padj": 0.00024557317003441,
+        "max_interaction_padj": 0.0435377108437466,
+        "mean_abs_interaction_log2fc": 0.465777,
+        "oma1_interaction_log2fc": -0.392317,
+        "oma1_interaction_padj": 0.0435377108437466,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -0.479445,
+        "control_oligomycin_padj": 5.1188111532808e-10,
+        "dele1_interaction_log2fc": 0.316017,
+        "dele1_interaction_padj": 0.0445967151701439,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.11768,
+        "dox50_vs_dox0_padj": 0.999466763361752,
+        "gene_id": "ENSG00000117450",
+        "gene_symbol": "PRDX1",
+        "hri_interaction_log2fc": 0.455392,
+        "hri_interaction_padj": 0.00120168653092801,
+        "max_interaction_padj": 0.0445967151701439,
+        "mean_abs_interaction_log2fc": 0.401761,
+        "oma1_interaction_log2fc": 0.433875,
+        "oma1_interaction_padj": 0.00447429911861794,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": -1.082687,
+        "control_oligomycin_padj": 1.90615414691589e-06,
+        "dele1_interaction_log2fc": 0.881781,
+        "dele1_interaction_padj": 0.0125566924105682,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.059392,
+        "dox50_vs_dox0_padj": null,
+        "gene_id": "ENSG00000118946",
+        "gene_symbol": "PCDH17",
+        "hri_interaction_log2fc": 1.432449,
+        "hri_interaction_padj": 2.38809963109792e-06,
+        "max_interaction_padj": 0.0465824671972054,
+        "mean_abs_interaction_log2fc": 1.050387,
+        "oma1_interaction_log2fc": 0.836931,
+        "oma1_interaction_padj": 0.0465824671972054,
+        "panel_memberships": []
+      },
+      {
+        "control_oligomycin_log2fc": 1.590688,
+        "control_oligomycin_padj": 1.42958907925705e-31,
+        "dele1_interaction_log2fc": -0.820565,
+        "dele1_interaction_padj": 0.0181818697759979,
+        "directional_category": "baseline_induced_attenuated",
+        "dox50_vs_dox0_log2fc": 1.902777,
+        "dox50_vs_dox0_padj": 1.06093594351779e-05,
+        "gene_id": "ENSG00000151012",
+        "gene_symbol": "SLC7A11",
+        "hri_interaction_log2fc": -1.528024,
+        "hri_interaction_padj": 2.42745671553802e-08,
+        "max_interaction_padj": 0.0466369335378205,
+        "mean_abs_interaction_log2fc": 1.03008,
+        "oma1_interaction_log2fc": -0.741649,
+        "oma1_interaction_padj": 0.0466369335378205,
+        "panel_memberships": [
+          "ISR_ATF4_RESPONSE_CANDIDATE"
+        ]
+      },
+      {
+        "control_oligomycin_log2fc": -0.828099,
+        "control_oligomycin_padj": 5.3936932023257e-05,
+        "dele1_interaction_log2fc": 1.014944,
+        "dele1_interaction_padj": 0.000199491505706339,
+        "directional_category": "baseline_repressed_buffered",
+        "dox50_vs_dox0_log2fc": -0.11446,
+        "dox50_vs_dox0_padj": null,
+        "gene_id": "ENSG00000050405",
+        "gene_symbol": "LIMA1",
+        "hri_interaction_log2fc": 0.898097,
+        "hri_interaction_padj": 0.0021241108929685,
+        "max_interaction_padj": 0.0466369335378205,
+        "mean_abs_interaction_log2fc": 0.874018,
+        "oma1_interaction_log2fc": 0.709013,
+        "oma1_interaction_padj": 0.0466369335378205,
+        "panel_memberships": []
+      }
+    ],
+    "thresholds": {
+      "absolute_log2_fold_change_threshold": 0.0,
+      "fdr_threshold": 0.05
+    }
+  },
+  "report_sha256": "9390ae4eade68bdc221c508fc89251808e2e17505419065f808e51ab4fca2432",
+  "schema": "medusa.gse134986.empirical_ri8_pathway_core_and_practical_identifiability.v1",
+  "scientific_scope": {
+    "clinical_use_authorized": false,
+    "mechanistic_validation_claimed": false,
+    "parameter_calibration_performed": false,
+    "statistics_computed_by_medusa": false
+  },
+  "study": "GSE134986"
+}

@@ -1,0 +1,32 @@
+{
+  "workflow_release": "4.93.0-RI4",
+  "historical_method_versions": {
+    "salmon": "0.14.1",
+    "tximport": "1.8.0",
+    "DESeq2": "1.20.0",
+    "reference_assembly": "GRCh38",
+    "ensembl_release": "97"
+  },
+  "historical_options": {
+    "salmon_noLengthCorrection": true,
+    "tximport_settings": "default as described in the publication",
+    "gene_filter": "Manuscript says genes with more than 10 counts; RI4 operationalizes as rowSums(gene-level estimated counts) > 10. Verify against original analysis scripts if recovered.",
+    "multiple_testing": "Benjamini-Hochberg",
+    "deseq2_results_alpha": 0.1,
+    "salmon_library_type": "A (automatic detection; operational choice; original CLI option not verified from the methods text)"
+  },
+  "tools_not_pinned_by_the_paper": {
+    "FastQC": "QC tool added by MEDUSA; version recorded at runtime",
+    "MultiQC": "optional QC summarizer added by MEDUSA; version recorded at runtime",
+    "Python": "orchestration only; version recorded by build environment"
+  },
+  "historical_strict_mode": "Refuses if Salmon, tximport or DESeq2 version differs from the values above. The workflow records the actual reference checksums and all command logs.",
+  "note": "A lock declaration is not proof that these tools are installed or that the external environment has been resolved. Runtime versions and sessionInfo must be included in the reproduction dossier.",
+  "operational_choices_not_confirmed_from_paper": {
+    "salmon_library_type": "-l A (automatic detection); runtime inferred library type must be reviewed",
+    "salmon_index_kmer": 31,
+    "pairwise_design": "separate two-level ~condition fits, matching the five stated supplement comparisons; original script details not recovered",
+    "secondary_factorial": "MEDUSA secondary reanalysis, not a reconstruction of a paper estimand"
+  },
+  "reproduction_claim_boundary": "Historical-strict checks stated versions, reference release and declared workflow settings; it is not claimed bit-for-bit identical to the submitter execution because original command logs, scripts and exact index artifact are unavailable."
+}

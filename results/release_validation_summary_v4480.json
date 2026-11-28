@@ -1,0 +1,25 @@
+{
+  "application_version": "4.48.0",
+  "base_version": "4.47.0",
+  "api_import": "4.48.0 241",
+  "selected_tests": [
+    "tests/test_predictive_contamination_v448.py",
+    "tests/test_predictive_contrasts_v447.py"
+  ],
+  "validation": {
+    "selected_test_count": 7,
+    "selected_test_command": "pytest -q tests/test_predictive_contamination_v448.py tests/test_predictive_contrasts_v447.py",
+    "selected_tests_passed": true,
+    "compileall": true,
+    "api_import_smoke": true,
+    "api_route_count": 241,
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "database_schema_change": false,
+    "external_r_validation_executed": false,
+    "postgresql_live_validation_executed": false,
+    "historical_full_suite_executed": false
+  },
+  "manifest_sha256_entries": 643,
+  "zip_sha256": "c35747cf6b85603c1f600c61ffd90c56f79cc3494cafc32377c966fbabd1ef96",
+  "zip_size_bytes": 1384132
+}

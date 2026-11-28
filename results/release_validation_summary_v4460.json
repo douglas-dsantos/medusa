@@ -1,0 +1,25 @@
+{
+  "application_version": "4.46.0",
+  "base_version": "4.45.0",
+  "api_import": "4.46.0 241",
+  "selected_tests": [
+    "tests/test_predictive_vector_v446.py",
+    "tests/test_predictive_stitch_sensitivity_v445.py"
+  ],
+  "validation": {
+    "selected_test_count": 9,
+    "selected_test_command": "pytest -q tests/test_predictive_vector_v446.py tests/test_predictive_stitch_sensitivity_v445.py",
+    "selected_tests_passed": true,
+    "compileall": true,
+    "api_import_smoke": true,
+    "api_route_count": 241,
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "database_schema_change": false,
+    "external_r_validation_executed": false,
+    "postgresql_live_validation_executed": false,
+    "historical_full_suite_executed": false
+  },
+  "manifest_sha256_entries": 631,
+  "zip_sha256": "cc697fa41d75a98f5b62c493da61fbfc68a9f212d5e3479fad95278a05d3d912",
+  "zip_size_bytes": 1374729
+}

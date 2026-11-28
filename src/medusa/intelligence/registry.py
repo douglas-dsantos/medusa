@@ -1,0 +1,88 @@
+from __future__ import annotations
+
+ENGINE_REGISTRY = [
+    {
+        "engine_name": "age",
+        "title": "Age-associated pattern explorer",
+        "purpose": "Exploratory cross-sectional association of registered features with chronological age.",
+        "required_scale": ["organism", "target variable scale varies by feature"],
+        "minimum_subjects": 10,
+        "minimum_subjects_note": "Prototype exploratory guardrail, not a formal sample-size calculation.",
+        "output": "Spearman associations per feature with Benjamini-Hochberg q-values",
+        "prohibited_interpretations": ["biological-age estimate", "organ-age estimate", "causal effect", "rejuvenation"],
+    },
+    {
+        "engine_name": "molecular",
+        "title": "Molecular profile",
+        "purpose": "Descriptive summaries of numeric molecular-scale measurements.",
+        "required_scale": ["molecular"],
+        "minimum_subjects": 1,
+        "output": "Per-variable distributions and data coverage",
+        "prohibited_interpretations": ["pathway activation", "molecular age", "mechanism causality"],
+    },
+    {
+        "engine_name": "cell",
+        "title": "Cell profile",
+        "purpose": "Descriptive summaries of cellular-scale numeric features and optional validated composition arithmetic.",
+        "required_scale": ["cellular"],
+        "minimum_subjects": 1,
+        "output": "Feature summaries; optional Shannon/Simpson composition diversity",
+        "prohibited_interpretations": ["cell identity", "senescence diagnosis", "stemness", "cell health"],
+    },
+    {
+        "engine_name": "tissue",
+        "title": "Tissue profile",
+        "purpose": "Descriptive summaries of tissue-scale numeric features and within-subject trend summaries.",
+        "required_scale": ["tissue"],
+        "minimum_subjects": 1,
+        "output": "Feature distributions and optional units-per-day slopes",
+        "prohibited_interpretations": ["histological grade", "fibrosis grade", "regeneration status"],
+    },
+    {
+        "engine_name": "organ",
+        "title": "Domain coverage profile",
+        "purpose": "Describe which biological measurement scales are available for one biological domain.",
+        "required_scale": ["any registered scale"],
+        "minimum_subjects": 1,
+        "output": "Scale coverage and counts, without a composite score",
+        "prohibited_interpretations": ["organ health score", "organ age", "organ completeness"],
+    },
+    {
+        "engine_name": "network",
+        "title": "Exploratory network associations",
+        "purpose": "Cross-sectional pairwise Spearman associations between registered variables matched by subject and collection date.",
+        "required_scale": ["multiple registered scales permitted"],
+        "minimum_subjects": 10,
+        "minimum_subjects_note": "Prototype exploratory guardrail, not a formal sample-size calculation.",
+        "output": "Pairwise correlations and Benjamini-Hochberg q-values",
+        "prohibited_interpretations": ["causal edge", "direction of influence", "inter-organ mechanism"],
+    },
+    {
+        "engine_name": "longitudinal",
+        "title": "Within-subject longitudinal trajectory explorer",
+        "purpose": "Descriptive trajectories for repeated valid measurements of the same variable within participants over elapsed calendar time.",
+        "required_scale": ["any registered numeric scale"],
+        "minimum_timepoints_per_subject": 3,
+        "aggregation_unit": "participant",
+        "output": "Per-participant OLS slopes and participant-level bootstrap interval; optional Gaussian linear mixed-effects fixed time coefficient",
+        "estimands": ["within_person_change", "population_average_change"],
+        "models": ["individual_ols", "mixed_effects_random_intercept", "mixed_effects_random_intercept_slope"],
+        "minimum_mixed_model_groups": 5,
+        "minimum_mixed_model_note": "Prototype optimizer guardrail, not a formal sample-size calculation.",
+        "prohibited_interpretations": ["biological aging rate", "organ age", "health improvement/deterioration without variable-specific direction context", "causal effect", "treatment response", "rejuvenation"],
+        "limitations": ["no imputation", "no dropout correction", "no mechanistic dynamics", "no adjustment for time-varying confounding", "descriptive residual checks only"],
+    },
+    {
+        "engine_name": "causal",
+        "title": "Causal hypothesis readiness",
+        "purpose": "Structural checks and documentation checklist for a proposed causal DAG.",
+        "required_scale": ["registered numeric measurements are linked as context only"],
+        "minimum_subjects": 1,
+        "output": "DAG validation and human-review readiness checklist",
+        "prohibited_interpretations": ["causal effect", "identified adjustment set", "proof of causality"],
+    },
+]
+
+
+def get_engine_registry() -> list[dict]:
+    return [dict(item) for item in ENGINE_REGISTRY]

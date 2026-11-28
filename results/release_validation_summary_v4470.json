@@ -1,0 +1,25 @@
+{
+  "application_version": "4.47.0",
+  "base_version": "4.46.0",
+  "api_import": "4.47.0 241",
+  "selected_tests": [
+    "tests/test_predictive_contrasts_v447.py",
+    "tests/test_predictive_vector_v446.py"
+  ],
+  "validation": {
+    "selected_test_count": 7,
+    "selected_test_command": "pytest -q tests/test_predictive_contrasts_v447.py tests/test_predictive_vector_v446.py",
+    "selected_tests_passed": true,
+    "compileall": true,
+    "api_import_smoke": true,
+    "api_route_count": 241,
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "database_schema_change": false,
+    "external_r_validation_executed": false,
+    "postgresql_live_validation_executed": false,
+    "historical_full_suite_executed": false
+  },
+  "manifest_sha256_entries": 637,
+  "zip_sha256": "aea26bd1d8ab8b3c4fa6ed8ec28265e804c26b958e3f659d33a98521669f6c1f",
+  "zip_size_bytes": 1379404
+}

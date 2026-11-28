@@ -1,0 +1,15 @@
+{
+  "all_expected_modules_registered": true,
+  "all_required_routes_mounted": true,
+  "biological_module_count": 10,
+  "clinical_use_authorized": false,
+  "core_version_preserved": true,
+  "data_scope": "synthetic_only",
+  "integrated_model_count": 3,
+  "integrated_models_experimental": true,
+  "integration_release": "4.93.0-RI2",
+  "lineage_table_registered": true,
+  "migration_present": true,
+  "passed": true,
+  "persistence_table_registered": true
+}

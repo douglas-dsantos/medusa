@@ -1,0 +1,28 @@
+### Create a synthetic shared-control robustness benchmark
+POST http://localhost:8000/biological-network/evidence-synthesis/robustness-benchmarks
+Content-Type: application/json
+Authorization: Bearer {{curator_token}}
+
+{
+  "benchmark_id": "ROBUST-SHARED-CONTROL-001",
+  "configuration": {
+    "number_of_studies": 8,
+    "replications": 1000,
+    "true_mean": 0.5,
+    "true_tau_squared": 0.25,
+    "within_study_se_design": "heterogeneous",
+    "min_within_study_se": 0.25,
+    "max_within_study_se": 1.0,
+    "effect_distribution": "skew_normal",
+    "skew_normal_shape": 6,
+    "sampling_distribution": "student_t",
+    "sampling_t_df": 5,
+    "within_study_dependence": "shared_control_two_arm",
+    "shared_control_correlation": 0.5,
+    "seed": 20261107
+  }
+}
+
+### Retrieve the immutable benchmark
+GET http://localhost:8000/biological-network/evidence-synthesis/robustness-benchmarks/ROBUST-SHARED-CONTROL-001
+Authorization: Bearer {{viewer_token}}

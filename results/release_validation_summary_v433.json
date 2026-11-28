@@ -1,0 +1,77 @@
+{
+  "application_version": "4.33.0",
+  "base_version": "4.32.0",
+  "release_name": "Predictive Confidence Distributions & Coverage-Distribution Diagnostics",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "database_schema_change": false,
+  "focused_validation": {
+    "new_predictive_module_tests": 8,
+    "prior_synthesis_domain_tests": 13,
+    "compatibility_tests": 39,
+    "isolated_api_persistence_test": 1,
+    "total_passed": 61,
+    "execution_mode": "grouped",
+    "full_historical_suite": "not run"
+  },
+  "compilation": {
+    "src": "passed",
+    "tests": "passed",
+    "alembic": "passed",
+    "scripts": "passed"
+  },
+  "database": {
+    "fresh_sqlite_upgrade": "passed",
+    "alembic_check": "no new upgrade operations detected",
+    "sqlite_integrity_check": "ok",
+    "foreign_key_check": "no violations",
+    "postgresql_live_validation": "not executed; no psql/server configured"
+  },
+  "predictive_draw_benchmark": {
+    "draws_per_method": 100000,
+    "study_count": 4,
+    "runtime_seconds": 2.494,
+    "seed": 20261114,
+    "result_file": "results/v433_predictive_distribution_100k_fixture.json",
+    "interpretation": "synthetic computational fixture, not scientific validation"
+  },
+  "coverage_campaigns": {
+    "broad_pilot": {
+      "scenario_count": 9,
+      "outer_replications_per_scenario": 20,
+      "predictive_draws_per_method": 2000,
+      "valid_outer_datasets": 180,
+      "outer_failures": 0,
+      "result_file": "results/v433_predictive_coverage_distribution_pilot.json",
+      "status": "functional exploratory pilot; not nominal coverage validation"
+    },
+    "focused_subset": {
+      "scenario_count": 4,
+      "outer_replications_per_scenario": 90,
+      "predictive_draws_per_method": 2000,
+      "valid_outer_datasets": 360,
+      "outer_failures": 0,
+      "estimated_predictive_draw_units": 1440000,
+      "budget_limit": 1500000,
+      "result_file": "results/v433_predictive_coverage_highrep_subset.json",
+      "status": "higher-replication pilot; not nominal coverage validation"
+    }
+  },
+  "cli_smoke_test": {
+    "status": "passed",
+    "scenarios": 1,
+    "outer_replications": 10,
+    "valid_outer_replications": 10,
+    "failures": 0
+  },
+  "external_validation": {
+    "edgemeta_r": "not executed; R/Rscript unavailable",
+    "independent_external_package_validation": "pending"
+  },
+  "release_boundaries": {
+    "synthetic_only": true,
+    "clinical_use_authorized": false,
+    "production_pooling_authorized": false,
+    "observed_evidence_api_added": false,
+    "database_schema_change": false
+  }
+}

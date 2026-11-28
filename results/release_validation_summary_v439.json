@@ -1,0 +1,73 @@
+{
+  "application_version": "4.39.0",
+  "base_version": "4.38.0",
+  "release_name": "Monte Carlo Precision Governance & Adaptive Campaign Execution",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "database_schema_change": false,
+  "public_api_route_change": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "selected_pytest_tests_collected": 105,
+  "selected_pytest_tests_passed": 105,
+  "test_execution_groups": {
+    "precision_and_design": 19,
+    "predictive_methods_v436_v433_v434": 30,
+    "data_core_and_operations_compatibility": 39,
+    "predictive_calibration_v435": 8,
+    "interval_coverage_v431": 4,
+    "joint_bootstrap_intervals_v432": 5
+  },
+  "full_historical_suite_executed_as_single_run": false,
+  "python_compileall_passed": true,
+  "sqlite_fresh_upgrade_passed": true,
+  "alembic_check_no_new_operations": true,
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "postgresql_live_validation_executed": false,
+  "rscript_available": false,
+  "external_r_validation_executed": false,
+  "predictive_method_smoke_test": {
+    "synthetic_datasets": 1,
+    "study_count": 3,
+    "methods_executed": 10,
+    "all_crps_finite": true,
+    "all_interval_widths_finite": true,
+    "elapsed_seconds": 0.04467589399996541,
+    "interpretation": "single synthetic execution smoke test; not coverage calibration or method validation"
+  },
+  "precision_plan": {
+    "scenario_count": 72,
+    "method_count": 10,
+    "confidence_levels": [
+      95
+    ],
+    "monitored_endpoint_count": 720,
+    "familywise_alpha": 0.05,
+    "target_half_width": 0.05,
+    "worst_case_empirical_bernstein_replications_per_endpoint": 8441,
+    "fixed_look_normal_approx_replications_per_endpoint_nonsequential": 1583,
+    "max_outer_replications_per_scenario": 10000,
+    "worst_case_plan_feasible_under_configured_cap": true,
+    "planned_total_outer_datasets_at_worst_case_bound": 607752,
+    "estimated_draw_units_per_dataset": 16440,
+    "estimated_total_draw_units_at_worst_case_precision": 9991442880,
+    "estimated_total_draw_units_at_configured_cap": 11836800000
+  },
+  "campaign_shard_plan_smoke_test": "passed; 3 shards, partitioned study counts [3,20], [5,30], [10,100]",
+  "resume_and_integrity_checks": "passed in deterministic tests; report/checkpoint hash mismatch and precision-config mismatch are rejected",
+  "precision_gate_scope": "mean conditional coverage only; bounded empirical-Bernstein bounds with alpha spending over all looks, tails and familywise endpoints",
+  "continuous_metric_mcse": "descriptive only; CRPS/width do not drive sequential stopping",
+  "fit_failure_guard": "any fit failure, inconsistent completed/valid/failure accounting, or mismatch between endpoint observation count and scenario valid count blocks precision promotion for that scenario",
+  "performance_metrics": "wall time, datasets per second, checkpoint flush count, Python/platform/CPU; peak RSS not collected",
+  "release_caveats": [
+    "The 72-scenario, 10,000-replication template is prepared; it has not been executed in full.",
+    "Worst-case empirical-Bernstein sample-size planning is conservative and does not guarantee predictive-method validity.",
+    "Fixed-look normal sample-size approximation is planning-only and is not the sequential stopping guarantee.",
+    "The alpha-spending guarantee assumes independent outer replications within each scenario and applies only to mean conditional-coverage endpoints.",
+    "Continuous metric MCSEs are descriptive and have no repeated-look confidence guarantee.",
+    "No PostgreSQL live validation was performed.",
+    "R reference scripts were inherited from V4.38 but no Rscript was available; external validation was not run.",
+    "Full historical suite was not run; selected modules were executed in smaller groups due process time limits."
+  ]
+}

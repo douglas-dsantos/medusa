@@ -1,0 +1,10 @@
+### Create immutable preflight package from a frozen selection snapshot
+POST {{base_url}}/biological-network/evidence-synthesis/selection-snapshots/{{snapshot_id}}/preflight
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"package_id":"SYNTH-PREFLIGHT-001"}
+
+### Retrieve package and verify digest
+GET {{base_url}}/biological-network/evidence-synthesis/preflight-packages/SYNTH-PREFLIGHT-001
+Authorization: Bearer {{token}}

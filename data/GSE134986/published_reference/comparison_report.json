@@ -1,0 +1,99 @@
+{
+  "study": "GSE134986",
+  "paper": "Guo et al., Nature 2020, DOI 10.1038/s41586-020-2078-2",
+  "comparisons": {
+    "1": {
+      "status": "compared",
+      "label": "WT DOX 50 vs DOX 0; n=2 each",
+      "metrics": {
+        "common_gene_count": 11636,
+        "reference_only_gene_count": 828,
+        "computed_only_gene_count": 389,
+        "log2fc_spearman_rho": 0.8977408309289707,
+        "gene_identifier_policy": "Ensembl stable gene IDs are compared after stripping only the terminal numeric version suffix; other identifiers are preserved.",
+        "log2fc_mean_absolute_difference": 0.1334316442324682,
+        "direction_concordance_nonzero": 0.9289274664833276,
+        "reference_significant_gene_count_fdr05": 41,
+        "computed_significant_gene_count_fdr05": 26,
+        "significant_gene_jaccard_fdr05": 0.425531914893617,
+        "comparison_is_diagnostic_only": true,
+        "interpretation": "No universal pass threshold is applied. Differences can reflect version, annotation, quantification, filtering, or design."
+      }
+    },
+    "2": {
+      "status": "compared",
+      "label": "Control oligomycin vs untreated; n=3 each",
+      "metrics": {
+        "common_gene_count": 12751,
+        "reference_only_gene_count": 2474,
+        "computed_only_gene_count": 516,
+        "log2fc_spearman_rho": 0.7780732695036723,
+        "gene_identifier_policy": "Ensembl stable gene IDs are compared after stripping only the terminal numeric version suffix; other identifiers are preserved.",
+        "log2fc_mean_absolute_difference": 0.27301052003204995,
+        "direction_concordance_nonzero": 0.8494235746215983,
+        "reference_significant_gene_count_fdr05": 544,
+        "computed_significant_gene_count_fdr05": 659,
+        "significant_gene_jaccard_fdr05": 0.5542635658914729,
+        "comparison_is_diagnostic_only": true,
+        "interpretation": "No universal pass threshold is applied. Differences can reflect version, annotation, quantification, filtering, or design."
+      }
+    },
+    "5": {
+      "status": "compared",
+      "label": "OMA1-KD oligomycin vs untreated; n=3 each",
+      "metrics": {
+        "common_gene_count": 12854,
+        "reference_only_gene_count": 2371,
+        "computed_only_gene_count": 542,
+        "log2fc_spearman_rho": 0.7009052801817207,
+        "gene_identifier_policy": "Ensembl stable gene IDs are compared after stripping only the terminal numeric version suffix; other identifiers are preserved.",
+        "log2fc_mean_absolute_difference": 0.25394068339689313,
+        "direction_concordance_nonzero": 0.811731756651626,
+        "reference_significant_gene_count_fdr05": 18,
+        "computed_significant_gene_count_fdr05": 39,
+        "significant_gene_jaccard_fdr05": 0.16326530612244897,
+        "comparison_is_diagnostic_only": true,
+        "interpretation": "No universal pass threshold is applied. Differences can reflect version, annotation, quantification, filtering, or design."
+      }
+    },
+    "6": {
+      "status": "compared",
+      "label": "DELE1-KD oligomycin vs untreated; n=3 each",
+      "metrics": {
+        "common_gene_count": 12862,
+        "reference_only_gene_count": 2363,
+        "computed_only_gene_count": 557,
+        "log2fc_spearman_rho": 0.7318414990026896,
+        "gene_identifier_policy": "Ensembl stable gene IDs are compared after stripping only the terminal numeric version suffix; other identifiers are preserved.",
+        "log2fc_mean_absolute_difference": 0.30080365911026086,
+        "direction_concordance_nonzero": 0.824133105271342,
+        "reference_significant_gene_count_fdr05": 662,
+        "computed_significant_gene_count_fdr05": 58,
+        "significant_gene_jaccard_fdr05": 0.05263157894736842,
+        "comparison_is_diagnostic_only": true,
+        "interpretation": "No universal pass threshold is applied. Differences can reflect version, annotation, quantification, filtering, or design."
+      }
+    },
+    "7": {
+      "status": "compared",
+      "label": "HRI-KD oligomycin vs untreated; n=3 each",
+      "metrics": {
+        "common_gene_count": 12976,
+        "reference_only_gene_count": 2249,
+        "computed_only_gene_count": 571,
+        "log2fc_spearman_rho": 0.7117307657570207,
+        "gene_identifier_policy": "Ensembl stable gene IDs are compared after stripping only the terminal numeric version suffix; other identifiers are preserved.",
+        "log2fc_mean_absolute_difference": 0.2739239948165277,
+        "direction_concordance_nonzero": 0.8188193588162762,
+        "reference_significant_gene_count_fdr05": 35,
+        "computed_significant_gene_count_fdr05": 22,
+        "significant_gene_jaccard_fdr05": 0.5,
+        "comparison_is_diagnostic_only": true,
+        "interpretation": "No universal pass threshold is applied. Differences can reflect version, annotation, quantification, filtering, or design."
+      }
+    }
+  },
+  "all_comparisons_completed": true,
+  "pass_fail_threshold": "none_predeclared",
+  "warning": "Similarity is not proof of biological validity; discrepancies must be investigated, not tuned away."
+}

@@ -1,0 +1,18 @@
+### Create deterministic synthetic profile-likelihood benchmark
+POST http://localhost:8000/biological-network/evidence-synthesis/profile-likelihood-benchmarks
+Content-Type: application/json
+Authorization: Bearer {{CURATOR_TOKEN}}
+
+{
+  "benchmark_id": "PROFILE-REML-20261107-001",
+  "configuration": {
+    "fixture_id": "MEDUSA-PROFILE-REML-CS-20261107-01",
+    "confidence_level": 95,
+    "profile_grid_points": 31,
+    "joint_grid_points": 11
+  }
+}
+
+### Retrieve immutable benchmark
+GET http://localhost:8000/biological-network/evidence-synthesis/profile-likelihood-benchmarks/PROFILE-REML-20261107-001
+Authorization: Bearer {{VIEWER_TOKEN}}

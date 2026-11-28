@@ -1,0 +1,25 @@
+{
+  "application_version": "4.53.0",
+  "base_version": "4.52.0",
+  "api_import": "4.53.0 241",
+  "selected_tests": [
+    "tests/test_predictive_governance_v453.py",
+    "tests/test_predictive_scope_stress_v452.py"
+  ],
+  "validation": {
+    "selected_test_count": 8,
+    "selected_test_command": "pytest -q tests/test_predictive_governance_v453.py tests/test_predictive_scope_stress_v452.py",
+    "selected_tests_passed": true,
+    "compileall": true,
+    "api_import_smoke": true,
+    "api_route_count": 241,
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "database_schema_change": false,
+    "external_r_validation_executed": false,
+    "postgresql_live_validation_executed": false,
+    "historical_full_suite_executed": false
+  },
+  "manifest_sha256_entries": 673,
+  "zip_sha256": "dbcb6015064f13e4458c8bd5be6ddd606e9d4d92d754bb5095fa1f2d29b2d594",
+  "zip_size_bytes": 1407958
+}

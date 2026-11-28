@@ -1,0 +1,263 @@
+{
+  "study": "GSE134986",
+  "baseline_mode": "historical-strict",
+  "comparison_mode": "modern-reanalysis",
+  "baseline_software_versions": {
+    "R": "3.5.1",
+    "tximport": "1.8.0",
+    "DESeq2": "1.20.0"
+  },
+  "comparison_software_versions": {
+    "R": "4.5.3",
+    "tximport": "1.38.2",
+    "DESeq2": "1.50.2"
+  },
+  "fdr_threshold": 0.05,
+  "all_contrasts_compared": true,
+  "contrasts_compared_count": 14,
+  "min_spearman_rho": 0.9999999851787932,
+  "min_significant_jaccard": 1.0,
+  "max_abs_log2fc_delta_across_contrasts": 0.11580775019229961,
+  "contrasts": {
+    "supp_table_1_dox50_vs_dox0.csv": {
+      "status": "compared",
+      "label": "Paper Contrast 1: WT DOX 50 vs DOX 0",
+      "metrics": {
+        "common_gene_count": 12025,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999996911703,
+        "log2fc_pearson_r": 1.0,
+        "log2fc_mean_abs_diff": 1.0603132879956165e-11,
+        "log2fc_max_abs_diff": 1.2620819944686446e-07,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 26,
+        "comparison_significant_count": 26,
+        "significant_jaccard": 1.0
+      }
+    },
+    "supp_table_2_control_oligomycin_vs_untreated.csv": {
+      "status": "compared",
+      "label": "Paper Contrast 2: Control oligomycin vs untreated",
+      "metrics": {
+        "common_gene_count": 13267,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 1.0,
+        "log2fc_pearson_r": 1.0,
+        "log2fc_mean_abs_diff": 1.6160627898503673e-13,
+        "log2fc_max_abs_diff": 1.5603690006749105e-09,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 663,
+        "comparison_significant_count": 663,
+        "significant_jaccard": 1.0
+      }
+    },
+    "supp_table_5_oma1_kd_oligomycin_vs_untreated.csv": {
+      "status": "compared",
+      "label": "Paper Contrast 5: OMA1-KD oligomycin vs untreated",
+      "metrics": {
+        "common_gene_count": 13396,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999999937602,
+        "log2fc_pearson_r": 0.9999999999999999,
+        "log2fc_mean_abs_diff": 2.2103892883043112e-11,
+        "log2fc_max_abs_diff": 1.4538960257937106e-07,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 39,
+        "comparison_significant_count": 39,
+        "significant_jaccard": 1.0
+      }
+    },
+    "supp_table_6_dele1_kd_oligomycin_vs_untreated.csv": {
+      "status": "compared",
+      "label": "Paper Contrast 6: DELE1-KD oligomycin vs untreated",
+      "metrics": {
+        "common_gene_count": 13419,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999999875846,
+        "log2fc_pearson_r": 1.0,
+        "log2fc_mean_abs_diff": 3.4306792844114847e-11,
+        "log2fc_max_abs_diff": 1.6232988697684192e-07,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 61,
+        "comparison_significant_count": 61,
+        "significant_jaccard": 1.0
+      }
+    },
+    "supp_table_7_hri_kd_oligomycin_vs_untreated.csv": {
+      "status": "compared",
+      "label": "Paper Contrast 7: HRI-KD oligomycin vs untreated",
+      "metrics": {
+        "common_gene_count": 13547,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999999987934,
+        "log2fc_pearson_r": 0.9999999999988929,
+        "log2fc_mean_abs_diff": 8.431204405235744e-09,
+        "log2fc_max_abs_diff": 0.00011419820210178955,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 22,
+        "comparison_significant_count": 22,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_baseline_OMA1_KD_vs_control.csv": {
+      "status": "compared",
+      "label": "Factorial Baseline: OMA1-KD vs control",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999988220318,
+        "log2fc_pearson_r": 0.9999999952883243,
+        "log2fc_mean_abs_diff": 8.498401960780438e-07,
+        "log2fc_max_abs_diff": 0.00995075648459931,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 6,
+        "comparison_significant_count": 6,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_baseline_DELE1_KD_vs_control.csv": {
+      "status": "compared",
+      "label": "Factorial Baseline: DELE1-KD vs control",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 1.0,
+        "log2fc_pearson_r": 0.999999469530815,
+        "log2fc_mean_abs_diff": 7.929065451675528e-06,
+        "log2fc_max_abs_diff": 0.11580775019229961,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 96,
+        "comparison_significant_count": 96,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_baseline_HRI_KD_vs_control.csv": {
+      "status": "compared",
+      "label": "Factorial Baseline: HRI-KD vs control",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999989716152,
+        "log2fc_pearson_r": 0.9999999975501159,
+        "log2fc_mean_abs_diff": 7.159221297377264e-07,
+        "log2fc_max_abs_diff": 0.005877309406809972,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 6,
+        "comparison_significant_count": 6,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_oligomycin_effect_OMA1_KD.csv": {
+      "status": "compared",
+      "label": "Factorial Oligomycin Effect: OMA1-KD",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999992707818,
+        "log2fc_pearson_r": 0.9999999989503741,
+        "log2fc_mean_abs_diff": 4.244389546034178e-07,
+        "log2fc_max_abs_diff": 0.003980843709300075,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 14,
+        "comparison_significant_count": 14,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_oligomycin_effect_DELE1_KD.csv": {
+      "status": "compared",
+      "label": "Factorial Oligomycin Effect: DELE1-KD",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999997132989,
+        "log2fc_pearson_r": 0.9999999820951093,
+        "log2fc_mean_abs_diff": 1.6976426548930654e-06,
+        "log2fc_max_abs_diff": 0.02099781105686027,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 499,
+        "comparison_significant_count": 499,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_oligomycin_effect_HRI_KD.csv": {
+      "status": "compared",
+      "label": "Factorial Oligomycin Effect: HRI-KD",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999980336036,
+        "log2fc_pearson_r": 0.9999999981378169,
+        "log2fc_mean_abs_diff": 6.920332387101959e-07,
+        "log2fc_max_abs_diff": 0.004886460951939897,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 33,
+        "comparison_significant_count": 33,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_interaction_OMA1_KD.csv": {
+      "status": "compared",
+      "label": "Factorial Interaction: OMA1-KD x oligomycin",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999999158596,
+        "log2fc_pearson_r": 0.9999999998664022,
+        "log2fc_mean_abs_diff": 1.8644313754740853e-07,
+        "log2fc_max_abs_diff": 0.0022662038316659805,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 66,
+        "comparison_significant_count": 66,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_interaction_DELE1_KD.csv": {
+      "status": "compared",
+      "label": "Factorial Interaction: DELE1-KD x oligomycin",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999988220318,
+        "log2fc_pearson_r": 0.999999987410784,
+        "log2fc_mean_abs_diff": 1.718039257924907e-06,
+        "log2fc_max_abs_diff": 0.023822253136960292,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 275,
+        "comparison_significant_count": 275,
+        "significant_jaccard": 1.0
+      }
+    },
+    "factorial_interaction_HRI_KD.csv": {
+      "status": "compared",
+      "label": "Factorial Interaction: HRI-KD x oligomycin",
+      "metrics": {
+        "common_gene_count": 15674,
+        "baseline_only_gene_count": 0,
+        "comparison_only_gene_count": 0,
+        "log2fc_spearman_rho": 0.9999999851787932,
+        "log2fc_pearson_r": 0.9999999987515475,
+        "log2fc_mean_abs_diff": 7.152910519767529e-07,
+        "log2fc_max_abs_diff": 0.005786674660192202,
+        "direction_concordance_nonzero": 1.0,
+        "baseline_significant_count": 125,
+        "comparison_significant_count": 125,
+        "significant_jaccard": 1.0
+      }
+    }
+  },
+  "epistemological_note": "Cross-version concordance quantifies statistical toolchain sensitivity on fixed Salmon counts; it does not establish biological validity or authorize clinical/MQC calibration use.",
+  "clinical_use_authorized": false
+}

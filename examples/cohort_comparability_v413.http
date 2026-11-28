@@ -1,0 +1,68 @@
+### Create a curated tissue cross-reference candidate
+POST http://localhost:8000/biological-network/context-ontology-mappings
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "mapping_id": "MAP-DEMO-TISSUE-001",
+  "mapping_kind": "tissue",
+  "source_namespace": "LOCAL_TEST",
+  "source_identifier": "LIVER_TERM",
+  "source_label": "Synthetic liver term",
+  "target_namespace": "UBERON",
+  "target_identifier": "0002107",
+  "target_label": "liver",
+  "mapping_relation": "exact",
+  "source_reference": "SYNTHETIC-DEMO-ONLY"
+}
+
+### Independent curator review (must be a different user)
+POST http://localhost:8000/biological-network/context-ontology-mappings/MAP-DEMO-TISSUE-001/reviews
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "decision": "accepted",
+  "notes": "Demonstration only; confirm exact ontology accession and release before real use."
+}
+
+### Attach aggregate cohort flow to an existing evidence record
+POST http://localhost:8000/biological-network/evidence/{{evidence_id}}/cohort-flow
+Authorization: Bearer {{researcher_token}}
+Content-Type: application/json
+
+{
+  "flow_id": "FLOW-DEMO-001",
+  "cohort_code": "COHORT-SYNTHETIC-001",
+  "temporal_design": "longitudinal",
+  "screened_n": 120,
+  "eligible_n": 110,
+  "enrolled_n": 100,
+  "baseline_n": 96,
+  "followed_up_n": 90,
+  "completed_n": 84,
+  "analyzed_n": 80,
+  "missingness_by_variable": {
+    "SYNTHETIC_FEATURE": {
+      "missing_count": 12,
+      "denominator": 96,
+      "reason": "assay_failure"
+    }
+  },
+  "missingness_mechanism": "not_reported",
+  "denominator_notes": "Synthetic aggregate counts only."
+}
+
+### Compare two evidence contexts (curator/admin)
+POST http://localhost:8000/biological-network/cohort-comparability/assessments
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "evidence_ids": ["{{evidence_id_a}}", "{{evidence_id_b}}"],
+  "include_cohort_flow": true
+}
+
+### Read immutable assessment
+GET http://localhost:8000/biological-network/cohort-comparability/assessments/{{assessment_id}}
+Authorization: Bearer {{viewer_token}}

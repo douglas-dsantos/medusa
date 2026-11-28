@@ -1,0 +1,28 @@
+{
+  "allowed_use": [
+    "descriptive_qc",
+    "exploratory_expression_signature_scoring"
+  ],
+  "dataset": "GSE134986",
+  "gene_annotation_source": "GRCh38 Ensembl 97 GTF gene_annotation.tsv",
+  "log2_matrix": {
+    "data_level": "log2_normalized",
+    "filename": "combined_log2_normalized_expression.csv",
+    "md5": "f02160d41b2a03c8cdfe5705b9486709",
+    "sha256": "20e8ca3bcd3e1191716cbdceca78ed7342ac43a1a30e739cdbe5f655ba7814b7",
+    "size_bytes": 7382736,
+    "transformation": "log2(x+1)"
+  },
+  "normalized_matrix": {
+    "data_level": "normalized_counts",
+    "filename": "combined_normalized_counts.csv",
+    "md5": "d707c079ec7ec6df57f70127c5189aae",
+    "sha256": "7c2dc56335ea83c0755b9e7829b1fb6a63125b9eeece5cfe7c6bd52626c96b7f",
+    "size_bytes": 5275930
+  },
+  "prohibited_use": [
+    "DESeq2_raw_count_input",
+    "raw_count_model_fitting",
+    "automatic_MQC_parameter_calibration"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cell_context_mismatch": {},
+  "cell_context_mismatch_requires_manual_review": false,
+  "duplicate_gsm": [],
+  "expected_sample_count": 28,
+  "missing_gsm": [],
+  "observed_sample_count": 28,
+  "organism_mismatch": {},
+  "passed": true,
+  "title_mismatch": {},
+  "unexpected_gsm": [],
+  "unique_gsm_count": 28
+}

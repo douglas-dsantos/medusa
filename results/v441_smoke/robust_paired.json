@@ -1,0 +1,1589 @@
+{
+  "schema": "medusa.v441.robust-paired-comparison.v1",
+  "application_version": "4.41.0",
+  "method_version": "1.0.0",
+  "baseline_method": "pcd_full",
+  "comparison_count": 18,
+  "family_comparison_count": 18,
+  "nominal_alpha": 0.05,
+  "per_comparison_alpha": 0.002777777777777778,
+  "metrics": [
+    "crps",
+    "interval_width"
+  ],
+  "bootstrap_reps": 2000,
+  "trim_proportion": 0.2,
+  "comparisons": [
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "nagashima_parametric_bootstrap",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.03861657404311626,
+        "mean_sample_sd": 0.042613292835209926,
+        "mean_outer_mcse": 0.009528621952463413,
+        "median_difference": 0.03308900386079269,
+        "median_absolute_deviation_raw": 0.02180792766744616,
+        "median_absolute_deviation_normal_scaled": 0.03233243355975567,
+        "trimmed_mean_difference": 0.033400452630794934,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.0326841292925724,
+        "sign_test": {
+          "positive_count": 17,
+          "negative_count": 3,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.0025768280029296875,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 0.001081532116911088,
+          "upper": 0.06984355116101848,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1747204604,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 0.013581240771490161,
+            "upper": 0.06965172663765143,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 0.008218527634231476,
+            "upper": 0.0675929299436022,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 0.012172328911484127,
+            "upper": 0.06452305859747984,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 1.1045356553001262,
+          "sample_excess_kurtosis": 2.00115400573128,
+          "absolute_q99_to_absolute_median_ratio": 4.447512061293363,
+          "maximum_absolute_deviation_over_scaled_mad": 3.789132213054516,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.046382904052734375,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "pcd_fixed",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -0.040779553741862144,
+        "mean_sample_sd": 0.06392984944668735,
+        "mean_outer_mcse": 0.014295148915412023,
+        "median_difference": -0.05353864305881434,
+        "median_absolute_deviation_raw": 0.038550473738725305,
+        "median_absolute_deviation_normal_scaled": 0.05715493236503413,
+        "trimmed_mean_difference": -0.044396847571923546,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -0.0419903276633841,
+        "sign_test": {
+          "positive_count": 6,
+          "negative_count": 14,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.11531829833984375,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -0.09089739823208581,
+          "upper": 0.004563361772501717,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1882622313,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -0.0788482037759933,
+            "upper": 0.0016336777469587076,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -0.08503220541385426,
+            "upper": 0.0036439314354893416,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -0.07881541279344766,
+            "upper": 0.0033309773499564524,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.12394933485169338,
+          "sample_excess_kurtosis": 0.7203460631533622,
+          "absolute_q99_to_absolute_median_ratio": 2.57299090261766,
+          "maximum_absolute_deviation_over_scaled_mad": 2.541916245042059,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 1.0,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "hts_dl_t_k_minus_2",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.0857838356979608,
+        "mean_sample_sd": 0.11313308397476485,
+        "mean_outer_mcse": 0.02529732662717663,
+        "median_difference": 0.060341502805576264,
+        "median_absolute_deviation_raw": 0.06979117001258764,
+        "median_absolute_deviation_normal_scaled": 0.10347238866066243,
+        "trimmed_mean_difference": 0.07646634097245417,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.07992922877707656,
+        "sign_test": {
+          "positive_count": 15,
+          "negative_count": 5,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.04138946533203125,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -0.00414458533725931,
+          "upper": 0.192734753163331,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1577516991,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 0.010479933927143349,
+            "upper": 0.16228400151161887,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -0.0003835831460373817,
+            "upper": 0.18213895061148838,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 0.006793921720329533,
+            "upper": 0.17146252435279438,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.29123433121394926,
+          "sample_excess_kurtosis": -0.2791170078528431,
+          "absolute_q99_to_absolute_median_ratio": 3.7351330367416593,
+          "maximum_absolute_deviation_over_scaled_mad": 2.3339989145462625,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.7450103759765625,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "hts_reml_t_k_minus_2",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.09287834537111797,
+        "mean_sample_sd": 0.09857573217745624,
+        "mean_outer_mcse": 0.022042203808060552,
+        "median_difference": 0.07528735107750256,
+        "median_absolute_deviation_raw": 0.06069605059128175,
+        "median_absolute_deviation_normal_scaled": 0.08998796460663432,
+        "trimmed_mean_difference": 0.08345474742544863,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.08974578956925398,
+        "sign_test": {
+          "positive_count": 17,
+          "negative_count": 3,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.0025768280029296875,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 0.0121249913075685,
+          "upper": 0.2192255662678419,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 4263930283,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 0.03587080229062666,
+            "upper": 0.163258427562039,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 0.0196183100808338,
+            "upper": 0.2192255662678419,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 0.022634900477063995,
+            "upper": 0.17699834388437077,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.286475550119881,
+          "sample_excess_kurtosis": -0.71245216133741,
+          "absolute_q99_to_absolute_median_ratio": 3.3540178596941304,
+          "maximum_absolute_deviation_over_scaled_mad": 2.1646815930975616,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.046382904052734375,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "hts_hksj_reml_t_k_minus_2",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.09526795993957235,
+        "mean_sample_sd": 0.10009895548305021,
+        "mean_outer_mcse": 0.022382806893682557,
+        "median_difference": 0.0787223318558895,
+        "median_absolute_deviation_raw": 0.06148760200867784,
+        "median_absolute_deviation_normal_scaled": 0.09116151873806576,
+        "trimmed_mean_difference": 0.07513299546971605,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.0742390570476376,
+        "sign_test": {
+          "positive_count": 17,
+          "negative_count": 3,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.0025768280029296875,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 0.0050844297385136406,
+          "upper": 0.16651576809275953,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1225716047,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 0.03817042448177751,
+            "upper": 0.17566978249574303,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 0.0075505750402881655,
+            "upper": 0.15554149394974437,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 0.022790181523907743,
+            "upper": 0.16909859892006493,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 1.1470026722165945,
+          "sample_excess_kurtosis": 0.9530717109653777,
+          "absolute_q99_to_absolute_median_ratio": 4.247643158725903,
+          "maximum_absolute_deviation_over_scaled_mad": 2.9779210175480553,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.046382904052734375,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "hts_dl_t_k_minus_1",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -0.01185475715006859,
+        "mean_sample_sd": 0.04569913214667229,
+        "mean_outer_mcse": 0.010218636599270513,
+        "median_difference": -0.022767871211354818,
+        "median_absolute_deviation_raw": 0.024660861838864345,
+        "median_absolute_deviation_normal_scaled": 0.03656219376230028,
+        "trimmed_mean_difference": -0.01487200221663187,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -0.011778737268995584,
+        "sign_test": {
+          "positive_count": 7,
+          "negative_count": 13,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.26317596435546875,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -0.047636608332515484,
+          "upper": 0.04333200129705561,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1988603956,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -0.04196199365208131,
+            "upper": 0.019248231050074796,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -0.04726734099076966,
+            "upper": 0.03294317807284053,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -0.04697148737148478,
+            "upper": 0.02619847727135792,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.16363926627977954,
+          "sample_excess_kurtosis": -0.8996527974248449,
+          "absolute_q99_to_absolute_median_ratio": 2.335629215028704,
+          "maximum_absolute_deviation_over_scaled_mad": 2.2639866298302276,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 1.0,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "hts_hksj_reml_t_k_minus_1",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.005469270868340767,
+        "mean_sample_sd": 0.0625713852814595,
+        "mean_outer_mcse": 0.013991387093567325,
+        "median_difference": -0.00042915386580502646,
+        "median_absolute_deviation_raw": 0.045440636365886855,
+        "median_absolute_deviation_normal_scaled": 0.06737028747606384,
+        "trimmed_mean_difference": 0.0008399614692959032,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.0010253294398899688,
+        "sign_test": {
+          "positive_count": 10,
+          "negative_count": 10,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 1.0,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -0.05894451268298506,
+          "upper": 0.05504582646725997,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 313451997,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -0.0337585012187655,
+            "upper": 0.04857984068008579,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -0.05348889078428354,
+            "upper": 0.05504582646725997,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -0.04373077736644998,
+            "upper": 0.0474926567360743,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.6558388132095854,
+          "sample_excess_kurtosis": 0.37284270348858284,
+          "absolute_q99_to_absolute_median_ratio": 3.254766309754779,
+          "maximum_absolute_deviation_over_scaled_mad": 2.3982536995244956,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 1.0,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "hts_dl_z",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -0.046490542246079944,
+        "mean_sample_sd": 0.07503222539888423,
+        "mean_outer_mcse": 0.01677771564949914,
+        "median_difference": -0.05485101706094456,
+        "median_absolute_deviation_raw": 0.033723411641952555,
+        "median_absolute_deviation_normal_scaled": 0.049998330100358854,
+        "trimmed_mean_difference": -0.05752440137916581,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -0.057678604720194246,
+        "sign_test": {
+          "positive_count": 4,
+          "negative_count": 16,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.01181793212890625,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -0.0950640792702021,
+          "upper": 0.009813715829014802,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1837442857,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -0.09152886918429654,
+            "upper": 0.0036076153465353466,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -0.09462277294166423,
+            "upper": -0.02132414906008262,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -0.09692673309736259,
+            "upper": -0.002106024197703148,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.665290713272209,
+          "sample_excess_kurtosis": 0.6238852271747684,
+          "absolute_q99_to_absolute_median_ratio": 2.407425043911142,
+          "maximum_absolute_deviation_over_scaled_mad": 3.352014608037341,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.2127227783203125,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "crps",
+      "confidence_level": null,
+      "candidate_method": "wang_lee_ensemble",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.046585253310032645,
+        "mean_sample_sd": 0.16032903370589272,
+        "mean_outer_mcse": 0.03585066181332311,
+        "median_difference": 0.009780090654720686,
+        "median_absolute_deviation_raw": 0.11670541441692656,
+        "median_absolute_deviation_normal_scaled": 0.1730274474145353,
+        "trimmed_mean_difference": 0.02894934993843586,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.034720893283641384,
+        "sign_test": {
+          "positive_count": 10,
+          "negative_count": 10,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 1.0,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -0.07947444759692512,
+          "upper": 0.19373499827135543,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 2345150004,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -0.044769907520989964,
+            "upper": 0.15356822555354954,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -0.0788306810949409,
+            "upper": 0.16816239952860182,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -0.07300144255444631,
+            "upper": 0.17087627450870602,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.5062913020627984,
+          "sample_excess_kurtosis": -0.5618847714977986,
+          "absolute_q99_to_absolute_median_ratio": 2.953500456863768,
+          "maximum_absolute_deviation_over_scaled_mad": 2.0237168376101557,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 1.0,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "nagashima_parametric_bootstrap",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 0.7760759456469664,
+        "mean_sample_sd": 1.3232944539483928,
+        "mean_outer_mcse": 0.29589763532770713,
+        "median_difference": 0.6498716774224157,
+        "median_absolute_deviation_raw": 0.6384032415415266,
+        "median_absolute_deviation_normal_scaled": 0.9464966459094672,
+        "trimmed_mean_difference": 0.8007903258859104,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 0.8369726732738378,
+        "sign_test": {
+          "positive_count": 17,
+          "negative_count": 3,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.0025768280029296875,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 0.03221891825653245,
+          "upper": 1.7710260625170555,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 566015629,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -0.08638898735029503,
+            "upper": 1.7030853619930746,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 0.05546068663666226,
+            "upper": 1.7710260625170555,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 0.042271377979439605,
+            "upper": 1.6022370050112098,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": -0.42883719228233874,
+          "sample_excess_kurtosis": 1.3750594134419227,
+          "absolute_q99_to_absolute_median_ratio": 3.345737574332491,
+          "maximum_absolute_deviation_over_scaled_mad": 3.3416384670578787,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.046382904052734375,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "pcd_fixed",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -5.450815396417022,
+        "mean_sample_sd": 3.2584122519461527,
+        "mean_outer_mcse": 0.7286031294069768,
+        "median_difference": -6.041419511547465,
+        "median_absolute_deviation_raw": 1.046443093037317,
+        "median_absolute_deviation_normal_scaled": 1.551456529737126,
+        "trimmed_mean_difference": -5.912933088945473,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -5.866852751209477,
+        "sign_test": {
+          "positive_count": 0,
+          "negative_count": 20,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 1.9073486328125e-06,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -7.192652263662471,
+          "upper": -0.34467316147594085,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1651720428,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -7.587563749014989,
+            "upper": -3.4665835172142665,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -7.087862604584782,
+            "upper": -4.160757216547481,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -7.046108943244841,
+            "upper": -3.2217770863321658,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": -0.09160100778012258,
+          "sample_excess_kurtosis": 1.3944682077721904,
+          "absolute_q99_to_absolute_median_ratio": 2.1035520904499356,
+          "maximum_absolute_deviation_over_scaled_mad": 4.944197278588614,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 3.4332275390625e-05,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "negative_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "hts_dl_t_k_minus_2",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 14.435109909032795,
+        "mean_sample_sd": 8.23159565122224,
+        "mean_outer_mcse": 1.8406407439424577,
+        "median_difference": 11.369678765690505,
+        "median_absolute_deviation_raw": 5.020827338451462,
+        "median_absolute_deviation_normal_scaled": 7.443878611988137,
+        "trimmed_mean_difference": 12.839230235275757,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 13.482224635771967,
+        "sign_test": {
+          "positive_count": 20,
+          "negative_count": 0,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 1.9073486328125e-06,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 6.649506487808308,
+          "upper": 23.18728086158292,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 3497495992,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 9.684712779684416,
+            "upper": 19.950402094573384,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 7.54499750882728,
+            "upper": 21.197695862506222,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 8.148971370556293,
+            "upper": 20.741325513256623,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.85708955381656,
+          "sample_excess_kurtosis": -0.4206343248558424,
+          "absolute_q99_to_absolute_median_ratio": 2.674234242244868,
+          "maximum_absolute_deviation_over_scaled_mad": 2.5884034524340134,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 3.4332275390625e-05,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "hts_reml_t_k_minus_2",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 14.619488735112714,
+        "mean_sample_sd": 8.119193720263546,
+        "mean_outer_mcse": 1.81550690809987,
+        "median_difference": 11.551174900833667,
+        "median_absolute_deviation_raw": 4.891178905561295,
+        "median_absolute_deviation_normal_scaled": 7.251661845385176,
+        "trimmed_mean_difference": 13.025836191953568,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 13.697577757786373,
+        "sign_test": {
+          "positive_count": 20,
+          "negative_count": 0,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 1.9073486328125e-06,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 6.670485502736435,
+          "upper": 23.464648709968294,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 1096719541,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 9.902605929501874,
+            "upper": 20.18179720849381,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 8.431853551829553,
+            "upper": 20.54913400457334,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 8.628080348076004,
+            "upper": 20.910588137388135,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.876821560795423,
+          "sample_excess_kurtosis": -0.3548087212790474,
+          "absolute_q99_to_absolute_median_ratio": 2.667692937957168,
+          "maximum_absolute_deviation_over_scaled_mad": 2.6965369160923416,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 3.4332275390625e-05,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "hts_hksj_reml_t_k_minus_2",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": 12.406407960410052,
+        "mean_sample_sd": 10.000186971328901,
+        "mean_outer_mcse": 2.236109785559916,
+        "median_difference": 9.695089494310594,
+        "median_absolute_deviation_raw": 7.014140747206645,
+        "median_absolute_deviation_normal_scaled": 10.399165071808572,
+        "trimmed_mean_difference": 10.774205648297913,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": 11.099397382199138,
+        "sign_test": {
+          "positive_count": 19,
+          "negative_count": 1,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 4.00543212890625e-05,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": 2.6624239218383057,
+          "upper": 23.6151142236246,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 3585565735,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": 6.407734917648507,
+            "upper": 18.747094854698258,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": 2.8987930348931474,
+            "upper": 21.759083333587263,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": 4.361091616742801,
+            "upper": 20.138905328484604,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.6014091819502712,
+          "sample_excess_kurtosis": -0.8698866330023227,
+          "absolute_q99_to_absolute_median_ratio": 3.1878244123423616,
+          "maximum_absolute_deviation_over_scaled_mad": 2.072552891525165,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.000720977783203125,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "positive_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "hts_dl_t_k_minus_1",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -1.1359676503177223,
+        "mean_sample_sd": 2.297261116228201,
+        "mean_outer_mcse": 0.5136832017953302,
+        "median_difference": -1.2447248812216647,
+        "median_absolute_deviation_raw": 1.6679616216532414,
+        "median_absolute_deviation_normal_scaled": 2.4729199002630957,
+        "trimmed_mean_difference": -1.3893366838092227,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -1.3875420028773315,
+        "sign_test": {
+          "positive_count": 6,
+          "negative_count": 14,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.11531829833984375,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -3.39204728992207,
+          "upper": 2.2905770139721966,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 3668582841,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -2.4773085179273875,
+            "upper": 0.49856890973956103,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -3.191907745519137,
+            "upper": 1.3194517098702483,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -2.8071716859300477,
+            "upper": 0.748130856623617,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": 0.36359928087172166,
+          "sample_excess_kurtosis": -0.8578362914211115,
+          "absolute_q99_to_absolute_median_ratio": 1.9961477369290195,
+          "maximum_absolute_deviation_over_scaled_mad": 1.6218103987115537,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 1.0,
+      "sign_test_rejects_median_zero_at_family_alpha": false,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "median_direction_not_resolved_at_adjusted_confidence",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "hts_hksj_reml_t_k_minus_1",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -1.8229391070453738,
+        "mean_sample_sd": 1.4226044392949897,
+        "mean_outer_mcse": 0.318104023135657,
+        "median_difference": -1.3058159139710517,
+        "median_absolute_deviation_raw": 0.9046939508385837,
+        "median_absolute_deviation_normal_scaled": 1.3412992515132842,
+        "trimmed_mean_difference": -1.6471061083876517,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -1.7769010556534834,
+        "sign_test": {
+          "positive_count": 1,
+          "negative_count": 19,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 4.00543212890625e-05,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -3.6896180763807176,
+          "upper": -0.4666843869835766,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 311008036,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -2.768682637116211,
+            "upper": -0.9533764469635909,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -3.443785210220751,
+            "upper": -0.526384538749575,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -3.090622802362127,
+            "upper": -0.6782414724346968,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": -0.41938370357338406,
+          "sample_excess_kurtosis": -1.5064479388225898,
+          "absolute_q99_to_absolute_median_ratio": 3.0860315448917977,
+          "maximum_absolute_deviation_over_scaled_mad": 2.0599188298813296,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.000720977783203125,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "negative_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "hts_dl_z",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -5.476773552534136,
+        "mean_sample_sd": 3.4610094023846676,
+        "mean_outer_mcse": 0.7739052294498039,
+        "median_difference": -6.07832633490139,
+        "median_absolute_deviation_raw": 1.1990784776948775,
+        "median_absolute_deviation_normal_scaled": 1.7777537510304253,
+        "trimmed_mean_difference": -5.995952308671469,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -5.933807058646036,
+        "sign_test": {
+          "positive_count": 2,
+          "negative_count": 18,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 0.0004024505615234375,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -7.522693877072336,
+          "upper": -0.034750168995330455,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 2134868022,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -7.720934063473653,
+            "upper": -3.2411627435402592,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -7.323332460067537,
+            "upper": -1.790342911865741,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -7.290824247039,
+            "upper": -2.5884660354125524,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": -0.053824381078849674,
+          "sample_excess_kurtosis": 1.350903523508256,
+          "absolute_q99_to_absolute_median_ratio": 2.1581229129284627,
+          "maximum_absolute_deviation_over_scaled_mad": 4.56674289897669,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 0.007244110107421875,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "negative_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    },
+    {
+      "scenario_id": "k3_balanced_50_tau2_0.2_normal",
+      "metric": "interval_width",
+      "confidence_level": 95,
+      "candidate_method": "wang_lee_ensemble",
+      "baseline_method": "pcd_full",
+      "candidate_minus_baseline": {
+        "n": 20,
+        "estimand_direction": "candidate_minus_baseline; negative favours candidate for loss metrics",
+        "mean_difference": -8.089896274842477,
+        "mean_sample_sd": 4.135316328402757,
+        "mean_outer_mcse": 0.9246848418773409,
+        "median_difference": -8.465527284772879,
+        "median_absolute_deviation_raw": 1.531480759179062,
+        "median_absolute_deviation_normal_scaled": 2.2705733735588773,
+        "trimmed_mean_difference": -8.27168775828564,
+        "trim_proportion_each_tail": 0.2,
+        "winsorized_mean_difference": -8.254012716442563,
+        "sign_test": {
+          "positive_count": 0,
+          "negative_count": 20,
+          "zero_count": 0,
+          "nonzero_count": 20,
+          "two_sided_exact_p_value_for_median_zero": 1.9073486328125e-06,
+          "status": "computed_exact_sign_test",
+          "assumptions": "independent paired differences from a continuous distribution; under a zero-median null, positive and negative signs are equiprobable"
+        },
+        "median_order_statistic_ci": {
+          "available": true,
+          "lower": -11.204077073203518,
+          "upper": -2.140611915030844,
+          "order_statistic_k": 4,
+          "achieved_coverage_lower_bound": 0.9974231719970703,
+          "status": "finite_sample_order_statistic_interval",
+          "assumptions": "iid continuous paired differences; independent outer replications; targets the population median, not the mean"
+        },
+        "bootstrap": {
+          "bootstrap_reps": 2000,
+          "seed": 3995385138,
+          "resampling_unit": "paired outer-replication differences; candidate and baseline remain paired",
+          "mean_percentile_ci": {
+            "lower": -10.854589652152924,
+            "upper": -5.283571647721117,
+            "status": "percentile_interval_computed"
+          },
+          "median_percentile_ci": {
+            "lower": -10.013361715411067,
+            "upper": -6.591525357077401,
+            "status": "percentile_interval_computed"
+          },
+          "trimmed_mean_percentile_ci": {
+            "lower": -10.5181470961446,
+            "upper": -5.181144719412628,
+            "status": "percentile_interval_computed"
+          },
+          "method": "ordinary paired-difference percentile bootstrap",
+          "limitations": "fixed-horizon approximation; may be unstable for very small samples, extreme tails, or infinite-variance differences; does not create a confidence sequence"
+        },
+        "distribution_diagnostics": {
+          "sample_skewness": -0.405231070496296,
+          "sample_excess_kurtosis": 1.3137840597945898,
+          "absolute_q99_to_absolute_median_ratio": 2.086060603020551,
+          "maximum_absolute_deviation_over_scaled_mad": 4.542483818070173,
+          "status": "sample_moments_reported_as_screening_diagnostics",
+          "interpretation": "screening summaries only; they do not test or establish existence of finite moments"
+        },
+        "inference_scope": "paired outer-replication differences; mean, median and trimmed mean are distinct estimands",
+        "synthetic_only": true,
+        "clinical_use_authorized": false,
+        "production_pooling_authorized": false
+      },
+      "family_comparison_count": 18,
+      "nominal_alpha": 0.05,
+      "per_comparison_alpha": 0.002777777777777778,
+      "multiplicity_adjustment": "Bonferroni",
+      "sign_test_p_value_bonferroni_adjusted": 3.4332275390625e-05,
+      "sign_test_rejects_median_zero_at_family_alpha": true,
+      "inferential_gate_met": true,
+      "campaign_complete": true,
+      "outer_fit_failure_free": true,
+      "completed_replications": 20,
+      "valid_replications": 20,
+      "failures": 0,
+      "robust_median_status": "negative_population_median_supported_for_this_loss_difference",
+      "margin_based_superiority_or_noninferiority_claim": false,
+      "sequential_stopping_authorized": false
+    }
+  ],
+  "inference_scope": "robust paired sensitivity analysis; median sign/order-statistic inference and fixed-horizon percentile bootstrap for mean/median/trimmed mean are distinct procedures and estimands",
+  "sequential_scope": "no native sequential guarantee is asserted for CRPS or interval width; see the optional seqcomp R reference adapter for its documented asymptotic finite-variance comparison",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

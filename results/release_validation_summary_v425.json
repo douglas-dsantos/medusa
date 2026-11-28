@@ -1,0 +1,50 @@
+{
+  "api": {
+    "create_route": "/biological-network/evidence-synthesis/dependence-inference-benchmarks",
+    "import": "passed",
+    "read_route": "/biological-network/evidence-synthesis/dependence-inference-benchmarks/{benchmark_id}",
+    "version": "4.25.0"
+  },
+  "base_version": "4.24.0",
+  "compileall": "passed",
+  "cr2_external_reference": {
+    "reason": "Rscript unavailable in release environment; fixed analytic fixtures passed but independent CR2 package verification remains open.",
+    "reference": "R clubSandwich",
+    "status": "not_executed"
+  },
+  "focused_validation": {
+    "notes": "Focused V4.25/domain/API and adjacent synthesis tests before the final extra CR2 golden fixture; full regression includes the added fixture.",
+    "passed": 94
+  },
+  "independent_reference": {
+    "absolute_variance_difference": 8.673617379884159e-18,
+    "method": "CR0",
+    "reference": "statsmodels.WLS + cov_cluster(use_correction=False)",
+    "statsmodels_version": "0.14.6",
+    "status": "passed",
+    "tolerance": 1e-10
+  },
+  "postgresql_live_validation": "not_run_no_test_server_configured",
+  "release": "4.25.0",
+  "scope": "synthetic-only; no clinical use or production dependent-effect pooling",
+  "sqlite_migration": {
+    "alembic_check": "no pending operations",
+    "append_only_delete": "blocked",
+    "append_only_update": "blocked",
+    "downgrade_to_0035_and_reupgrade": "passed",
+    "foreign_key_check": "no violations",
+    "fresh_upgrade": "passed",
+    "integrity_check": "ok",
+    "revision": "0036_dependence_aware_inference"
+  },
+  "test_regression": {
+    "collected": 514,
+    "failed": 0,
+    "groups": 5,
+    "notes": "All modules executed in five bounded pytest groups; 38 skips are optional PostgreSQL tests because MEDUSA_TEST_POSTGRES_URL was not configured.",
+    "passed": 476,
+    "skipped": 38,
+    "test_modules": 64
+  },
+  "validation_status": "passed_with_explicit_external_validation_gaps"
+}

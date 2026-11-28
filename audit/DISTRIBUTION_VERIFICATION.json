@@ -1,0 +1,18 @@
+{
+  "source_zip_crc": "passed",
+  "patch_zip_crc": "passed",
+  "complete_distribution_zip_crc": "passed",
+  "sha256_sidecars": "passed",
+  "source_manifest_entries_verified": 787,
+  "runtime_cache_exclusion": "passed",
+  "patch_application_equivalence": "passed",
+  "extracted_source_compileall": "passed",
+  "extracted_source_ri2_tests": 8,
+  "extracted_source_ri1_tests": 8,
+  "historical_ri1_bundle_preserved": "passed",
+  "database_migration_sqlite": "passed",
+  "focused_test_groups_total": 47,
+  "full_historical_pytest_suite": "not_completed_within_300_seconds",
+  "postgresql_live_validation": "not_run",
+  "biological_external_validation": "not_run"
+}

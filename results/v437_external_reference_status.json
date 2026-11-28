@@ -1,0 +1,24 @@
+{
+  "schema": "medusa.v437.external-reference-execution-status.v1",
+  "status": "not_executed",
+  "reason": "Rscript is not installed in the build environment.",
+  "prepared_adapters": [
+    "pimeta::pima(method=boot)",
+    "pimeta::pima(method=HTS)",
+    "pimeta::pima(method=HK)",
+    "cdmeta::cdmeta()",
+    "metafor::rma.uni(method=REML,test=knha)+predict(predtype=riley)"
+  ],
+  "direct_endpoint_comparisons": [
+    "Nagashima/pimeta boot",
+    "HTS-DL/pimeta HTS",
+    "Partlett-Riley-HK/pimeta HK",
+    "REML-HKSJ/metafor Riley PI"
+  ],
+  "related_non_equivalence_comparison": "MEDUSA PCD-full versus cdmeta; descriptive only because conditional-mean distributions differ and cdmeta default tau2 draws depend on pimeta.",
+  "versions_recorded": false,
+  "external_numerical_agreement_claimed": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

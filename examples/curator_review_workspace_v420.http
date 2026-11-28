@@ -1,0 +1,34 @@
+### List pending curator decisions
+GET http://127.0.0.1:8000/biological-network/curation/queue?review_status=pending&limit=50
+Authorization: Bearer {{curator_token}}
+
+### Compare one mapping before review
+GET http://127.0.0.1:8000/biological-network/curation/mappings/{{mapping_id}}/comparison
+Authorization: Bearer {{curator_token}}
+
+### Record an independent review; comparison_digest must be copied from the preceding response
+POST http://127.0.0.1:8000/biological-network/curation/mappings/{{mapping_id}}/reviews
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "review_id": "REVIEW-EXAMPLE-001",
+  "decision": "approve",
+  "rationale": "Independent review of the source and canonical comparison snapshots.",
+  "comparison_digest": "{{comparison_digest_from_response}}"
+}
+
+### Create an immutable batch quality report
+POST http://127.0.0.1:8000/biological-network/imports/{{import_id}}/quality-reports
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{"report_id": "QUALITY-EXAMPLE-001"}
+
+### Read the report as JSON
+GET http://127.0.0.1:8000/biological-network/quality-reports/{{report_id}}?format=json
+Authorization: Bearer {{curator_token}}
+
+### Export the record-level report as CSV
+GET http://127.0.0.1:8000/biological-network/quality-reports/{{report_id}}?format=csv
+Authorization: Bearer {{curator_token}}

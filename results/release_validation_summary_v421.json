@@ -1,0 +1,20 @@
+{
+  "version": "4.21.0",
+  "test_modules": 56,
+  "tests_collected": 418,
+  "tests_passed": 381,
+  "optional_postgresql_tests_skipped": 37,
+  "focused_synthesis_tests_passed": 59,
+  "api_end_to_end": "passed",
+  "compileall": "passed",
+  "app_version": "4.21.0",
+  "sqlite_alembic_head": "0033_synthesis_eligibility_adjudication",
+  "alembic_check": "no pending operations",
+  "sqlite_integrity": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "postgres_live": "not tested",
+  "full_suite_execution": "grouped across all 56 test modules",
+  "risk_difference_status": "deferred_until_database_check_constraint_migration",
+  "post_scope_correction_compileall": "passed",
+  "post_scope_correction_grouped_regression": "first_24_of_56_modules_passed; next_group_exceeded_environment_timeout; incomplete"
+}

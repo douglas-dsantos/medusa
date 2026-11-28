@@ -1,0 +1,20 @@
+{
+  "schema": "medusa.v437.validation-summary.v1",
+  "application_version": "4.37.0",
+  "selected_pytest_tests_passed": 86,
+  "test_scope": "tests/test_synthesis_predictive_design_v437.py; V4.33-V4.36 predictive regressions; selected data-core API and operations compatibility/version tests",
+  "full_historical_suite_executed_as_single_run": false,
+  "python_compileall": "passed",
+  "fresh_sqlite_alembic_upgrade": "passed",
+  "alembic_check": "no new upgrade operations detected",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_check": "no violations",
+  "postgresql_live_validation": "not_run",
+  "r_external_reference_execution": "not_run_Rscript_unavailable",
+  "database_schema_change": false,
+  "public_api_change": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

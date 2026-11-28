@@ -1,0 +1,17 @@
+{
+  "r_version_minimum": "4.0.0",
+  "repository": "https://cloud.r-project.org",
+  "packages": {
+    "jsonlite": "latest compatible CRAN at installation time",
+    "pimeta": "1.1.3",
+    "cdmeta": "1.1-1",
+    "metafor": "5.2-1"
+  },
+  "external_dependencies": {
+    "cdmeta_tau_squared_draws": "pimeta::pima(method='boot') by default",
+    "pimeta_compiled_dependencies": ["Rcpp", "RcppEigen"]
+  },
+  "scope": "synthetic reference fixtures only",
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

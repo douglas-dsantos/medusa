@@ -1,0 +1,79 @@
+{
+  "version": "4.22.0",
+  "release_name": "Small-Sample Random-Effects Inference & Alternative Tau-Squared Estimators",
+  "base_version": "4.21.0",
+  "alembic_head": "0033_synthesis_eligibility_adjudication",
+  "database_schema_change": false,
+  "new_modules": [
+    "tests/test_synthesis_small_sample_v422.py"
+  ],
+  "updated_modules": [
+    "src/medusa/domain/synthesis_meta_analysis.py",
+    "src/medusa/api/main.py",
+    "README.md",
+    "CHANGELOG.md",
+    "pyproject.toml",
+    "VERSION.txt"
+  ],
+  "new_methods": [
+    "random_effects_reml",
+    "random_effects_paule_mandel"
+  ],
+  "retained_methods": [
+    "common_effect_inverse_variance",
+    "random_effects_dersimonian_laird"
+  ],
+  "random_effects_inference": [
+    "hartung_knapp",
+    "modified_hartung_knapp"
+  ],
+  "prediction_interval": {
+    "method": "cochrane_simple_t_k_minus_1",
+    "generated_minimum_independent_studies": 5,
+    "funnel_plot_asymmetry_assessed": false
+  },
+  "effect_measures": [
+    "mean_difference",
+    "risk_ratio",
+    "odds_ratio",
+    "hazard_ratio"
+  ],
+  "validation": {
+    "test_modules_executed": 57,
+    "tests_collected": 439,
+    "tests_passed": 402,
+    "optional_postgresql_tests_skipped": 37,
+    "focused_synthesis_tests": "49_passed",
+    "end_to_end_api_runs": "4_parameterized_methods_plus_2_invalid_payload_guards_passed",
+    "independent_numerical_cross_reference": "5_synthetic_fixtures_passed_against_statsmodels_PM_DL_and_independent_REML_profile_optimization",
+    "python_compileall": "passed",
+    "api_import_version": "passed_4.22.0",
+    "execution_and_retrieval_routes": "registered",
+    "sqlite_fresh_upgrade": "passed_to_0033",
+    "alembic_check": "passed_no_pending_operations",
+    "sqlite_integrity_check": "ok",
+    "sqlite_foreign_key_check": "no_violations",
+    "append_only_execution_triggers": "present",
+    "postgres_live_validation": "not_run_no_live_server_configured",
+    "grouped_regression_final": {
+      "test_modules": 57,
+      "tests_collected": 439,
+      "passed": 402,
+      "optional_postgresql_skipped": 37
+    }
+  },
+  "statistical_limitations": [
+    "Standard errors are derived from reported confidence-interval widths using a normal approximation and symmetry check; SE-only records are not accepted.",
+    "One result per explicitly adjudicated independent study unit; shared controls, dependent results and unresolved overlap warnings are blocked.",
+    "Random-effects methods are limited to DL, univariate REML and Paule-Mandel.",
+    "Random-effects confidence intervals are limited to Hartung-Knapp and modified Hartung-Knapp; the normal Wald interval is retained as a sensitivity reference.",
+    "Simple prediction intervals are only generated for at least five studies and funnel-plot asymmetry is not assessed by MEDUSA.",
+    "No multilevel models, dependent-effect covariance, robust variance estimation, multi-arm shared-control adjustment, meta-regression, subgroup inference, publication-bias tests, unit conversion, imputation or participant-level pooling.",
+    "Statistical synthesis does not establish biological validity, causality or clinical relevance; not for diagnosis, prognosis, treatment or clinical decisions."
+  ],
+  "scientific_boundaries": [
+    "All automated fixtures are synthetic.",
+    "Numerical cross-checks and deterministic fixtures do not replace Monte Carlo operating-characteristic validation.",
+    "No clinical data are included or authorized."
+  ]
+}

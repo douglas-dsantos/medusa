@@ -1,0 +1,52 @@
+{
+  "application_version": "4.36.0",
+  "base_version": "4.35.0",
+  "release_name": "Expanded Predictive Benchmark & Distributional Calibration",
+  "validation_scope": "focused release validation; not full historical regression",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "database_schema_change": false,
+  "public_api_change": false,
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "pilot": {
+    "configuration": "examples/v436_predictive_calibration_pilot.json",
+    "checkpoint": "results/v436_predictive_calibration_pilot.json",
+    "scenario_count": 2,
+    "outer_datasets_requested": 20,
+    "outer_datasets_completed": 20,
+    "valid_datasets": 20,
+    "failures": 0,
+    "methods_per_dataset": 10,
+    "rank_pit_targets_per_dataset": 64,
+    "rank_pit_ensemble_members_per_target": 40,
+    "status": "complete",
+    "inference_claim": "functional pilot only; no nominal coverage or method superiority claim"
+  },
+  "tests": {
+    "new_v436_tests": 10,
+    "combined_predictive_v433_to_v436_tests": 38,
+    "compatibility_and_api_regression_tests": 39,
+    "total_passed_in_combined_run": 77,
+    "full_historical_suite_run": false
+  },
+  "technical_checks": {
+    "python_compileall": "passed",
+    "sqlite_fresh_upgrade": "passed",
+    "alembic_check": "no new upgrade operations detected",
+    "sqlite_integrity_check": "ok",
+    "sqlite_foreign_key_check": "no violations",
+    "api_application_version": "4.36.0",
+    "api_route_count": 241,
+    "r_rscript_available": false,
+    "postgresql_live_validation": false,
+    "external_pimeta_edgemeta_wang_lee_comparison": "pending"
+  },
+  "notes": [
+    "The V4.36 benchmark method roster includes the six HTS variants listed in Table 2 of Matrai et al. (2026), plus Nagashima, Wang-Lee, PCD-full and PCD-fixed.",
+    "The randomized rank-PIT diagnostic uses a separately resampled finite ensemble per future target.",
+    "The 72-scenario 1000-replication configuration is a resumable template and was not executed to completion.",
+    "The fixed-SE design is inspired by but is not an exact reproduction of the two-arm sample-size simulation in the 2026 reference article.",
+    "No patient data, clinical inference, diagnosis, prognosis, treatment support or production synthesis are enabled."
+  ]
+}

@@ -1,0 +1,675 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix medusa: <https://medusa.research.local/vocab#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:medusa:agent:medusa-platform-4.63.0-RI15> a prov:Agent, prov:SoftwareAgent ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    schema:name "MEDUSA Research Platform" ;
+    schema:softwareVersion "4.63.0 / 4.104.0-RI15" .
+
+<urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> a prov:Activity ;
+    medusa:commandLogSha256 "1befad923dbb63f4418d0ec894284c9f26911c4d152afe9c3fb946676d1903ce" ;
+    medusa:strictReproduction "true"^^xsd:boolean ;
+    medusa:workflowMode "historical-strict" ;
+    prov:used <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasAssociatedWith <urn:medusa:software:r-deseq2-historical-strict>, <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    schema:name "GSE134986 differential expression (historical-strict)" .
+
+<urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> a prov:Activity ;
+    medusa:commandLogSha256 "2b03998d0f293acec7feb3f0ff888952403d6acd4d298f68cfcba42e53ab269a" ;
+    medusa:strictReproduction "false"^^xsd:boolean ;
+    medusa:workflowMode "modern-reanalysis" ;
+    prov:used <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasAssociatedWith <urn:medusa:software:r-deseq2-modern-reanalysis>, <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    schema:name "GSE134986 differential expression (modern-reanalysis)" .
+
+<urn:medusa:gse-activity:GSE134986-salmon-quant> a prov:Activity ;
+    medusa:sampleCount "28"^^xsd:integer ;
+    prov:used <urn:medusa:study:GSE134986>, <urn:medusa:gse-artifact:GSE134986-reference-ensembl_97-reference_manifest.json> ;
+    prov:wasAssociatedWith <urn:medusa:software:salmon-quant> ;
+    schema:name "Salmon transcript-level quantification across 28 HEK293T GSM samples" .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_baseline_DELE1_KD_vs_control.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_baseline_DELE1_KD_vs_control.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "a67740a7c70aa69fa26c77f9acad9b2ef148267647c9aa946d74dcba52f9031b" ;
+    medusa:sizeBytes "2436270"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_baseline_HRI_KD_vs_control.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_baseline_HRI_KD_vs_control.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "d3986dfa9c342a4613075b62ca16482fb7a7976accfcb62ae6ed96d811139ff8" ;
+    medusa:sizeBytes "2577675"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_baseline_OMA1_KD_vs_control.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_baseline_OMA1_KD_vs_control.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "19490b99b3427c60ae164fb82dfbab97aa7f391556b9a4995d4b3db0d1d0373e" ;
+    medusa:sizeBytes "2364809"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_interaction_DELE1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_interaction_DELE1_KD.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "1f0262a0d57786c8643b0b003661ecce2e2c8db33fcb871ddf4c144d8c3eb9ef" ;
+    medusa:sizeBytes "2319045"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_interaction_HRI_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_interaction_HRI_KD.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "a2508dcbd5e4b2230284cb156d338957c29808332d603ecb81558f8dd9afd869" ;
+    medusa:sizeBytes "2338377"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_interaction_OMA1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_interaction_OMA1_KD.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "c2ffe2c994244021583842277edf392755dfeb86ac6777f18a7ac87332878b83" ;
+    medusa:sizeBytes "2267564"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_oligomycin_effect_DELE1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_oligomycin_effect_DELE1_KD.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "17230912f63ac6c510cbd2ad25f7bbf2b6633afc6d02c769ef1d5a42a494a06f" ;
+    medusa:sizeBytes "2443048"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_oligomycin_effect_HRI_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_oligomycin_effect_HRI_KD.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "69916bb5a55c73f17fe44c3ea016f18e7cf8b2af325ebb360413ce3de9d1c65e" ;
+    medusa:sizeBytes "2298029"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_oligomycin_effect_OMA1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_oligomycin_effect_OMA1_KD.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "5cae37d8c24ed518a8829768856a278cfede45e8f1cbb49db3c3506ca3c901ac" ;
+    medusa:sizeBytes "2407251"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-factorial_results_names.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/factorial_results_names.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "56ea0e658f7ca34f46141d0cc754d252f41602ad29eeea6f7e029ea1fad55530" ;
+    medusa:sizeBytes "290"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-replication_run_summary.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/replication_run_summary.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "0391bbc95b54545e6168121d62f43603f6e35e604f435f98eef4679e078d6e6a" ;
+    medusa:sizeBytes "416"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-software_versions.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/software_versions.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "87c8e35d3713c487b8ae7b3b7c18107f0c4ea0bdc8eb1e29faf4001ae49dfbc0" ;
+    medusa:sizeBytes "49"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_1_dox50_vs_dox0.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_1_dox50_vs_dox0.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "2b094eb1b94b7da2a08e9135445bfce8f2df2cc2f2cc58713bb64ca04fb41da9" ;
+    medusa:sizeBytes "1590787"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_1_dox50_vs_dox0_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_1_dox50_vs_dox0_normalized_counts.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "f4a717d417d6ba5a8806ed921bfc26bc78a57dbd099a6b470ae9b11af37a9e07" ;
+    medusa:sizeBytes "1022707"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_2_control_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_2_control_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "1ef0c2e8a8bf3084d07f500c4dcfdec8f9b3806a1b134aea1ea6a683bd5cd2ec" ;
+    medusa:sizeBytes "2016481"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "2b45fbf7b70af0dde98bf5a34183971828fb2a787db84b84be637d47db8fa032" ;
+    medusa:sizeBytes "1563824"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_5_oma1_kd_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_5_oma1_kd_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "e1caccd461d776d7dbf392ad34c1e5d17477474d4bd3bf431628fe8d46ec653b" ;
+    medusa:sizeBytes "1935290"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "748bef5399ac2393ac3174e029f88414ab82cae458c91af1257f33f556b941a3" ;
+    medusa:sizeBytes "1581932"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_6_dele1_kd_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_6_dele1_kd_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "c2e6e0c41dc4fcd33846cc34447bd96ae75dacb2bdc0e489e181eb35d99f56cf" ;
+    medusa:sizeBytes "2049899"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "ef0f33cb1d0d139eed87f021be022a1e7613cca56500bf726b3881a4be7c1c81" ;
+    medusa:sizeBytes "1583918"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_7_hri_kd_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_7_hri_kd_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "a4ea4f83b7df5aef48fa1972a9e3a379dd638ffca58d3e48743b2bb447cb079c" ;
+    medusa:sizeBytes "1964201"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-historical-strict-supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/historical-strict/supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "historical-strict" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "40fc2d90d8e69189a23ddfc05fe78c1ff677d54a3145fcf662b44e4a567e6b88" ;
+    medusa:sizeBytes "1596219"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-historical-strict> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_baseline_DELE1_KD_vs_control.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_baseline_DELE1_KD_vs_control.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "3632c0c7c1baca739df30bef5c84270bc347bd95e28710f25cd0b71d3e4c9881" ;
+    medusa:sizeBytes "2436519"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_baseline_HRI_KD_vs_control.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_baseline_HRI_KD_vs_control.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "927d4e1b40a64b9254a87b966eea01596a92441d54b8784d3c9e8e560a743e80" ;
+    medusa:sizeBytes "2577472"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_baseline_OMA1_KD_vs_control.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_baseline_OMA1_KD_vs_control.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "c8474e8e0d0e4f4041f4bbd373f574eae115010cc318d9b9adb30aff3b6829ec" ;
+    medusa:sizeBytes "2365148"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_interaction_DELE1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_interaction_DELE1_KD.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "d39a47c145fad7a9b9547d79519e6c33b8125a66061d9a52317ef1dfb89521f7" ;
+    medusa:sizeBytes "2318893"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_interaction_HRI_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_interaction_HRI_KD.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "3af93dde94a30a9c2cbb6e141cf6a4ac78d5e1e512883db74cff80ad9cd8903b" ;
+    medusa:sizeBytes "2338675"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_interaction_OMA1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_interaction_OMA1_KD.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "5c77ef438fd820f15830b86ce7594a06c2fb4cab79cd391bbbc877b16196e957" ;
+    medusa:sizeBytes "2267636"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_oligomycin_effect_DELE1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_oligomycin_effect_DELE1_KD.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "ebb6bf52f01f76bb817749cbf24b8e250b6a006ff129dbbce860515986fe20a0" ;
+    medusa:sizeBytes "2443017"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_oligomycin_effect_HRI_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_oligomycin_effect_HRI_KD.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "922988585ff0ecd5c4e1c1285f454ef293697761d5d052ed79159d4fd32b5e67" ;
+    medusa:sizeBytes "2297854"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_oligomycin_effect_OMA1_KD.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_oligomycin_effect_OMA1_KD.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "3c45e3ce01fae6c149206afc85e556d34d563be6de5a5ab19ace1bd8e1374a08" ;
+    medusa:sizeBytes "2407511"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-factorial_results_names.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/factorial_results_names.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "56ea0e658f7ca34f46141d0cc754d252f41602ad29eeea6f7e029ea1fad55530" ;
+    medusa:sizeBytes "290"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-replication_run_summary.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/replication_run_summary.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "b0146fec79aa663fe959a626e9a859a3c5036ef83fc470cb98131793dc6f99c1" ;
+    medusa:sizeBytes "416"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-software_versions.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/software_versions.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "11de23fbfba82ef3304109bcbab233ebfa01b367e8bea45d70a500626d3e0293" ;
+    medusa:sizeBytes "50"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_1_dox50_vs_dox0.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_1_dox50_vs_dox0.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "91127422632b691b82838608ffb7284e017ff11fe821771215ce7bc43e5156c3" ;
+    medusa:sizeBytes "1590813"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_1_dox50_vs_dox0_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_1_dox50_vs_dox0_normalized_counts.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "f4a717d417d6ba5a8806ed921bfc26bc78a57dbd099a6b470ae9b11af37a9e07" ;
+    medusa:sizeBytes "1022707"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_2_control_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_2_control_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "faaf38b33cb9194a01e2963ccb44d8a4a09fd67195e347522a1b613f30accd46" ;
+    medusa:sizeBytes "2016626"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_2_control_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "2b45fbf7b70af0dde98bf5a34183971828fb2a787db84b84be637d47db8fa032" ;
+    medusa:sizeBytes "1563824"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_5_oma1_kd_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_5_oma1_kd_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "3bdb6088bd7085b811c42684a06b0e9e52e9cadad72794bb9f67baf970f2f6ea" ;
+    medusa:sizeBytes "1935357"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_5_oma1_kd_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "748bef5399ac2393ac3174e029f88414ab82cae458c91af1257f33f556b941a3" ;
+    medusa:sizeBytes "1581932"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_6_dele1_kd_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_6_dele1_kd_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "b8f40b4b226b52d0d44243243b3fec303fc134e3a3af4a7e54d8a316b0c4637b" ;
+    medusa:sizeBytes "2049715"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_6_dele1_kd_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "ef0f33cb1d0d139eed87f021be022a1e7613cca56500bf726b3881a4be7c1c81" ;
+    medusa:sizeBytes "1583918"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_7_hri_kd_oligomycin_vs_untreated.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_7_hri_kd_oligomycin_vs_untreated.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "1d68bb2d09ac66f61d1670e4dfbe46302e8445783f0e76a6ec1b47440c3cd4e5" ;
+    medusa:sizeBytes "1964432"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-analysis-modern-reanalysis-supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv> a prov:Entity ;
+    dcterms:identifier "analysis/modern-reanalysis/supp_table_7_hri_kd_oligomycin_vs_untreated_normalized_counts.csv" ;
+    medusa:analysisMode "modern-reanalysis" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "40fc2d90d8e69189a23ddfc05fe78c1ff677d54a3145fcf662b44e4a567e6b88" ;
+    medusa:sizeBytes "1596219"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-deseq2-modern-reanalysis> .
+
+<urn:medusa:gse-artifact:GSE134986-published_reference-1556365_SuppTable1.csv> a prov:Entity ;
+    dcterms:identifier "published_reference/1556365_SuppTable1.csv" ;
+    medusa:accessCondition "verified_published_csv" ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sha256 "763333f3f8a56216d7d8411a0b2b4795b574d69fc516ce69c97a7dd3e24f00fa" ;
+    medusa:sizeBytes "1196732"^^xsd:integer .
+
+<urn:medusa:gse-artifact:GSE134986-published_reference-1556365_SuppTable2.csv> a prov:Entity ;
+    dcterms:identifier "published_reference/1556365_SuppTable2.csv" ;
+    medusa:accessCondition "verified_published_csv" ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sha256 "72e2b1651db77b412e861e1ab21180b6285ee431684ba79f3fd4f91e43cb962e" ;
+    medusa:sizeBytes "1404112"^^xsd:integer .
+
+<urn:medusa:gse-artifact:GSE134986-published_reference-1556365_SuppTable5.csv> a prov:Entity ;
+    dcterms:identifier "published_reference/1556365_SuppTable5.csv" ;
+    medusa:accessCondition "verified_published_csv" ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sha256 "d5258eff9a56d3321fbb0e81a054574408224280dee92c24ce264a1695fb14e0" ;
+    medusa:sizeBytes "1937486"^^xsd:integer .
+
+<urn:medusa:gse-artifact:GSE134986-published_reference-1556365_SuppTable6.csv> a prov:Entity ;
+    dcterms:identifier "published_reference/1556365_SuppTable6.csv" ;
+    medusa:accessCondition "verified_published_csv" ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sha256 "e05e23efbb84df3f1991342fe48c955a23446bbd6556e36b13460dabf630bee5" ;
+    medusa:sizeBytes "1928186"^^xsd:integer .
+
+<urn:medusa:gse-artifact:GSE134986-published_reference-1556365_SuppTable7.csv> a prov:Entity ;
+    dcterms:identifier "published_reference/1556365_SuppTable7.csv" ;
+    medusa:accessCondition "verified_published_csv" ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sha256 "eac7cd6f57c938df3d28f84b859a98d6895d63857aaf349b1e77a6e3d54b2c4d" ;
+    medusa:sizeBytes "1874472"^^xsd:integer .
+
+<urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> a prov:Entity ;
+    dcterms:identifier "quant/salmon/quant_manifest.json" ;
+    medusa:accessCondition "open_local_artifact" ;
+    medusa:epistemologicalStatus "derived" ;
+    medusa:sha256 "b10386b4be3f595ddc2d0c098e062a63ca4bb36c40a00bc0633d76e4ce8ac8d8" ;
+    medusa:sizeBytes "43185"^^xsd:integer ;
+    prov:wasDerivedFrom <urn:medusa:study:GSE134986> ;
+    prov:wasGeneratedBy <urn:medusa:gse-activity:GSE134986-salmon-quant> .
+
+<urn:medusa:gse-artifact:GSE134986-reference-ensembl_97-reference_manifest.json> a prov:Entity ;
+    dcterms:identifier "reference/ensembl_97/reference_manifest.json" ;
+    medusa:annotationRelease "Ensembl 97 (GRCh38)" ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sha256 "b946358f9b9588bb0b25f2da9d7236e15d36e0b9da0b4f804d1498e9bb4f95d0" ;
+    medusa:sizeBytes "1447"^^xsd:integer .
+
+<urn:medusa:gse-artifact:GSE134986-reports-deseq2_attenuation_summary_historical-strict.json> a prov:Entity ;
+    dcterms:identifier "reports/deseq2_attenuation_summary_historical-strict.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "6d45ba927f31037b3e541394680979dff928f3efa0abe7a064fa2cf8f2167942" ;
+    medusa:sizeBytes "49021"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-deseq2_attenuation_summary_modern-reanalysis.json> a prov:Entity ;
+    dcterms:identifier "reports/deseq2_attenuation_summary_modern-reanalysis.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "cba0668e2491d61df581567a81e0ad0cce7524558574b75e2983172ab65f8c4d" ;
+    medusa:sizeBytes "51193"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri10_basal_epistasis_and_budget.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri10_basal_epistasis_and_budget.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "d36133a06c56cf1669508b257c4e163278a940d5cd2efa80d23cc306c26587d7" ;
+    medusa:sizeBytes "118064"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri11_heteroscedasticity_and_model_selection.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri11_heteroscedasticity_and_model_selection.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "4bde8922c560ebad9b69d5bf7396798a2883c701146d2b3148eb6914744581c0" ;
+    medusa:sizeBytes "171041"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri12_heteroscedasticity_and_washout.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri12_heteroscedasticity_and_washout.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "1b27fd682f573fa5448484a07783f7ddbebf509aa736864c6d2e09aa551557f0" ;
+    medusa:sizeBytes "320242"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri13_correlated_eiv_and_gls_washout.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri13_correlated_eiv_and_gls_washout.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "5f3f1dea75a467e6517c3963b3f2997d20a5ac85f7214712ab6dbcf16eea9e22" ;
+    medusa:sizeBytes "512333"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri14_bifurcation_and_robust_gls.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri14_bifurcation_and_robust_gls.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "c35a59a28ea9a251e5389a9c766f143c9a69e49b1e4c960f40808d0623130b71" ;
+    medusa:sizeBytes "1325820"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri15_vif_and_mc_verification.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri15_vif_and_mc_verification.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "c5a824850fdffb3a97502377188527eddfa8de0393b3b224fb0c3ad504e0a878" ;
+    medusa:sizeBytes "300496"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri6_audit_summary.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri6_audit_summary.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "2c38170a2990d633d12bdbc22c042dabd0adb6dad79b9563b7890e9e0f81649b" ;
+    medusa:sizeBytes "16877"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri7_concordance_and_identifiability.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri7_concordance_and_identifiability.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "176c58d0ab714a7e028e3187224476b433616af4505aab4820da566c900cda70" ;
+    medusa:sizeBytes "55208"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri8_pathway_core_and_practical_identifiability.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri8_pathway_core_and_practical_identifiability.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "c5ef044b8687f51cb887ee8ab36820fd47681d0242d6c70945287cc30b3ab702" ;
+    medusa:sizeBytes "77736"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-empirical_ri9_specificity_and_design.json> a prov:Entity ;
+    dcterms:identifier "reports/empirical_ri9_specificity_and_design.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "5ae4b3b99acd2143e005229793293487b774bef92db77907ff7e43fb9712145d" ;
+    medusa:sizeBytes "118624"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-mode_comparison_historical-strict_vs_modern-reanalysis.json> a prov:Entity ;
+    dcterms:identifier "reports/mode_comparison_historical-strict_vs_modern-reanalysis.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "029e820a5880397b6359e984e4db5cc8353ce9c916999ae4bce65501cf940558" ;
+    medusa:sizeBytes "10040"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:gse-artifact:GSE134986-reports-research_dossier.json> a prov:Entity ;
+    dcterms:identifier "reports/research_dossier.json" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "estimated" ;
+    medusa:sha256 "1623957c201a19d110b4afc4f0989366679e5d80f2015cadc0c495fca4f83511" ;
+    medusa:sizeBytes "7350"^^xsd:integer ;
+    prov:wasAttributedTo <urn:medusa:agent:medusa-platform-4.63.0-RI15> ;
+    prov:wasDerivedFrom <urn:medusa:gse-artifact:GSE134986-quant-salmon-quant_manifest.json> .
+
+<urn:medusa:software:r-deseq2-historical-strict> a prov:Agent, prov:SoftwareAgent ;
+    medusa:deseq2Version "1.20.0" ;
+    medusa:rVersion "3.5.1" ;
+    medusa:tximportVersion "1.8.0" ;
+    schema:name "tximport + DESeq2 (historical-strict)" .
+
+<urn:medusa:software:r-deseq2-modern-reanalysis> a prov:Agent, prov:SoftwareAgent ;
+    medusa:deseq2Version "1.50.2" ;
+    medusa:rVersion "4.5.3" ;
+    medusa:tximportVersion "1.38.2" ;
+    schema:name "tximport + DESeq2 (modern-reanalysis)" .
+
+<urn:medusa:software:salmon-quant> a prov:Agent, prov:SoftwareAgent ;
+    medusa:noLengthCorrection "true"^^xsd:boolean ;
+    schema:name "Salmon" ;
+    schema:softwareVersion "salmon 0.14.1" .
+
+<urn:medusa:study:GSE134986> a prov:Entity ;
+    dcterms:identifier "GSE134986" ;
+    medusa:accessCondition "public_authorized" ;
+    medusa:bioproject "PRJNA557038" ;
+    medusa:clinicalUseAuthorized "false"^^xsd:boolean ;
+    medusa:epistemologicalStatus "observed" ;
+    medusa:sraStudy "SRP216602" ;
+    schema:name "Guo et al. Nature 2020 Mitochondrial Stress ISR RNA-seq (HEK293T)" .

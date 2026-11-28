@@ -1,0 +1,85 @@
+### 1. Read supported question frameworks
+GET http://127.0.0.1:8000/biological-network/evidence-synthesis/protocol-frameworks
+Authorization: Bearer {{token}}
+
+### 2. Create immutable registered protocol version
+POST http://127.0.0.1:8000/biological-network/evidence-synthesis/protocol-versions
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "protocol_version_id": "SYNTH-AGING-PROTO-V1",
+  "protocol_id": "SYNTH-AGING-PROTO",
+  "protocol_version": "1.0.0",
+  "protocol_title": "Synthetic example: longitudinal biomarker evidence review",
+  "review_type": "systematic_review",
+  "question_framework": "PICO",
+  "question": {
+    "population": "Adult populations; synthetic example only",
+    "intervention_or_exposure": "Prespecified exposure",
+    "comparator": "Unexposed/reference group",
+    "outcome": "Prespecified biomarker outcome"
+  },
+  "inclusion_criteria": ["Eligible study design and outcome are prespecified"],
+  "exclusion_criteria": ["Outcome not extractable"],
+  "primary_outcomes": ["Prespecified biomarker at the target follow-up"],
+  "secondary_outcomes": [],
+  "eligible_study_designs": ["observational"],
+  "target_domains": ["DOM-001"],
+  "protocol_status": "registered",
+  "screening_policy": "dual_independent_with_adjudication",
+  "registration_reference": "https://example.org/registry/synthetic-protocol"
+}
+
+### 3. Create a finalized analysis plan (no analysis is run)
+POST http://127.0.0.1:8000/biological-network/evidence-synthesis/protocol-versions/SYNTH-AGING-PROTO-V1/analysis-plan
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "plan_id": "SYNTH-AGING-PLAN-V1",
+  "synthesis_approach": "meta_analysis_if_eligible",
+  "planned_effect_measures": ["mean_difference"],
+  "statistical_model": "random_effects",
+  "heterogeneity_methods": ["i_squared", "tau_squared", "clinical_methodological_assessment"],
+  "missing_data_strategy": "sensitivity_analysis",
+  "missing_data_assumptions": "Describe assumptions before data access; no automatic imputation is performed by MEDUSA.",
+  "dependence_handling": "multilevel_model",
+  "unit_harmonization": "separate_incompatible_units",
+  "subgroup_plan": ["Prespecified species and tissue strata, where data permit"],
+  "sensitivity_plan": ["Prespecified appraisal-based exclusion scenario"],
+  "small_study_effects_plan": "Assess only if the number and structure of studies permit.",
+  "multiplicity_plan": "Primary outcome prioritized; secondary findings interpreted cautiously.",
+  "planned_software": "Record software and package versions before analysis.",
+  "analysis_code_digest": null,
+  "plan_status": "finalized"
+}
+
+### 4. Independent full-text screening decision (repeat for reviewer 2)
+POST http://127.0.0.1:8000/biological-network/evidence-synthesis/protocol-versions/SYNTH-AGING-PROTO-V1/selections
+Authorization: Bearer {{reviewer_1_token}}
+Content-Type: application/json
+
+{
+  "selection_id": "SYNTH-SEL-001-R1",
+  "result_id": "{{result_id}}",
+  "screening_stage": "full_text",
+  "screening_round": 1,
+  "decision": "include",
+  "rationale": "The full text appears to satisfy all prespecified eligibility criteria."
+}
+
+### 5. Inspect disagreements; MEDUSA does not infer consensus
+GET http://127.0.0.1:8000/biological-network/evidence-synthesis/protocol-versions/SYNTH-AGING-PROTO-V1/selection-disagreements
+Authorization: Bearer {{curator_token}}
+
+### 6. Freeze explicit final selections after dual screening and adjudication if needed
+POST http://127.0.0.1:8000/biological-network/evidence-synthesis/protocol-versions/SYNTH-AGING-PROTO-V1/selection-snapshots
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{"snapshot_id": "SYNTH-SELECTION-SNAPSHOT-001"}
+
+### 7. Verify frozen selection, protocol, plan and result digests
+GET http://127.0.0.1:8000/biological-network/evidence-synthesis/selection-snapshots/SYNTH-SELECTION-SNAPSHOT-001
+Authorization: Bearer {{token}}

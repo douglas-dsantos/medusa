@@ -1,0 +1,21 @@
+{
+  "data_level": "normalized_counts",
+  "dataset": "GSE134986",
+  "files": [
+    {
+      "filename": "GSE134986_XG_normalized_counts1.csv.gz",
+      "md5": "31b89e2e6bc5b8f5babc1997dd5f3c6c",
+      "sha256": "9a3c3fe85583c1494bcccb5953f3a66a7fd24c90db08e5f9549186fddc184678",
+      "size_bytes": 1438420,
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134986/suppl/GSE134986_XG_normalized_counts1.csv.gz"
+    },
+    {
+      "filename": "GSE134986_XG_normalized_counts2.csv.gz",
+      "md5": "6c3babc8293479b658f1374a702928c4",
+      "sha256": "44af36e635cac76a7615a98d1506bad491645bc72c49bc978409e4b8f5693876",
+      "size_bytes": 305832,
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134986/suppl/GSE134986_XG_normalized_counts2.csv.gz"
+    }
+  ],
+  "note": "GEO describes these submitted matrices as normalized counts. They must not be supplied to DESeq2 as raw counts."
+}

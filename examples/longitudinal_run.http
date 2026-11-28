@@ -1,0 +1,22 @@
+### Run the Longitudinal Engine on the synthetic tissue fixture
+POST http://127.0.0.1:8000/intelligence-runs
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "run_id": "INTEL-LONG-SYN-001",
+  "engine_name": "longitudinal",
+  "dataset_id": "DATASET-INTEL-SYN-001",
+  "measurement_ids": [
+    "MEA-INTEL-TISSUE-001-1",
+    "MEA-INTEL-TISSUE-001-2",
+    "MEA-INTEL-TISSUE-001-3"
+  ],
+  "parameters": {
+    "variable_codes": ["SYN_TISSUE_X"],
+    "minimum_distinct_timepoints": 3,
+    "minimum_span_days": 0,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 2026
+  }
+}

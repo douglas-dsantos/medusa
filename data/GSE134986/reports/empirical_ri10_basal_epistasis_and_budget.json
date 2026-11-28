@@ -1,0 +1,3308 @@
+{
+  "added_basal_knockdown_contrasts": [
+    "factorial_baseline_OMA1_KD_vs_control",
+    "factorial_baseline_DELE1_KD_vs_control",
+    "factorial_baseline_HRI_KD_vs_control"
+  ],
+  "analysis_mode": "historical-strict",
+  "bundle_sha256": "1c17d8b952f4afdf01ed11b441998a0968a12d897ea8870cb31dd5ca064747cc",
+  "bundle_zip": "data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip",
+  "calibration_gate": {
+    "eligible_for_parameter_calibration": false,
+    "reason": "RI10 quantifies basal knockdown remodeling, quantitative cross-arm penetrance, minimal in silico wet-lab budgets, and forward mode SNR only; empirical calibration remains blocked.",
+    "status": "blocked"
+  },
+  "derived_gmt_path": "data/GSE134986/reports/ri10_basal_stress_panels.gmt",
+  "derived_gmt_summary": {
+    "derived_ri10_sets": {
+      "CORE_BASAL_SHIFTED_ANY_KD": {
+        "description": "3-KD interaction core genes significantly altered at unstressed baseline in >=1 knockdown arm (GSE134986)",
+        "gene_count": 4,
+        "genes": [
+          "DNAJA1",
+          "HSPA8",
+          "PSAT1",
+          "SLC7A11"
+        ]
+      },
+      "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+        "description": "DELE1_KD interaction genes also basally shifted in unstressed DELE1_KD (GSE134986)",
+        "gene_count": 27,
+        "genes": [
+          "ABCD3",
+          "BCOR",
+          "DDX47",
+          "DNAJA1",
+          "EEF1D",
+          "FKBP10",
+          "FSCN3",
+          "G3BP1",
+          "KHDRBS1",
+          "LSM6",
+          "MEA1",
+          "MFSD14A",
+          "MOB1A",
+          "MRPL33",
+          "MT-ND1",
+          "MT-ND3",
+          "MTND1P23",
+          "NMNAT3",
+          "NUS1",
+          "PCNP",
+          "PSAT1",
+          "SLC50A1",
+          "SLC7A11",
+          "SUB1",
+          "TBC1D8B",
+          "TRIM56",
+          "UBR1"
+        ]
+      },
+      "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+        "description": "Genes significantly shifted in unstressed untreated DELE1_KD vs control (GSE134986)",
+        "gene_count": 96,
+        "genes": [
+          "ABCB10",
+          "ABCD3",
+          "AC243919.1",
+          "AP2B1",
+          "ATP9B",
+          "AUP1",
+          "B4GAT1",
+          "BAZ2B",
+          "BCOR",
+          "CDK16",
+          "CLNS1A",
+          "CUL4B",
+          "CUTA",
+          "DARS",
+          "DDIT4",
+          "DDX47",
+          "DEPDC1B",
+          "DESI2",
+          "DHX15",
+          "DIP2B",
+          "DNAJA1",
+          "EEF1D",
+          "EMG1",
+          "ESD",
+          "FAM120C",
+          "FKBP10",
+          "FOPNL",
+          "FOXK2",
+          "FSCN3",
+          "FTO",
+          "G3BP1",
+          "GCSH",
+          "GOLGA7",
+          "GPR27",
+          "GTF2H3",
+          "H2AFX",
+          "H3F3A",
+          "HNRNPDL",
+          "IARS2",
+          "KHDRBS1",
+          "KIAA1328",
+          "KPNA5",
+          "L2HGDH",
+          "LSM6",
+          "LSM8",
+          "MAFG",
+          "MAPK9",
+          "MEA1",
+          "MFSD12",
+          "MFSD14A",
+          "MOB1A",
+          "MRPL33",
+          "MT-ND1",
+          "MT-ND3",
+          "MTHFD2",
+          "MTND1P23",
+          "MTRNR2L4",
+          "MXRA7",
+          "NBPF20",
+          "NFATC2IP",
+          "NME4",
+          "NMNAT3",
+          "NSUN5P2",
+          "NUS1",
+          "OR5AS1",
+          "PAIP1",
+          "PCNP",
+          "PIGN",
+          "PIGP",
+          "PLAGL1",
+          "PM20D2",
+          "PNISR",
+          "PPA2",
+          "PSAT1",
+          "PTCD3",
+          "RBBP7",
+          "RNF14",
+          "RPL23A",
+          "RRM1",
+          "RSL24D1",
+          "SEH1L",
+          "SLC50A1",
+          "SLC7A11",
+          "SMIM15",
+          "SUB1",
+          "TBC1D8B",
+          "TMED3",
+          "TMEM141",
+          "TMEM230",
+          "TOMM6",
+          "TRIM56",
+          "UBE2G1",
+          "UBR1",
+          "USP32P3",
+          "WRNIP1",
+          "ZNF503"
+        ]
+      },
+      "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+        "description": "DELE1_KD interaction genes non-significant in control oligomycin and unstressed DELE1_KD (GSE134986)",
+        "gene_count": 85,
+        "genes": [
+          "ACSL4",
+          "ADSL",
+          "AKAP2",
+          "AKR1A1",
+          "ALDH1A2",
+          "ALG11",
+          "ANKRD26",
+          "ANKRD46",
+          "C5ORF63",
+          "CCAR1",
+          "CCDC82",
+          "CEP170",
+          "CERS6",
+          "CFDP1",
+          "CHD6",
+          "CNN3",
+          "COX20",
+          "CRIPT",
+          "CSNK2A1",
+          "DMKN",
+          "DNAJC3",
+          "E2F1",
+          "ECPAS",
+          "ELP6",
+          "EMBP1",
+          "ERCC6L",
+          "FAM8A1",
+          "HIST1H1C",
+          "HIST1H1E",
+          "HOXD11",
+          "HSP90B1",
+          "HSPA5",
+          "HSPB1",
+          "IGFBP2",
+          "JUN",
+          "LRATD2",
+          "LTA4H",
+          "MAF",
+          "MAN2A1",
+          "MAP3K4",
+          "ME2",
+          "MEX3D",
+          "MNS1",
+          "MSX1",
+          "MT-ATP8",
+          "MT-CO1",
+          "MT-CYB",
+          "MT-ND2",
+          "MT-ND4L",
+          "MT-ND5",
+          "MTDH",
+          "NBPF3",
+          "NDUFS2",
+          "NDUFS3",
+          "NKIRAS2",
+          "NUP153",
+          "PAIP2",
+          "PCNA",
+          "PDPR",
+          "PFDN2",
+          "PHF2",
+          "PLAGL2",
+          "POLD2",
+          "RAI1",
+          "RPS19",
+          "RPS24",
+          "RPS27",
+          "SAMD12",
+          "SEC61A1",
+          "SFXN4",
+          "SH3PXD2B",
+          "SIVA1",
+          "SNX27",
+          "SRP72",
+          "SSR1",
+          "SSR3",
+          "SYNJ1",
+          "TACO1",
+          "TCF25",
+          "TOP2A",
+          "TRMT10A",
+          "TSEN34",
+          "UBXN6",
+          "UPF3B",
+          "WDR54"
+        ]
+      },
+      "DELE1_HRI_NON_OMA1_OVERLAP": {
+        "description": "Genes FDR-significant in DELE1_KD and HRI_KD interaction contrasts but above FDR cutoff in OMA1_KD (GSE134986)",
+        "gene_count": 57,
+        "genes": [
+          "AKAP2",
+          "ALDH1L2",
+          "ANKRD11",
+          "ASNS",
+          "BCAT1",
+          "CA2",
+          "CHORDC1",
+          "CSNK1A1",
+          "CTH",
+          "DNAJC10",
+          "DNAJC3",
+          "EIF1",
+          "EIF2S2",
+          "GARS",
+          "GPT2",
+          "HAX1",
+          "HDAC1",
+          "HIST1H4C",
+          "HIST2H2AC",
+          "HNRNPH2",
+          "HSPE1",
+          "IFT46",
+          "JUN",
+          "LARS",
+          "MSX1",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-ND1",
+          "MT-ND2",
+          "MT-ND4",
+          "NSDHL",
+          "PABPC4",
+          "PDPR",
+          "PHGDH",
+          "PLEKHG4",
+          "PMAIP1",
+          "PTGES3",
+          "PTPN13",
+          "SARS",
+          "SCD",
+          "SDCCAG8",
+          "SH3KBP1",
+          "SHMT2",
+          "SLC7A1",
+          "SLC7A5",
+          "SRSF2",
+          "STK26",
+          "TCERG1",
+          "TCP1",
+          "UNC5B",
+          "USP1",
+          "WARS",
+          "XBP1",
+          "XPOT",
+          "ZC3H8"
+        ]
+      }
+    },
+    "gmt_sha256": "e10a34e88312255ac784ce2bdc3baedfb1e6721b520bd0ec354453acfc4133e6",
+    "ri9_derived_sets": [
+      "OMA1_DELE1_HRI_CORE_ALL",
+      "OMA1_DELE1_HRI_CORE_INDUCED",
+      "OMA1_DELE1_HRI_CORE_REPRESSED",
+      "OMA1_DELE1_HRI_DOX_SHARED",
+      "OMA1_DELE1_HRI_DOX_INDEPENDENT",
+      "OMA1_DELE1_HRI_DOX_INDEP_REPRESSED",
+      "OMA1_ONLY_INTERACTION",
+      "DELE1_ONLY_INTERACTION",
+      "HRI_ONLY_INTERACTION"
+    ]
+  },
+  "integration_release": "4.99.0-RI10",
+  "live_ri10_api_audit": {
+    "api_catalog_extensions": {
+      "integrated_models_latest_extension": "4.99.0-RI10",
+      "supports_basal_perturbation_decomposition": true,
+      "supports_epistasis_decomposition": true,
+      "supports_minimal_assay_budget": true,
+      "supports_perturbation_mode_discriminability": true,
+      "transcriptomics_latest_extension": "4.99.0-RI10"
+    },
+    "derived_ri10_ora_enrichment": {
+      "control_dox50_vs_dox0": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 3,
+          "padj_bh": 3.2137905401410825e-08,
+          "pvalue": 1.0148812232024471e-08
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 2,
+          "padj_bh": 0.0011559905663095732,
+          "pvalue": 0.0006692576962844898
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 4,
+          "padj_bh": 2.3966862210726607e-05,
+          "pvalue": 8.829896603951907e-06
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 6,
+          "padj_bh": 4.898073186772066e-10,
+          "pvalue": 1.2889666280979122e-10
+        }
+      },
+      "control_oligomycin_vs_untreated": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 4,
+          "padj_bh": 4.002570373306126e-06,
+          "pvalue": 2.73860078173577e-06
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 8,
+          "padj_bh": 1.106777760740603e-05,
+          "pvalue": 8.155204552825496e-06
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 14,
+          "padj_bh": 3.296334974042767e-05,
+          "pvalue": 2.6023697163495527e-05
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 47,
+          "padj_bh": 4.919579311415231e-56,
+          "pvalue": 5.178504538331822e-57
+        }
+      },
+      "dele1_kd_oligomycin_vs_untreated": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 4,
+          "padj_bh": 1.0859571868687647e-05,
+          "pvalue": 2.857782070707276e-06
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 8,
+          "padj_bh": 9.381294983159064e-09,
+          "pvalue": 1.97500947013875e-09
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 14,
+          "padj_bh": 7.97698701991302e-19,
+          "pvalue": 4.1984142210068524e-20
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 9,
+          "padj_bh": 3.077563773026768e-12,
+          "pvalue": 4.859311220568581e-13
+        }
+      },
+      "factorial_baseline_DELE1_KD_vs_control": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 3,
+          "padj_bh": 3.636625561390177e-06,
+          "pvalue": 7.656053813453005e-07
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 27,
+          "padj_bh": 7.351849271034692e-62,
+          "pvalue": 7.738788706352307e-63
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 94,
+          "padj_bh": 8.984748575250246e-249,
+          "pvalue": 4.7288150396053925e-250
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 1,
+          "padj_bh": 0.37967409471535357,
+          "pvalue": 0.27975985926394475
+        }
+      },
+      "factorial_baseline_HRI_KD_vs_control": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 2,
+          "padj_bh": 0.0031497779313916113,
+          "pvalue": 0.0004973333575881492
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 2,
+          "padj_bh": 0.0031497779313916113,
+          "pvalue": 0.00038790124778175465
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 2,
+          "padj_bh": 0.0031497779313916113,
+          "pvalue": 0.00017632913931961254
+        }
+      },
+      "factorial_baseline_OMA1_KD_vs_control": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 1,
+          "padj_bh": 0.014141725017611791,
+          "pvalue": 0.0014886026334328202
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 1,
+          "padj_bh": 0.031182935067200598,
+          "pvalue": 0.0100122793238518
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 1,
+          "padj_bh": 0.07282764059809345,
+          "pvalue": 0.03449730344120216
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 1,
+          "padj_bh": 0.0724668757387728,
+          "pvalue": 0.030512368732114867
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 3,
+          "padj_bh": 1.4993397189903777e-05,
+          "pvalue": 7.891261678896724e-07
+        }
+      },
+      "factorial_interaction_DELE1_KD": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 4,
+          "padj_bh": 1.1435913144703291e-07,
+          "pvalue": 7.824572151639094e-08
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 27,
+          "padj_bh": 1.2659422945609749e-48,
+          "pvalue": 3.331427090949934e-49
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 27,
+          "padj_bh": 7.166577216253979e-26,
+          "pvalue": 3.394694470857148e-26
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 83,
+          "padj_bh": 4.958856754279352e-153,
+          "pvalue": 5.219849215030896e-154
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 56,
+          "padj_bh": 6.7364928925522025e-102,
+          "pvalue": 1.0636567725082426e-102
+        }
+      },
+      "factorial_interaction_HRI_KD": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 4,
+          "padj_bh": 5.768639294332727e-09,
+          "pvalue": 3.33973853882421e-09
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 4,
+          "padj_bh": 7.468516312000074e-05,
+          "pvalue": 5.1100374766316296e-05
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 5,
+          "padj_bh": 0.0010730553342641026,
+          "pvalue": 0.0007906723515630229
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 9,
+          "padj_bh": 2.2744668927426346e-08,
+          "pvalue": 1.4365054059427165e-08
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 56,
+          "padj_bh": 3.1536570304727133e-124,
+          "pvalue": 1.6598194897224807e-125
+        }
+      },
+      "factorial_interaction_OMA1_KD": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 4,
+          "padj_bh": 6.09371165347861e-10,
+          "pvalue": 2.5657733277804675e-10
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 3,
+          "padj_bh": 0.0003398968837042746,
+          "pvalue": 0.0001788930966864603
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 3,
+          "padj_bh": 0.011650904991169858,
+          "pvalue": 0.006745260784361497
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 1,
+          "padj_bh": 0.36644330966140287,
+          "pvalue": 0.2892973497326865
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        }
+      },
+      "hri_kd_oligomycin_vs_untreated": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 0,
+          "padj_bh": 1.0,
+          "pvalue": 1.0
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 3,
+          "padj_bh": 2.5970239108316667e-05,
+          "pvalue": 5.467418759645614e-06
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 3,
+          "padj_bh": 0.0007501100518692731,
+          "pvalue": 0.0002368768584850336
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 7,
+          "padj_bh": 7.739458909057413e-11,
+          "pvalue": 8.146798851639382e-12
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 9,
+          "padj_bh": 2.0341768445688377e-16,
+          "pvalue": 1.0706193918783356e-17
+        }
+      },
+      "oma1_kd_oligomycin_vs_untreated": {
+        "CORE_BASAL_SHIFTED_ANY_KD": {
+          "gene_set_size_in_universe": 4,
+          "overlap_count": 3,
+          "padj_bh": 1.6571957291529828e-07,
+          "pvalue": 5.23324967100942e-08
+        },
+        "DELE1_BASAL_AND_INTERACTION_PRESHIFTED": {
+          "gene_set_size_in_universe": 27,
+          "overlap_count": 2,
+          "padj_bh": 0.00305273681512528,
+          "pvalue": 0.0019280443042896506
+        },
+        "DELE1_BASAL_KNOCKDOWN_REMODELED": {
+          "gene_set_size_in_universe": 94,
+          "overlap_count": 3,
+          "padj_bh": 0.0026058925447230543,
+          "pvalue": 0.0015086746311554526
+        },
+        "DELE1_DE_NOVO_STRESS_SENSITIZED": {
+          "gene_set_size_in_universe": 83,
+          "overlap_count": 6,
+          "padj_bh": 1.6571957291529828e-07,
+          "pvalue": 4.425572975236799e-08
+        },
+        "DELE1_HRI_NON_OMA1_OVERLAP": {
+          "gene_set_size_in_universe": 56,
+          "overlap_count": 9,
+          "padj_bh": 1.398737590685756e-13,
+          "pvalue": 7.361776793082925e-15
+        }
+      }
+    },
+    "epistasis_decomposition_audit": {
+      "audit_digest": "7c3998805dec203e168fb235498a3f254db038f1c85a693da058dbb98b64436f",
+      "audit_digest_valid": true,
+      "audit_id": "TXE-GSE134986-RI10-3KD-EPISTASIS",
+      "report": {
+        "analysis_id": "TX-GSE134986-RI10-BASAL-HISTORICAL_STRICT",
+        "arm_order": [
+          "OMA1_KD",
+          "DELE1_KD",
+          "HRI_KD"
+        ],
+        "baseline_contrast_id": "control_oligomycin_vs_untreated",
+        "baseline_significant_in_universe": 661,
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Multi-arm basal-vs-stress epistasis decomposition is strictly descriptive; calibrated mechanistic kinetics require time-resolved multi-layer measurements.",
+          "status": "blocked"
+        },
+        "combinatorial_epistasis_partitions": [
+          {
+            "any_present_arm_basal_significant_count": 4,
+            "arm_cardinality": 3,
+            "baseline_significant_count": 30,
+            "confounder_independent_count": 23,
+            "confounder_significant_count": 8,
+            "gene_count": 31,
+            "missing_arm_subthreshold_penetrance": [],
+            "missing_arms": [],
+            "partition_id": "OMA1_KD+DELE1_KD+HRI_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 3,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "present_arms": [
+              "OMA1_KD",
+              "DELE1_KD",
+              "HRI_KD"
+            ],
+            "sample_gene_symbols": [
+              "SESN2",
+              "INSIG1",
+              "CEBPB",
+              "SLC7A11",
+              "PCDH17",
+              "SLC3A2",
+              "STC2",
+              "TSC22D3",
+              "PSAT1",
+              "HMGCS1",
+              "CCNB1IP1",
+              "CIRBP",
+              "LIMA1",
+              "HSPH1",
+              "SQLE",
+              "HSPA8",
+              "FDFT1",
+              "DNAJA1",
+              "HSP90AA1",
+              "DHCR24",
+              "SEC63",
+              "UTP3",
+              "HSPA4L",
+              "FASN",
+              "TMSB10",
+              "HSP90AB1",
+              "MTRNR2L12",
+              "HSPA4",
+              "MT-ND4L",
+              "PRDX1"
+            ]
+          },
+          {
+            "any_present_arm_basal_significant_count": 2,
+            "arm_cardinality": 2,
+            "baseline_significant_count": 48,
+            "confounder_independent_count": 50,
+            "confounder_significant_count": 6,
+            "gene_count": 56,
+            "missing_arm_subthreshold_penetrance": [
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.450007,
+                "mean_abs_interaction_log2fc_present_arms": 0.802213,
+                "missing_arm": "OMA1_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 18,
+                "missing_arm_subthreshold_padj_count": 18,
+                "opposite_sign_in_missing_arm_count": 1,
+                "partition_gene_count": 56,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 56,
+                "same_sign_fraction": 0.982143,
+                "same_sign_in_missing_arm_count": 55,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 56,
+                  "pvalue": 8.735643894545251e-20,
+                  "rho": 0.887218045112782,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 0.0
+              }
+            ],
+            "missing_arms": [
+              "OMA1_KD"
+            ],
+            "partition_id": "DELE1_KD+HRI_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 1,
+              "OMA1_KD": 3
+            },
+            "present_arms": [
+              "DELE1_KD",
+              "HRI_KD"
+            ],
+            "sample_gene_symbols": [
+              "GPT2",
+              "CTH",
+              "ASNS",
+              "CA2",
+              "ALDH1L2",
+              "UNC5B",
+              "PLEKHG4",
+              "IFT46",
+              "SARS",
+              "PDPR",
+              "SDCCAG8",
+              "HIST2H2AC",
+              "HIST1H4C",
+              "SLC7A5",
+              "PHGDH",
+              "NSDHL",
+              "SH3KBP1",
+              "WARS",
+              "MSX1",
+              "SHMT2",
+              "GARS",
+              "ZC3H8",
+              "MT-CYB",
+              "PTPN13",
+              "HSPE1",
+              "MT-ND4",
+              "XBP1",
+              "DNAJC3",
+              "SLC7A1",
+              "MT-CO3"
+            ]
+          },
+          {
+            "any_present_arm_basal_significant_count": 0,
+            "arm_cardinality": 2,
+            "baseline_significant_count": 11,
+            "confounder_independent_count": 11,
+            "confounder_significant_count": 0,
+            "gene_count": 11,
+            "missing_arm_subthreshold_penetrance": [
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.273707,
+                "mean_abs_interaction_log2fc_present_arms": 0.497618,
+                "missing_arm": "DELE1_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 5,
+                "missing_arm_subthreshold_padj_count": 5,
+                "opposite_sign_in_missing_arm_count": 0,
+                "partition_gene_count": 11,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 11,
+                "same_sign_fraction": 1.0,
+                "same_sign_in_missing_arm_count": 11,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 11,
+                  "pvalue": 0.011204967253592074,
+                  "rho": 0.7272727272727273,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 0.0009765625
+              }
+            ],
+            "missing_arms": [
+              "DELE1_KD"
+            ],
+            "partition_id": "OMA1_KD+HRI_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "present_arms": [
+              "OMA1_KD",
+              "HRI_KD"
+            ],
+            "sample_gene_symbols": [
+              "SRPRB",
+              "SLC38A2",
+              "TUBB4B",
+              "SRRM1",
+              "ACTB",
+              "RPS26",
+              "DDX6",
+              "SON",
+              "LDHA",
+              "HSPD1",
+              "RPLP1"
+            ]
+          },
+          {
+            "any_present_arm_basal_significant_count": 0,
+            "arm_cardinality": 2,
+            "baseline_significant_count": 5,
+            "confounder_independent_count": 5,
+            "confounder_significant_count": 0,
+            "gene_count": 5,
+            "missing_arm_subthreshold_penetrance": [
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.496907,
+                "mean_abs_interaction_log2fc_present_arms": 0.675075,
+                "missing_arm": "HRI_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 3,
+                "missing_arm_subthreshold_padj_count": 3,
+                "opposite_sign_in_missing_arm_count": 0,
+                "partition_gene_count": 5,
+                "penetrance_classification": "arm_selective_or_qualitatively_divergent",
+                "present_arms_consensus_sign_count": 5,
+                "same_sign_fraction": 1.0,
+                "same_sign_in_missing_arm_count": 5,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 5,
+                  "pvalue": 1.4042654220543602e-24,
+                  "rho": 0.9999999999999999,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 0.0625
+              }
+            ],
+            "missing_arms": [
+              "HRI_KD"
+            ],
+            "partition_id": "OMA1_KD+DELE1_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "present_arms": [
+              "OMA1_KD",
+              "DELE1_KD"
+            ],
+            "sample_gene_symbols": [
+              "TSPYL1",
+              "STX16",
+              "ALDH2",
+              "DHX9",
+              "UBE2N"
+            ]
+          },
+          {
+            "any_present_arm_basal_significant_count": 23,
+            "arm_cardinality": 1,
+            "baseline_significant_count": 87,
+            "confounder_independent_count": 181,
+            "confounder_significant_count": 0,
+            "gene_count": 181,
+            "missing_arm_subthreshold_penetrance": [
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.259745,
+                "mean_abs_interaction_log2fc_present_arms": 0.863801,
+                "missing_arm": "OMA1_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 9,
+                "missing_arm_subthreshold_padj_count": 9,
+                "opposite_sign_in_missing_arm_count": 25,
+                "partition_gene_count": 181,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 181,
+                "same_sign_fraction": 0.861878,
+                "same_sign_in_missing_arm_count": 156,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 181,
+                  "pvalue": 6.171021916006479e-33,
+                  "rho": 0.7422014449638757,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 0.0
+              },
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.368519,
+                "mean_abs_interaction_log2fc_present_arms": 0.863801,
+                "missing_arm": "HRI_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 22,
+                "missing_arm_subthreshold_padj_count": 22,
+                "opposite_sign_in_missing_arm_count": 5,
+                "partition_gene_count": 181,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 181,
+                "same_sign_fraction": 0.972376,
+                "same_sign_in_missing_arm_count": 176,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 181,
+                  "pvalue": 6.558418138062981e-52,
+                  "rho": 0.8508348005585574,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 0.0
+              }
+            ],
+            "missing_arms": [
+              "OMA1_KD",
+              "HRI_KD"
+            ],
+            "partition_id": "DELE1_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 23,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "present_arms": [
+              "DELE1_KD"
+            ],
+            "sample_gene_symbols": [
+              "TSEN34",
+              "IDI1",
+              "MFSD14A",
+              "MT-ATP8",
+              "MSMO1",
+              "CRIPT",
+              "NBPF3",
+              "WDR54",
+              "LRATD2",
+              "DDX47",
+              "SH3PXD2B",
+              "PLAGL2",
+              "SEC61A1",
+              "NPHP3-ACAD11",
+              "UBXN6",
+              "SAMD12",
+              "PSPH",
+              "BAG3",
+              "BEX2",
+              "MEX3D",
+              "TACO1",
+              "ALDH1A2",
+              "ERP29",
+              "ZRANB3",
+              "E2F1",
+              "KIAA0319L",
+              "CLUAP1",
+              "CCDC82",
+              "TRIM56",
+              "PYCR1"
+            ]
+          },
+          {
+            "any_present_arm_basal_significant_count": 0,
+            "arm_cardinality": 1,
+            "baseline_significant_count": 19,
+            "confounder_independent_count": 22,
+            "confounder_significant_count": 2,
+            "gene_count": 24,
+            "missing_arm_subthreshold_penetrance": [
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.955471,
+                "mean_abs_interaction_log2fc_present_arms": 1.455039,
+                "missing_arm": "OMA1_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 9,
+                "missing_arm_subthreshold_padj_count": 9,
+                "opposite_sign_in_missing_arm_count": 0,
+                "partition_gene_count": 24,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 24,
+                "same_sign_fraction": 1.0,
+                "same_sign_in_missing_arm_count": 24,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 24,
+                  "pvalue": 2.3768842141270193e-13,
+                  "rho": 0.957391304347826,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 1.19209e-07
+              },
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 1.098032,
+                "mean_abs_interaction_log2fc_present_arms": 1.455039,
+                "missing_arm": "DELE1_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 9,
+                "missing_arm_subthreshold_padj_count": 9,
+                "opposite_sign_in_missing_arm_count": 0,
+                "partition_gene_count": 24,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 24,
+                "same_sign_fraction": 1.0,
+                "same_sign_in_missing_arm_count": 24,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 24,
+                  "pvalue": 2.109019191564423e-12,
+                  "rho": 0.9478260869565217,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 1.19209e-07
+              }
+            ],
+            "missing_arms": [
+              "OMA1_KD",
+              "DELE1_KD"
+            ],
+            "partition_id": "HRI_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "present_arms": [
+              "HRI_KD"
+            ],
+            "sample_gene_symbols": [
+              "DDR2",
+              "CHAC1",
+              "DDIT3",
+              "SLC1A4",
+              "LRP1B",
+              "NHSL1",
+              "HHIP",
+              "EIF4EBP1",
+              "AGA",
+              "RNF4",
+              "AHDC1",
+              "ZBED3",
+              "ATF3",
+              "QPRT",
+              "MTHFD2",
+              "CEBPG",
+              "STIP1",
+              "CLIC4",
+              "TFAP2A",
+              "ARL10",
+              "NUTF2",
+              "CHD1L",
+              "IARS",
+              "VDAC1"
+            ]
+          },
+          {
+            "any_present_arm_basal_significant_count": 1,
+            "arm_cardinality": 1,
+            "baseline_significant_count": 17,
+            "confounder_independent_count": 18,
+            "confounder_significant_count": 0,
+            "gene_count": 18,
+            "missing_arm_subthreshold_penetrance": [
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.240505,
+                "mean_abs_interaction_log2fc_present_arms": 0.537673,
+                "missing_arm": "DELE1_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 5,
+                "missing_arm_subthreshold_padj_count": 5,
+                "opposite_sign_in_missing_arm_count": 3,
+                "partition_gene_count": 18,
+                "penetrance_classification": "partially_concordant_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 18,
+                "same_sign_fraction": 0.833333,
+                "same_sign_in_missing_arm_count": 15,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 18,
+                  "pvalue": 0.0011989848082819953,
+                  "rho": 0.7007223942208461,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 0.007537841797
+              },
+              {
+                "mean_abs_interaction_log2fc_missing_arm": 0.3503,
+                "mean_abs_interaction_log2fc_present_arms": 0.537673,
+                "missing_arm": "HRI_KD",
+                "missing_arm_same_sign_and_subthreshold_count": 5,
+                "missing_arm_subthreshold_padj_count": 5,
+                "opposite_sign_in_missing_arm_count": 0,
+                "partition_gene_count": 18,
+                "penetrance_classification": "predominantly_quantitative_subthreshold_penetrance",
+                "present_arms_consensus_sign_count": 18,
+                "same_sign_fraction": 1.0,
+                "same_sign_in_missing_arm_count": 18,
+                "spearman_interaction_vs_first_present_arm": {
+                  "n": 18,
+                  "pvalue": 8.23105971317053e-06,
+                  "rho": 0.8493292053663571,
+                  "status": "computed"
+                },
+                "subthreshold_padj_cutoff": 0.2,
+                "two_sided_binomial_sign_test_pvalue": 7.629395e-06
+              }
+            ],
+            "missing_arms": [
+              "DELE1_KD",
+              "HRI_KD"
+            ],
+            "partition_id": "OMA1_KD",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "present_arms": [
+              "OMA1_KD"
+            ],
+            "sample_gene_symbols": [
+              "VEGFA",
+              "WDR74",
+              "TBC1D31",
+              "BBC3",
+              "ZFHX4",
+              "PSMD1",
+              "KPNA3",
+              "EIF5B",
+              "PTPN1",
+              "DBI",
+              "SNRPD1",
+              "BCCIP",
+              "SOX4",
+              "COX6A1",
+              "BCLAF1",
+              "TOP1",
+              "SFPQ",
+              "HMGB1"
+            ]
+          }
+        ],
+        "confounder_contrast_id": "control_dox50_vs_dox0",
+        "data_scope": "public_authorized",
+        "dataset_id": "GSE134986",
+        "engine_version": "0.4.0-ri10",
+        "panel_profiles": [
+          {
+            "baseline_significant_count": 5,
+            "matched_gene_count": 7,
+            "panel_source": "builtin_candidate_signature",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 2,
+              "HRI_KD": 5,
+              "OMA1_KD": 1
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.480899,
+              "HRI_KD": -0.075726,
+              "OMA1_KD": -0.201205
+            },
+            "signature_id": "ISR_ATF4_RESPONSE_CANDIDATE"
+          },
+          {
+            "baseline_significant_count": 3,
+            "matched_gene_count": 7,
+            "panel_source": "builtin_candidate_signature",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 2,
+              "OMA1_KD": 1
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.057762,
+              "HRI_KD": -0.10027,
+              "OMA1_KD": -0.179768
+            },
+            "signature_id": "MTUPR_PROTEOSTASIS_CANDIDATE"
+          },
+          {
+            "baseline_significant_count": 0,
+            "matched_gene_count": 3,
+            "panel_source": "builtin_candidate_signature",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 1,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.041441,
+              "HRI_KD": -1.627792,
+              "OMA1_KD": -1.829901
+            },
+            "signature_id": "MITO_IMPORT_ISR_CONTEXT_CANDIDATE"
+          },
+          {
+            "baseline_significant_count": 10,
+            "matched_gene_count": 12,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 3,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 6,
+              "HRI_KD": 9,
+              "OMA1_KD": 3
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.363862,
+              "HRI_KD": -0.120978,
+              "OMA1_KD": -0.148907
+            },
+            "signature_id": "ISR_ATF4_EXTENDED_CANDIDATE"
+          },
+          {
+            "baseline_significant_count": 1,
+            "matched_gene_count": 8,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 1,
+              "OMA1_KD": 1
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.104298,
+              "HRI_KD": 0.029955,
+              "OMA1_KD": -0.075515
+            },
+            "signature_id": "OXPHOS_NUCLEAR_REFERENCE_SET"
+          },
+          {
+            "baseline_significant_count": 30,
+            "matched_gene_count": 31,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 3,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 31,
+              "HRI_KD": 31,
+              "OMA1_KD": 31
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.085221,
+              "HRI_KD": -0.076108,
+              "OMA1_KD": -0.047532
+            },
+            "signature_id": "OMA1_DELE1_HRI_CORE_ALL"
+          },
+          {
+            "baseline_significant_count": 11,
+            "matched_gene_count": 12,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 2,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 12,
+              "HRI_KD": 12,
+              "OMA1_KD": 12
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.15811,
+              "HRI_KD": -0.104946,
+              "OMA1_KD": 0.025116
+            },
+            "signature_id": "OMA1_DELE1_HRI_CORE_INDUCED"
+          },
+          {
+            "baseline_significant_count": 19,
+            "matched_gene_count": 19,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 19,
+              "HRI_KD": 19,
+              "OMA1_KD": 19
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.039185,
+              "HRI_KD": -0.057894,
+              "OMA1_KD": -0.093415
+            },
+            "signature_id": "OMA1_DELE1_HRI_CORE_REPRESSED"
+          },
+          {
+            "baseline_significant_count": 8,
+            "matched_gene_count": 8,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 2,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 8,
+              "HRI_KD": 8,
+              "OMA1_KD": 8
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.32364,
+              "HRI_KD": -0.259619,
+              "OMA1_KD": -0.12459
+            },
+            "signature_id": "OMA1_DELE1_HRI_DOX_SHARED"
+          },
+          {
+            "baseline_significant_count": 22,
+            "matched_gene_count": 23,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 23,
+              "HRI_KD": 23,
+              "OMA1_KD": 23
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.002292,
+              "HRI_KD": -0.012278,
+              "OMA1_KD": -0.020729
+            },
+            "signature_id": "OMA1_DELE1_HRI_DOX_INDEPENDENT"
+          },
+          {
+            "baseline_significant_count": 17,
+            "matched_gene_count": 17,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 17,
+              "HRI_KD": 17,
+              "OMA1_KD": 17
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.044532,
+              "HRI_KD": -0.042461,
+              "OMA1_KD": -0.068234
+            },
+            "signature_id": "OMA1_DELE1_HRI_DOX_INDEP_REPRESSED"
+          },
+          {
+            "baseline_significant_count": 17,
+            "matched_gene_count": 18,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 0,
+              "OMA1_KD": 18
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": 0.014639,
+              "HRI_KD": -0.018133,
+              "OMA1_KD": -0.026815
+            },
+            "signature_id": "OMA1_ONLY_INTERACTION"
+          },
+          {
+            "baseline_significant_count": 87,
+            "matched_gene_count": 181,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 23,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 181,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": 0.013032,
+              "HRI_KD": -0.006855,
+              "OMA1_KD": 0.014892
+            },
+            "signature_id": "DELE1_ONLY_INTERACTION"
+          },
+          {
+            "baseline_significant_count": 19,
+            "matched_gene_count": 24,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 0,
+              "OMA1_KD": 0
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 24,
+              "OMA1_KD": 0
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.185057,
+              "HRI_KD": 0.012176,
+              "OMA1_KD": -0.034745
+            },
+            "signature_id": "HRI_ONLY_INTERACTION"
+          },
+          {
+            "baseline_significant_count": 48,
+            "matched_gene_count": 56,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 1,
+              "HRI_KD": 1,
+              "OMA1_KD": 3
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 56,
+              "HRI_KD": 56,
+              "OMA1_KD": 0
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.028077,
+              "HRI_KD": -0.072955,
+              "OMA1_KD": -0.038126
+            },
+            "signature_id": "DELE1_HRI_NON_OMA1_OVERLAP"
+          },
+          {
+            "baseline_significant_count": 14,
+            "matched_gene_count": 95,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 95,
+              "HRI_KD": 2,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 27,
+              "HRI_KD": 5,
+              "OMA1_KD": 3
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.187718,
+              "HRI_KD": -0.079642,
+              "OMA1_KD": 0.02799
+            },
+            "signature_id": "DELE1_BASAL_KNOCKDOWN_REMODELED"
+          },
+          {
+            "baseline_significant_count": 8,
+            "matched_gene_count": 27,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 27,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 27,
+              "HRI_KD": 4,
+              "OMA1_KD": 3
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.090025,
+              "HRI_KD": -0.093016,
+              "OMA1_KD": 0.038765
+            },
+            "signature_id": "DELE1_BASAL_AND_INTERACTION_PRESHIFTED"
+          },
+          {
+            "baseline_significant_count": 0,
+            "matched_gene_count": 84,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 0,
+              "HRI_KD": 1,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 84,
+              "HRI_KD": 8,
+              "OMA1_KD": 1
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": 0.076609,
+              "HRI_KD": 0.004863,
+              "OMA1_KD": 0.021975
+            },
+            "signature_id": "DELE1_DE_NOVO_STRESS_SENSITIZED"
+          },
+          {
+            "baseline_significant_count": 4,
+            "matched_gene_count": 4,
+            "panel_source": "uploaded_gmt",
+            "per_arm_basal_significant_counts": {
+              "DELE1_KD": 3,
+              "HRI_KD": 0,
+              "OMA1_KD": 1
+            },
+            "per_arm_interaction_significant_counts": {
+              "DELE1_KD": 4,
+              "HRI_KD": 4,
+              "OMA1_KD": 4
+            },
+            "per_arm_mean_basal_log2fc": {
+              "DELE1_KD": -0.527839,
+              "HRI_KD": -0.386033,
+              "OMA1_KD": -0.240016
+            },
+            "signature_id": "CORE_BASAL_SHIFTED_ANY_KD"
+          }
+        ],
+        "per_arm_factorial_decomposition": {
+          "DELE1_KD": {
+            "arm_exclusive_interaction_summary": {
+              "exclusive_basal_significant_count": 23,
+              "exclusive_baseline_significant_count": 87,
+              "exclusive_confounder_significant_count": 0,
+              "exclusive_count": 181,
+              "mean_abs_basal_log2fc": 0.345295,
+              "mean_abs_baseline_log2fc": 0.361039,
+              "mean_abs_interaction_log2fc": 0.863801
+            },
+            "arm_id": "DELE1_KD",
+            "basal_perturbation_contrast_id": "factorial_baseline_DELE1_KD_vs_control",
+            "basal_significant_count": 95,
+            "interaction_contrast_id": "factorial_interaction_DELE1_KD",
+            "interaction_significant_count": 273,
+            "perturbed_contrast_id": "dele1_kd_oligomycin_vs_untreated",
+            "stratum_counts": {
+              "basal_knockdown_pre_shifted_interaction_without_baseline": 19,
+              "basal_knockdown_pre_shifted_with_baseline_and_interaction": 8,
+              "basal_shift_only_no_interaction": 68,
+              "de_novo_stress_sensitized": 84,
+              "non_significant_across_contrasts": 10672,
+              "pure_stress_attenuation": 162,
+              "stress_response_only_no_interaction": 485
+            }
+          },
+          "HRI_KD": {
+            "arm_exclusive_interaction_summary": {
+              "exclusive_basal_significant_count": 0,
+              "exclusive_baseline_significant_count": 19,
+              "exclusive_confounder_significant_count": 2,
+              "exclusive_count": 24,
+              "mean_abs_basal_log2fc": 0.295046,
+              "mean_abs_baseline_log2fc": 1.30503,
+              "mean_abs_interaction_log2fc": 1.455039
+            },
+            "arm_id": "HRI_KD",
+            "basal_perturbation_contrast_id": "factorial_baseline_HRI_KD_vs_control",
+            "basal_significant_count": 4,
+            "interaction_contrast_id": "factorial_interaction_HRI_KD",
+            "interaction_significant_count": 122,
+            "perturbed_contrast_id": "hri_kd_oligomycin_vs_untreated",
+            "stratum_counts": {
+              "basal_knockdown_pre_shifted_interaction_without_baseline": 1,
+              "basal_shift_only_no_interaction": 3,
+              "de_novo_stress_sensitized": 13,
+              "non_significant_across_contrasts": 10822,
+              "pure_stress_attenuation": 108,
+              "stress_response_only_no_interaction": 551
+            }
+          },
+          "OMA1_KD": {
+            "arm_exclusive_interaction_summary": {
+              "exclusive_basal_significant_count": 1,
+              "exclusive_baseline_significant_count": 17,
+              "exclusive_confounder_significant_count": 0,
+              "exclusive_count": 18,
+              "mean_abs_basal_log2fc": 0.172093,
+              "mean_abs_baseline_log2fc": 0.497516,
+              "mean_abs_interaction_log2fc": 0.537673
+            },
+            "arm_id": "OMA1_KD",
+            "basal_perturbation_contrast_id": "factorial_baseline_OMA1_KD_vs_control",
+            "basal_significant_count": 6,
+            "interaction_contrast_id": "factorial_interaction_OMA1_KD",
+            "interaction_significant_count": 65,
+            "perturbed_contrast_id": "oma1_kd_oligomycin_vs_untreated",
+            "stratum_counts": {
+              "basal_knockdown_pre_shifted_with_baseline_and_interaction": 2,
+              "basal_shift_only_no_interaction": 4,
+              "de_novo_stress_sensitized": 2,
+              "non_significant_across_contrasts": 10832,
+              "pure_stress_attenuation": 61,
+              "stress_response_only_no_interaction": 597
+            }
+          }
+        },
+        "schema": "medusa.transcriptomics.multi_arm_epistasis_decomposition.v1",
+        "scientific_scope": {
+          "clinical_use_authorized": false,
+          "mechanistic_validation_claimed": false,
+          "parameter_calibration_performed": false,
+          "statistics_computed_by_medusa": false
+        },
+        "shared_universe_gene_count": 11498,
+        "thresholds": {
+          "absolute_log2_fold_change_threshold": 0.0,
+          "fdr_threshold": 0.05,
+          "subthreshold_padj_cutoff": 0.2
+        },
+        "union_interaction_significant_count": 326,
+        "unmeasured_mechanistic_layers": [
+          "OMA1 protease activation and DELE1 cleavage",
+          "DELE1 cytosolic accumulation and EIF2AK1 (HRI) dimerization/activation",
+          "eIF2alpha Ser51 phosphorylation kinetics and translational attenuation flux",
+          "ATF4/CHOP protein abundance, nuclear translocation, and promoter occupancy",
+          "Cellular oxygen consumption rate (OCR), ATP/ADP ratio, and membrane potential",
+          "Mitophagy clearance flux and mitochondrial morphology kinetics"
+        ]
+      }
+    },
+    "isolated_sqlite_db": "data/GSE134986/api_ingest/medusa_ri10_epistasis.sqlite",
+    "minimal_assay_budget_run": {
+      "digest_valid": true,
+      "integration_release": "4.99.0-RI10",
+      "linkage_manifest_valid": true,
+      "minimal_assay_budget": {
+        "base_observation_layer": "transcript_proxies_only",
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Minimal wet-lab budget search uses synthetic noise profiles only; empirical calibration remains blocked until measured wet-lab assays are ingested.",
+          "status": "blocked"
+        },
+        "effective_inputs": {
+          "environmental_stress": 0.8,
+          "precursor_load": 0.45,
+          "protein_synthesis_load": 0.4
+        },
+        "evaluated_timepoint_schedules": [
+          [
+            0.15,
+            1.0
+          ],
+          [
+            0.15,
+            0.5,
+            1.0
+          ],
+          [
+            0.05,
+            0.15,
+            0.35,
+            0.7,
+            1.0
+          ]
+        ],
+        "fim_rank_vs_practical_gap": {
+          "base_layer_fim_nullspace": 0,
+          "formal_fim_rank_insufficient_for_practical_bounds": true,
+          "k1_singletons_full_fim_rank_count": 4,
+          "k1_singletons_practically_bounded_count": 0,
+          "k2_fim_conditioning_ranking": [
+            {
+              "assay_ids": [
+                "bioenergetics_ocr_atp",
+                "mitochondrial_damage_mitophagy"
+              ],
+              "condition_number": 5.161717,
+              "log10_d_optimality": -1.607985,
+              "numerical_rank": 4
+            },
+            {
+              "assay_ids": [
+                "proteostasis_chaperone_burden",
+                "mitochondrial_damage_mitophagy"
+              ],
+              "condition_number": 130.909468,
+              "log10_d_optimality": -4.893584,
+              "numerical_rank": 4
+            },
+            {
+              "assay_ids": [
+                "mitochondrial_damage_mitophagy",
+                "translation_eif2a_attenuation"
+              ],
+              "condition_number": 130.91033,
+              "log10_d_optimality": -4.770812,
+              "numerical_rank": 4
+            },
+            {
+              "assay_ids": [
+                "bioenergetics_ocr_atp",
+                "proteostasis_chaperone_burden"
+              ],
+              "condition_number": 147.389034,
+              "log10_d_optimality": -7.532214,
+              "numerical_rank": 4
+            },
+            {
+              "assay_ids": [
+                "bioenergetics_ocr_atp",
+                "translation_eif2a_attenuation"
+              ],
+              "condition_number": 147.391761,
+              "log10_d_optimality": -7.408589,
+              "numerical_rank": 4
+            },
+            {
+              "assay_ids": [
+                "proteostasis_chaperone_burden",
+                "translation_eif2a_attenuation"
+              ],
+              "condition_number": 1589.241457,
+              "log10_d_optimality": -16.185342,
+              "numerical_rank": 4
+            }
+          ]
+        },
+        "full_multilayer_reference": {
+          "all_targets_bounded": true,
+          "assay_count": 4,
+          "assay_ids": [
+            "bioenergetics_ocr_atp",
+            "proteostasis_chaperone_burden",
+            "mitochondrial_damage_mitophagy",
+            "translation_eif2a_attenuation"
+          ],
+          "bounded_parameter_count": 4,
+          "fim_condition_number": 4.316772,
+          "fim_log10_d_optimality": -1.452694,
+          "fim_nullspace_dimension": 0,
+          "fim_numerical_rank": 4,
+          "mean_relative_ci95_width": 0.146195,
+          "observable_count": 9,
+          "observables": [
+            "isr_activity",
+            "mtupr_program",
+            "translation_brake",
+            "import_competence",
+            "proteotoxic_burden",
+            "proteostasis_capacity",
+            "damaged_fraction",
+            "energy_capacity",
+            "mitophagy_engagement"
+          ],
+          "per_parameter": {
+            "damage_rate": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 3043.591339,
+              "relative_ci95_width": 0.015948
+            },
+            "energy_damage_sensitivity": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 338.79505,
+              "relative_ci95_width": 0.077929
+            },
+            "mitophagy_activation_rate": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 2723.498723,
+              "relative_ci95_width": 0.018046
+            },
+            "stress_to_isr_coupling": {
+              "classification": "practically_identifiable_bounded",
+              "max_delta_chi2": 23.670289,
+              "relative_ci95_width": 0.472858
+            }
+          },
+          "sample_fractions": [
+            0.05,
+            0.15,
+            0.35,
+            0.7,
+            1.0
+          ],
+          "scalar_observation_count": 360,
+          "subset_id": "full_multilayer_reference",
+          "target_parameter_count": 4,
+          "timepoint_count": 5,
+          "unbounded_parameters": []
+        },
+        "grid_points": 7,
+        "minimum_budget_design": {
+          "all_targets_practically_bounded": true,
+          "full_multilayer_scalar_observation_count": 360,
+          "mean_relative_ci95_width": 0.204827,
+          "minimal_assay_count": 2,
+          "minimal_assay_ids": [
+            "bioenergetics_ocr_atp",
+            "mitochondrial_damage_mitophagy"
+          ],
+          "minimal_observables": [
+            "isr_activity",
+            "mtupr_program",
+            "import_competence",
+            "energy_capacity",
+            "damaged_fraction",
+            "mitophagy_engagement"
+          ],
+          "minimal_sample_fractions": [
+            0.15,
+            0.5,
+            1.0
+          ],
+          "scalar_observation_compression_factor": 2.5,
+          "scalar_observation_count": 144,
+          "scalar_observation_reduction_percent": 60.0,
+          "stress_dose_count": 2,
+          "timepoint_count": 3
+        },
+        "noise_sd": 0.015,
+        "nuisance_parameters": [
+          "stress_to_isr_coupling",
+          "isr_activation_rate",
+          "isr_deactivation_rate",
+          "mtupr_activation_rate",
+          "mtupr_deactivation_rate",
+          "damage_to_import_coupling",
+          "translation_activation_rate",
+          "proteostasis_induction_rate",
+          "damage_rate",
+          "energy_damage_sensitivity",
+          "mitophagy_activation_rate"
+        ],
+        "reference_sample_fractions": [
+          0.05,
+          0.15,
+          0.35,
+          0.7,
+          1.0
+        ],
+        "relative_span": 0.65,
+        "scenario_labels": [
+          "baseline_stress",
+          "OMA1_KD_probe",
+          "DELE1_KD_probe",
+          "HRI_KD_probe"
+        ],
+        "schema": "medusa.biology.coupled_minimal_assay_budget.v1",
+        "scientific_scope": {
+          "biological_validation_claimed": false,
+          "clinical_use_authorized": false,
+          "parameter_calibration_performed": false,
+          "simulated_outputs_are_not_measurements": true
+        },
+        "seed": 2026,
+        "stress_levels": [
+          0.25,
+          0.8
+        ],
+        "subset_profile_evaluations": [
+          {
+            "all_targets_bounded": false,
+            "assay_count": 0,
+            "assay_ids": [],
+            "bounded_parameter_count": 1,
+            "fim_condition_number": 1327.847938,
+            "fim_log10_d_optimality": -16.343414,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.643872,
+            "observable_count": 3,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "one_sided_bounded",
+                "max_delta_chi2": 5.856785,
+                "relative_ci95_width": null
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.048499,
+                "relative_ci95_width": null
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.029849,
+                "relative_ci95_width": null
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 16.655057,
+                "relative_ci95_width": 0.643872
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 120,
+            "subset_id": "k0_base_layer",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": [
+              "energy_damage_sensitivity",
+              "damage_rate",
+              "mitophagy_activation_rate"
+            ]
+          },
+          {
+            "all_targets_bounded": false,
+            "assay_count": 1,
+            "assay_ids": [
+              "mitochondrial_damage_mitophagy"
+            ],
+            "bounded_parameter_count": 3,
+            "fim_condition_number": 130.910033,
+            "fim_log10_d_optimality": -4.912433,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.254731,
+            "observable_count": 5,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2088.051202,
+                "relative_ci95_width": 0.102112
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.463596,
+                "relative_ci95_width": null
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2674.319776,
+                "relative_ci95_width": 0.01399
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 16.639488,
+                "relative_ci95_width": 0.648092
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 200,
+            "subset_id": "k1_mitochondrial_damage_mitophagy",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": [
+              "energy_damage_sensitivity"
+            ]
+          },
+          {
+            "all_targets_bounded": false,
+            "assay_count": 1,
+            "assay_ids": [
+              "bioenergetics_ocr_atp"
+            ],
+            "bounded_parameter_count": 3,
+            "fim_condition_number": 147.402015,
+            "fim_log10_d_optimality": -7.551401,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.611802,
+            "observable_count": 4,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 163.466656,
+                "relative_ci95_width": 0.496882
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 16.400398,
+                "relative_ci95_width": 0.696254
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.785636,
+                "relative_ci95_width": null
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 18.77421,
+                "relative_ci95_width": 0.642269
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 160,
+            "subset_id": "k1_bioenergetics_ocr_atp",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": [
+              "mitophagy_activation_rate"
+            ]
+          },
+          {
+            "all_targets_bounded": false,
+            "assay_count": 1,
+            "assay_ids": [
+              "proteostasis_chaperone_burden"
+            ],
+            "bounded_parameter_count": 1,
+            "fim_condition_number": 1357.041764,
+            "fim_log10_d_optimality": -16.323566,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.56638,
+            "observable_count": 5,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "proteotoxic_burden",
+              "proteostasis_capacity"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "one_sided_bounded",
+                "max_delta_chi2": 7.023621,
+                "relative_ci95_width": null
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.138072,
+                "relative_ci95_width": null
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.007097,
+                "relative_ci95_width": null
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 16.288185,
+                "relative_ci95_width": 0.56638
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 200,
+            "subset_id": "k1_proteostasis_chaperone_burden",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": [
+              "energy_damage_sensitivity",
+              "damage_rate",
+              "mitophagy_activation_rate"
+            ]
+          },
+          {
+            "all_targets_bounded": false,
+            "assay_count": 1,
+            "assay_ids": [
+              "translation_eif2a_attenuation"
+            ],
+            "bounded_parameter_count": 1,
+            "fim_condition_number": 1564.432117,
+            "fim_log10_d_optimality": -16.199932,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.486395,
+            "observable_count": 4,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "translation_brake"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "one_sided_bounded",
+                "max_delta_chi2": 6.89263,
+                "relative_ci95_width": null
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.158257,
+                "relative_ci95_width": null
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_unidentifiable_flat",
+                "max_delta_chi2": 0.01493,
+                "relative_ci95_width": null
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 24.81077,
+                "relative_ci95_width": 0.486395
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 160,
+            "subset_id": "k1_translation_eif2a_attenuation",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": [
+              "energy_damage_sensitivity",
+              "damage_rate",
+              "mitophagy_activation_rate"
+            ]
+          },
+          {
+            "all_targets_bounded": true,
+            "assay_count": 2,
+            "assay_ids": [
+              "bioenergetics_ocr_atp",
+              "mitochondrial_damage_mitophagy"
+            ],
+            "bounded_parameter_count": 4,
+            "fim_condition_number": 5.161717,
+            "fim_log10_d_optimality": -1.607985,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.196805,
+            "observable_count": 6,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2917.878735,
+                "relative_ci95_width": 0.048925
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 319.63579,
+                "relative_ci95_width": 0.074047
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2685.208002,
+                "relative_ci95_width": 0.016643
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 18.801018,
+                "relative_ci95_width": 0.647605
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 240,
+            "subset_id": "k2_bioenergetics_ocr_atp+mitochondrial_damage_mitophagy",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": []
+          },
+          {
+            "all_targets_bounded": false,
+            "assay_count": 2,
+            "assay_ids": [
+              "proteostasis_chaperone_burden",
+              "mitochondrial_damage_mitophagy"
+            ],
+            "bounded_parameter_count": 3,
+            "fim_condition_number": 130.909468,
+            "fim_log10_d_optimality": -4.893584,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.209697,
+            "observable_count": 7,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "proteotoxic_burden",
+              "proteostasis_capacity",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2164.557176,
+                "relative_ci95_width": 0.037119
+              },
+              "energy_damage_sensitivity": {
+                "classification": "one_sided_bounded",
+                "max_delta_chi2": 4.031916,
+                "relative_ci95_width": null
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2713.794482,
+                "relative_ci95_width": 0.016018
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 17.426348,
+                "relative_ci95_width": 0.575954
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 280,
+            "subset_id": "k2_proteostasis_chaperone_burden+mitochondrial_damage_mitophagy",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": [
+              "energy_damage_sensitivity"
+            ]
+          }
+        ],
+        "target_parameters": [
+          "energy_damage_sensitivity",
+          "damage_rate",
+          "stress_to_isr_coupling",
+          "mitophagy_activation_rate"
+        ],
+        "temporal_sparsification_on_minimal_subset": [
+          {
+            "all_targets_bounded": false,
+            "assay_count": 2,
+            "assay_ids": [
+              "bioenergetics_ocr_atp",
+              "mitochondrial_damage_mitophagy"
+            ],
+            "bounded_parameter_count": 3,
+            "fim_condition_number": 6.14001,
+            "fim_log10_d_optimality": -2.885018,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.122926,
+            "observable_count": 6,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 1402.849089,
+                "relative_ci95_width": 0.09439
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 188.076931,
+                "relative_ci95_width": 0.232686
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 1523.485931,
+                "relative_ci95_width": 0.041702
+              },
+              "stress_to_isr_coupling": {
+                "classification": "one_sided_bounded",
+                "max_delta_chi2": 12.256945,
+                "relative_ci95_width": null
+              }
+            },
+            "sample_fractions": [
+              0.15,
+              1.0
+            ],
+            "scalar_observation_count": 96,
+            "schedule_id": "tp_2",
+            "subset_id": "focus_tp_2",
+            "target_parameter_count": 4,
+            "timepoint_count": 2,
+            "unbounded_parameters": [
+              "stress_to_isr_coupling"
+            ]
+          },
+          {
+            "all_targets_bounded": true,
+            "assay_count": 2,
+            "assay_ids": [
+              "bioenergetics_ocr_atp",
+              "mitochondrial_damage_mitophagy"
+            ],
+            "bounded_parameter_count": 4,
+            "fim_condition_number": 5.298876,
+            "fim_log10_d_optimality": -2.144885,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.204827,
+            "observable_count": 6,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 1977.091305,
+                "relative_ci95_width": 0.073415
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 297.383276,
+                "relative_ci95_width": 0.175789
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2121.788136,
+                "relative_ci95_width": 0.044718
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 18.058745,
+                "relative_ci95_width": 0.525385
+              }
+            },
+            "sample_fractions": [
+              0.15,
+              0.5,
+              1.0
+            ],
+            "scalar_observation_count": 144,
+            "schedule_id": "tp_3",
+            "subset_id": "focus_tp_3",
+            "target_parameter_count": 4,
+            "timepoint_count": 3,
+            "unbounded_parameters": []
+          },
+          {
+            "all_targets_bounded": true,
+            "assay_count": 2,
+            "assay_ids": [
+              "bioenergetics_ocr_atp",
+              "mitochondrial_damage_mitophagy"
+            ],
+            "bounded_parameter_count": 4,
+            "fim_condition_number": 5.161717,
+            "fim_log10_d_optimality": -1.607985,
+            "fim_nullspace_dimension": 0,
+            "fim_numerical_rank": 4,
+            "mean_relative_ci95_width": 0.196805,
+            "observable_count": 6,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "per_parameter": {
+              "damage_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2917.878735,
+                "relative_ci95_width": 0.048925
+              },
+              "energy_damage_sensitivity": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 319.63579,
+                "relative_ci95_width": 0.074047
+              },
+              "mitophagy_activation_rate": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 2685.208002,
+                "relative_ci95_width": 0.016643
+              },
+              "stress_to_isr_coupling": {
+                "classification": "practically_identifiable_bounded",
+                "max_delta_chi2": 18.801018,
+                "relative_ci95_width": 0.647605
+              }
+            },
+            "sample_fractions": [
+              0.05,
+              0.15,
+              0.35,
+              0.7,
+              1.0
+            ],
+            "scalar_observation_count": 240,
+            "schedule_id": "tp_5",
+            "subset_id": "k2_bioenergetics_ocr_atp+mitochondrial_damage_mitophagy",
+            "target_parameter_count": 4,
+            "timepoint_count": 5,
+            "unbounded_parameters": []
+          }
+        ],
+        "warnings": []
+      },
+      "run_digest": "963637e1c988a7ec0a7a401bd1974baf16f21b31a923243c9f884e116bb77018",
+      "run_id": "BIO-GSE134986-RI10-MIN-BUDGET"
+    },
+    "mode_discriminability_run": {
+      "digest_valid": true,
+      "integration_release": "4.99.0-RI10",
+      "linkage_manifest_valid": true,
+      "mode_discriminability": {
+        "calibration_gate": {
+          "eligible_for_parameter_calibration": false,
+          "reason": "Mode discriminability measures synthetic forward-trajectory SNR only; empirical discrimination requires multi-layer laboratory measurements.",
+          "status": "blocked"
+        },
+        "cross_layer_gains": [
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.0797,
+              "multilayer_bioenergetic_proteostasis": 1.1185
+            },
+            "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 1.8589,
+              "multilayer_bioenergetic_proteostasis": 1.9258,
+              "transcript_proxies_only": 1.7217
+            },
+            "transcript_only_snr": 1.7217
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.0797,
+              "multilayer_bioenergetic_proteostasis": 1.1315
+            },
+            "pair_id": "dele1_kd_stress_only_probe__vs__hri_kd_probe",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 4.8625,
+              "multilayer_bioenergetic_proteostasis": 5.0959,
+              "transcript_proxies_only": 4.5037
+            },
+            "transcript_only_snr": 4.5037
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.1276,
+              "multilayer_bioenergetic_proteostasis": 1.1495
+            },
+            "pair_id": "oma1_kd_probe__vs__hri_kd_probe",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 5.4761,
+              "multilayer_bioenergetic_proteostasis": 5.5822,
+              "transcript_proxies_only": 4.8564
+            },
+            "transcript_only_snr": 4.8564
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.6911,
+              "multilayer_bioenergetic_proteostasis": 1.9638
+            },
+            "pair_id": "dele1_kd_basal_preshifted_probe__vs__hri_kd_probe",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 30.2797,
+              "multilayer_bioenergetic_proteostasis": 35.1625,
+              "transcript_proxies_only": 17.9057
+            },
+            "transcript_only_snr": 17.9057
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.7153,
+              "multilayer_bioenergetic_proteostasis": 1.9528
+            },
+            "pair_id": "oma1_kd_probe__vs__dele1_kd_basal_preshifted_probe",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 31.9219,
+              "multilayer_bioenergetic_proteostasis": 36.3409,
+              "transcript_proxies_only": 18.6097
+            },
+            "transcript_only_snr": 18.6097
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.6825,
+              "multilayer_bioenergetic_proteostasis": 1.9137
+            },
+            "pair_id": "dele1_kd_stress_only_probe__vs__dele1_kd_basal_preshifted_probe",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 31.73,
+              "multilayer_bioenergetic_proteostasis": 36.0906,
+              "transcript_proxies_only": 18.859
+            },
+            "transcript_only_snr": 18.859
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.1793,
+              "multilayer_bioenergetic_proteostasis": 1.3579
+            },
+            "pair_id": "dele1_kd_basal_preshifted_probe__vs__mtupr_selective_attenuation",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 43.6077,
+              "multilayer_bioenergetic_proteostasis": 50.2103,
+              "transcript_proxies_only": 36.9761
+            },
+            "transcript_only_snr": 36.9761
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.0083,
+              "multilayer_bioenergetic_proteostasis": 1.2731
+            },
+            "pair_id": "dele1_kd_stress_only_probe__vs__mtupr_selective_attenuation",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 38.9016,
+              "multilayer_bioenergetic_proteostasis": 49.1219,
+              "transcript_proxies_only": 38.583
+            },
+            "transcript_only_snr": 38.583
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.0095,
+              "multilayer_bioenergetic_proteostasis": 1.2724
+            },
+            "pair_id": "oma1_kd_probe__vs__mtupr_selective_attenuation",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 39.6223,
+              "multilayer_bioenergetic_proteostasis": 49.94,
+              "transcript_proxies_only": 39.2495
+            },
+            "transcript_only_snr": 39.2495
+          },
+          {
+            "gain_factor_vs_transcript_only": {
+              "minimal_mito_bio_budget": 1.0048,
+              "multilayer_bioenergetic_proteostasis": 1.2725
+            },
+            "pair_id": "hri_kd_probe__vs__mtupr_selective_attenuation",
+            "snr_by_layer": {
+              "minimal_mito_bio_budget": 40.3559,
+              "multilayer_bioenergetic_proteostasis": 51.1083,
+              "transcript_proxies_only": 40.1626
+            },
+            "transcript_only_snr": 40.1626
+          }
+        ],
+        "effective_inputs": {
+          "environmental_stress": 0.8,
+          "precursor_load": 0.45,
+          "protein_synthesis_load": 0.4
+        },
+        "layers": {
+          "minimal_mito_bio_budget": {
+            "minimum_pairwise_snr": 1.8589,
+            "observable_count": 6,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence",
+              "energy_capacity",
+              "damaged_fraction",
+              "mitophagy_engagement"
+            ],
+            "pair_count": 10,
+            "pairs": [
+              {
+                "classification": "noise_limited_or_weakly_separable",
+                "cosine_distance": 4.3e-05,
+                "l2_distance": 0.027883,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "dele1_kd_stress_only_probe",
+                "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+                "rms_difference": 0.004647,
+                "snr_vs_noise_sd": 1.8589
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.000329,
+                "l2_distance": 0.072937,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "dele1_kd_stress_only_probe__vs__hri_kd_probe",
+                "rms_difference": 0.012156,
+                "snr_vs_noise_sd": 4.8625
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.000386,
+                "l2_distance": 0.082141,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "oma1_kd_probe__vs__hri_kd_probe",
+                "rms_difference": 0.01369,
+                "snr_vs_noise_sd": 5.4761
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.013912,
+                "l2_distance": 0.454195,
+                "mode_a": "dele1_kd_basal_preshifted_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "dele1_kd_basal_preshifted_probe__vs__hri_kd_probe",
+                "rms_difference": 0.075699,
+                "snr_vs_noise_sd": 30.2797
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.015096,
+                "l2_distance": 0.475949,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "dele1_kd_basal_preshifted_probe",
+                "pair_id": "dele1_kd_stress_only_probe__vs__dele1_kd_basal_preshifted_probe",
+                "rms_difference": 0.079325,
+                "snr_vs_noise_sd": 31.73
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.015154,
+                "l2_distance": 0.478828,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "dele1_kd_basal_preshifted_probe",
+                "pair_id": "oma1_kd_probe__vs__dele1_kd_basal_preshifted_probe",
+                "rms_difference": 0.079805,
+                "snr_vs_noise_sd": 31.9219
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.021306,
+                "l2_distance": 0.583523,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "dele1_kd_stress_only_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.097254,
+                "snr_vs_noise_sd": 38.9016
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.022151,
+                "l2_distance": 0.594334,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "oma1_kd_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.099056,
+                "snr_vs_noise_sd": 39.6223
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.022884,
+                "l2_distance": 0.605338,
+                "mode_a": "hri_kd_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "hri_kd_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.10089,
+                "snr_vs_noise_sd": 40.3559
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.026742,
+                "l2_distance": 0.654115,
+                "mode_a": "dele1_kd_basal_preshifted_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "dele1_kd_basal_preshifted_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.109019,
+                "snr_vs_noise_sd": 43.6077
+              }
+            ],
+            "scalar_observation_count": 36,
+            "separable_pair_count": 9,
+            "strongest_pair": {
+              "classification": "separable_above_noise_floor",
+              "cosine_distance": 0.026742,
+              "l2_distance": 0.654115,
+              "mode_a": "dele1_kd_basal_preshifted_probe",
+              "mode_b": "mtupr_selective_attenuation",
+              "pair_id": "dele1_kd_basal_preshifted_probe__vs__mtupr_selective_attenuation",
+              "rms_difference": 0.109019,
+              "snr_vs_noise_sd": 43.6077
+            },
+            "weakest_pair": {
+              "classification": "noise_limited_or_weakly_separable",
+              "cosine_distance": 4.3e-05,
+              "l2_distance": 0.027883,
+              "mode_a": "oma1_kd_probe",
+              "mode_b": "dele1_kd_stress_only_probe",
+              "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+              "rms_difference": 0.004647,
+              "snr_vs_noise_sd": 1.8589
+            },
+            "weakly_separable_pair_count": 1
+          },
+          "multilayer_bioenergetic_proteostasis": {
+            "minimum_pairwise_snr": 1.9258,
+            "observable_count": 9,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "translation_brake",
+              "import_competence",
+              "proteotoxic_burden",
+              "proteostasis_capacity",
+              "damaged_fraction",
+              "energy_capacity",
+              "mitophagy_engagement"
+            ],
+            "pair_count": 10,
+            "pairs": [
+              {
+                "classification": "noise_limited_or_weakly_separable",
+                "cosine_distance": 3.3e-05,
+                "l2_distance": 0.028887,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "dele1_kd_stress_only_probe",
+                "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+                "rms_difference": 0.003931,
+                "snr_vs_noise_sd": 1.9258
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.000255,
+                "l2_distance": 0.076438,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "dele1_kd_stress_only_probe__vs__hri_kd_probe",
+                "rms_difference": 0.010402,
+                "snr_vs_noise_sd": 5.0959
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.00029,
+                "l2_distance": 0.083733,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "oma1_kd_probe__vs__hri_kd_probe",
+                "rms_difference": 0.011395,
+                "snr_vs_noise_sd": 5.5822
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.01229,
+                "l2_distance": 0.527437,
+                "mode_a": "dele1_kd_basal_preshifted_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "dele1_kd_basal_preshifted_probe__vs__hri_kd_probe",
+                "rms_difference": 0.071775,
+                "snr_vs_noise_sd": 35.1625
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.01295,
+                "l2_distance": 0.541359,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "dele1_kd_basal_preshifted_probe",
+                "pair_id": "dele1_kd_stress_only_probe__vs__dele1_kd_basal_preshifted_probe",
+                "rms_difference": 0.07367,
+                "snr_vs_noise_sd": 36.0906
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.013117,
+                "l2_distance": 0.545114,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "dele1_kd_basal_preshifted_probe",
+                "pair_id": "oma1_kd_probe__vs__dele1_kd_basal_preshifted_probe",
+                "rms_difference": 0.074181,
+                "snr_vs_noise_sd": 36.3409
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.022845,
+                "l2_distance": 0.736828,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "dele1_kd_stress_only_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.10027,
+                "snr_vs_noise_sd": 49.1219
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.023664,
+                "l2_distance": 0.7491,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "oma1_kd_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.10194,
+                "snr_vs_noise_sd": 49.94
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.02396,
+                "l2_distance": 0.753154,
+                "mode_a": "dele1_kd_basal_preshifted_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "dele1_kd_basal_preshifted_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.102491,
+                "snr_vs_noise_sd": 50.2103
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.024734,
+                "l2_distance": 0.766624,
+                "mode_a": "hri_kd_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "hri_kd_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.104324,
+                "snr_vs_noise_sd": 51.1083
+              }
+            ],
+            "scalar_observation_count": 54,
+            "separable_pair_count": 9,
+            "strongest_pair": {
+              "classification": "separable_above_noise_floor",
+              "cosine_distance": 0.024734,
+              "l2_distance": 0.766624,
+              "mode_a": "hri_kd_probe",
+              "mode_b": "mtupr_selective_attenuation",
+              "pair_id": "hri_kd_probe__vs__mtupr_selective_attenuation",
+              "rms_difference": 0.104324,
+              "snr_vs_noise_sd": 51.1083
+            },
+            "weakest_pair": {
+              "classification": "noise_limited_or_weakly_separable",
+              "cosine_distance": 3.3e-05,
+              "l2_distance": 0.028887,
+              "mode_a": "oma1_kd_probe",
+              "mode_b": "dele1_kd_stress_only_probe",
+              "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+              "rms_difference": 0.003931,
+              "snr_vs_noise_sd": 1.9258
+            },
+            "weakly_separable_pair_count": 1
+          },
+          "transcript_proxies_only": {
+            "minimum_pairwise_snr": 1.7217,
+            "observable_count": 3,
+            "observables": [
+              "isr_activity",
+              "mtupr_program",
+              "import_competence"
+            ],
+            "pair_count": 10,
+            "pairs": [
+              {
+                "classification": "noise_limited_or_weakly_separable",
+                "cosine_distance": 5.4e-05,
+                "l2_distance": 0.025825,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "dele1_kd_stress_only_probe",
+                "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+                "rms_difference": 0.006087,
+                "snr_vs_noise_sd": 1.7217
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.000509,
+                "l2_distance": 0.067555,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "dele1_kd_stress_only_probe__vs__hri_kd_probe",
+                "rms_difference": 0.015923,
+                "snr_vs_noise_sd": 4.5037
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.000429,
+                "l2_distance": 0.072846,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "oma1_kd_probe__vs__hri_kd_probe",
+                "rms_difference": 0.01717,
+                "snr_vs_noise_sd": 4.8564
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.009304,
+                "l2_distance": 0.268586,
+                "mode_a": "dele1_kd_basal_preshifted_probe",
+                "mode_b": "hri_kd_probe",
+                "pair_id": "dele1_kd_basal_preshifted_probe__vs__hri_kd_probe",
+                "rms_difference": 0.063306,
+                "snr_vs_noise_sd": 17.9057
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.010412,
+                "l2_distance": 0.279145,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "dele1_kd_basal_preshifted_probe",
+                "pair_id": "oma1_kd_probe__vs__dele1_kd_basal_preshifted_probe",
+                "rms_difference": 0.065795,
+                "snr_vs_noise_sd": 18.6097
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.010658,
+                "l2_distance": 0.282886,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "dele1_kd_basal_preshifted_probe",
+                "pair_id": "dele1_kd_stress_only_probe__vs__dele1_kd_basal_preshifted_probe",
+                "rms_difference": 0.066677,
+                "snr_vs_noise_sd": 18.859
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.038933,
+                "l2_distance": 0.554641,
+                "mode_a": "dele1_kd_basal_preshifted_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "dele1_kd_basal_preshifted_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.13073,
+                "snr_vs_noise_sd": 36.9761
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.042435,
+                "l2_distance": 0.578744,
+                "mode_a": "dele1_kd_stress_only_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "dele1_kd_stress_only_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.136411,
+                "snr_vs_noise_sd": 38.583
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.043998,
+                "l2_distance": 0.588742,
+                "mode_a": "oma1_kd_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "oma1_kd_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.138768,
+                "snr_vs_noise_sd": 39.2495
+              },
+              {
+                "classification": "separable_above_noise_floor",
+                "cosine_distance": 0.045878,
+                "l2_distance": 0.602439,
+                "mode_a": "hri_kd_probe",
+                "mode_b": "mtupr_selective_attenuation",
+                "pair_id": "hri_kd_probe__vs__mtupr_selective_attenuation",
+                "rms_difference": 0.141996,
+                "snr_vs_noise_sd": 40.1626
+              }
+            ],
+            "scalar_observation_count": 18,
+            "separable_pair_count": 9,
+            "strongest_pair": {
+              "classification": "separable_above_noise_floor",
+              "cosine_distance": 0.045878,
+              "l2_distance": 0.602439,
+              "mode_a": "hri_kd_probe",
+              "mode_b": "mtupr_selective_attenuation",
+              "pair_id": "hri_kd_probe__vs__mtupr_selective_attenuation",
+              "rms_difference": 0.141996,
+              "snr_vs_noise_sd": 40.1626
+            },
+            "weakest_pair": {
+              "classification": "noise_limited_or_weakly_separable",
+              "cosine_distance": 5.4e-05,
+              "l2_distance": 0.025825,
+              "mode_a": "oma1_kd_probe",
+              "mode_b": "dele1_kd_stress_only_probe",
+              "pair_id": "oma1_kd_probe__vs__dele1_kd_stress_only_probe",
+              "rms_difference": 0.006087,
+              "snr_vs_noise_sd": 1.7217
+            },
+            "weakly_separable_pair_count": 1
+          }
+        },
+        "modes": [
+          {
+            "description": "Strong upstream stress-to-ISR attenuation + import protection (OMA1 KD-like).",
+            "label": "oma1_kd_probe",
+            "modifiers": {
+              "damage_to_import_scale": 0.3,
+              "isr_activation_scale": 0.25,
+              "mtupr_activation_scale": 0.65,
+              "stress_to_isr_scale": 0.15
+            }
+          },
+          {
+            "description": "Moderately attenuated OMA1-DELE1 relay without unstressed basal state shift.",
+            "label": "dele1_kd_stress_only_probe",
+            "modifiers": {
+              "damage_to_import_scale": 0.45,
+              "isr_activation_scale": 0.25,
+              "mtupr_activation_scale": 0.6,
+              "stress_to_isr_scale": 0.2
+            }
+          },
+          {
+            "description": "DELE1 relay attenuation combined with basal unstressed mitochondrial/proteostasis pre-shift.",
+            "label": "dele1_kd_basal_preshifted_probe",
+            "modifiers": {
+              "damage_to_import_scale": 0.45,
+              "isr_activation_scale": 0.25,
+              "mtupr_activation_scale": 0.6,
+              "stress_to_isr_scale": 0.2
+            }
+          },
+          {
+            "description": "Downstream eIF2alpha kinase attenuation preserving upstream import impairment coupling.",
+            "label": "hri_kd_probe",
+            "modifiers": {
+              "damage_to_import_scale": 0.85,
+              "isr_activation_scale": 0.2,
+              "mtupr_activation_scale": 0.7,
+              "stress_to_isr_scale": 0.25
+            }
+          },
+          {
+            "description": "Selective mtUPR transcriptional branch attenuation preserving canonical ISR activation.",
+            "label": "mtupr_selective_attenuation",
+            "modifiers": {
+              "damage_to_import_scale": 1.0,
+              "isr_activation_scale": 1.0,
+              "mtupr_activation_scale": 0.35,
+              "stress_to_isr_scale": 1.0
+            }
+          }
+        ],
+        "noise_sd": 0.015,
+        "sample_fractions": [
+          0.15,
+          0.5,
+          1.0
+        ],
+        "schema": "medusa.biology.coupled_perturbation_mode_discrimination.v1",
+        "scientific_scope": {
+          "biological_validation_claimed": false,
+          "clinical_use_authorized": false,
+          "parameter_calibration_performed": false,
+          "simulated_outputs_are_not_measurements": true
+        },
+        "snr_separable_threshold": 3.0,
+        "stress_levels": [
+          0.25,
+          0.8
+        ],
+        "warnings": []
+      },
+      "run_digest": "dd2c814ace8b3898b3c46d8a25dea8e5427d97c7a8676bdaa622dfcea5523d3d",
+      "run_id": "BIO-GSE134986-RI10-MODE-DISC"
+    },
+    "per_knockdown_basal_audits": {
+      "DELE1_KD": {
+        "audit_digest": "cf086794d48937a68e95af779ae9b99ea2e36d3308e5794e31d8d30372ec5ca6",
+        "audit_digest_valid": true,
+        "audit_id": "TXA-GSE134986-DELE1_KD-RI10",
+        "basal_perturbation_contrast_id": "factorial_baseline_DELE1_KD_vs_control",
+        "basal_perturbation_decomposition": {
+          "basal_perturbation_contrast_id": "factorial_baseline_DELE1_KD_vs_control",
+          "basal_significant_count": 95,
+          "interaction_significant_basally_shifted_count": 27,
+          "interaction_significant_basally_shifted_fraction": 0.098182,
+          "interaction_significant_total": 275,
+          "mean_abs_basal_log2fc": 0.336293,
+          "shared_universe_count": 12967,
+          "spearman_basal_vs_baseline": {
+            "n": 12967,
+            "pvalue": 1.8023781330144294e-229,
+            "rho": 0.2784112515035295,
+            "status": "computed"
+          },
+          "stratum_counts": {
+            "basal_knockdown_pre_shifted_interaction_without_baseline": 19,
+            "basal_knockdown_pre_shifted_with_baseline_and_interaction": 8,
+            "basal_shift_only_no_interaction": 68,
+            "de_novo_stress_sensitized": 85,
+            "non_significant_across_contrasts": 12138,
+            "pure_stress_attenuation": 163,
+            "stress_response_only_no_interaction": 486
+          }
+        },
+        "proxy_check_summary": {
+          "coherent_aligned_consistent_count": 1,
+          "directionally_consistent_count": 2,
+          "discordant_or_ambiguous_count": 0,
+          "evaluated_count": 3,
+          "heterogeneous_or_polarity_discordant_count": 2
+        }
+      },
+      "HRI_KD": {
+        "audit_digest": "7b2cc6e60f1ec0dc93b6e603426e4607d4093c6252904f39a6a5dc1aaa612604",
+        "audit_digest_valid": true,
+        "audit_id": "TXA-GSE134986-HRI_KD-RI10",
+        "basal_perturbation_contrast_id": "factorial_baseline_HRI_KD_vs_control",
+        "basal_perturbation_decomposition": {
+          "basal_perturbation_contrast_id": "factorial_baseline_HRI_KD_vs_control",
+          "basal_significant_count": 6,
+          "interaction_significant_basally_shifted_count": 3,
+          "interaction_significant_basally_shifted_fraction": 0.024,
+          "interaction_significant_total": 125,
+          "mean_abs_basal_log2fc": 0.280222,
+          "shared_universe_count": 13019,
+          "spearman_basal_vs_baseline": {
+            "n": 13019,
+            "pvalue": 1.7995174481454452e-304,
+            "rho": 0.3183704132017108,
+            "status": "computed"
+          },
+          "stratum_counts": {
+            "basal_knockdown_pre_shifted_interaction_without_baseline": 3,
+            "basal_shift_only_no_interaction": 3,
+            "de_novo_stress_sensitized": 14,
+            "non_significant_across_contrasts": 12338,
+            "pure_stress_attenuation": 108,
+            "stress_response_only_no_interaction": 553
+          }
+        },
+        "proxy_check_summary": {
+          "coherent_aligned_consistent_count": 1,
+          "directionally_consistent_count": 2,
+          "discordant_or_ambiguous_count": 0,
+          "evaluated_count": 3,
+          "heterogeneous_or_polarity_discordant_count": 2
+        }
+      },
+      "OMA1_KD": {
+        "audit_digest": "ee6ed9a5aec7541d0bb4fb0b82681d885296b672eab99b31c721c4c435ae596f",
+        "audit_digest_valid": true,
+        "audit_id": "TXA-GSE134986-OMA1_KD-RI10",
+        "basal_perturbation_contrast_id": "factorial_baseline_OMA1_KD_vs_control",
+        "basal_perturbation_decomposition": {
+          "basal_perturbation_contrast_id": "factorial_baseline_OMA1_KD_vs_control",
+          "basal_significant_count": 6,
+          "interaction_significant_basally_shifted_count": 2,
+          "interaction_significant_basally_shifted_fraction": 0.030303,
+          "interaction_significant_total": 66,
+          "mean_abs_basal_log2fc": 0.273132,
+          "shared_universe_count": 12954,
+          "spearman_basal_vs_baseline": {
+            "n": 12954,
+            "pvalue": 0.0,
+            "rho": 0.33094046589437104,
+            "status": "computed"
+          },
+          "stratum_counts": {
+            "basal_knockdown_pre_shifted_with_baseline_and_interaction": 2,
+            "basal_shift_only_no_interaction": 4,
+            "de_novo_stress_sensitized": 3,
+            "non_significant_across_contrasts": 12285,
+            "pure_stress_attenuation": 61,
+            "stress_response_only_no_interaction": 599
+          }
+        },
+        "proxy_check_summary": {
+          "coherent_aligned_consistent_count": 1,
+          "directionally_consistent_count": 2,
+          "discordant_or_ambiguous_count": 0,
+          "evaluated_count": 3,
+          "heterogeneous_or_polarity_discordant_count": 2
+        }
+      }
+    },
+    "transcriptomics_analysis_id": "TX-GSE134986-RI10-BASAL-HISTORICAL_STRICT"
+  },
+  "report_sha256": "d00d35a3b2e69b021f8bd8b34b66060211c974d8dd15e376f18d955e245881a2",
+  "schema": "medusa.gse134986.empirical_ri10_basal_epistasis_and_budget.v1",
+  "scientific_scope": {
+    "clinical_use_authorized": false,
+    "mechanistic_validation_claimed": false,
+    "parameter_calibration_performed": false,
+    "statistics_computed_by_medusa": false
+  },
+  "study": "GSE134986"
+}

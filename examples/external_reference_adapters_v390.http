@@ -1,0 +1,46 @@
+### List supported external reference sources
+GET http://127.0.0.1:8000/external-references/sources
+Authorization: Bearer {{token}}
+
+### HGNC symbol lookup
+POST http://127.0.0.1:8000/external-references/lookups
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "source_catalog": "hgnc",
+  "query_type": "symbol",
+  "query_value": "TP53",
+  "force_refresh": false
+}
+
+### UniProtKB accession lookup
+POST http://127.0.0.1:8000/external-references/lookups
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "source_catalog": "uniprot",
+  "query_type": "accession",
+  "query_value": "P05067",
+  "force_refresh": true
+}
+
+### Reactome stable ID lookup
+POST http://127.0.0.1:8000/external-references/lookups
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "source_catalog": "reactome",
+  "query_type": "stable_id",
+  "query_value": "R-HSA-141409"
+}
+
+### List latest snapshots
+GET http://127.0.0.1:8000/external-references/lookups?limit=50
+Authorization: Bearer {{token}}
+
+### Compare snapshots (after at least two successful forced lookups)
+GET http://127.0.0.1:8000/external-references/changes/uniprot/accession/P05067
+Authorization: Bearer {{token}}

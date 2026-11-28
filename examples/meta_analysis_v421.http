@@ -1,0 +1,25 @@
+### Execute a pre-adjudicated estimand group using the common-effect inverse-variance model
+POST http://localhost:8000/biological-network/evidence-synthesis/eligibility-reviews/ELIGIBILITY-REVIEW-001/execute-meta-analysis
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "execution_id": "SYNTH-MA-001",
+  "group_id": "G001",
+  "method": "common_effect_inverse_variance"
+}
+
+### Execute a pre-adjudicated estimand group using DerSimonian-Laird random effects
+POST http://localhost:8000/biological-network/evidence-synthesis/eligibility-reviews/ELIGIBILITY-REVIEW-001/execute-meta-analysis
+Authorization: Bearer {{curator_token}}
+Content-Type: application/json
+
+{
+  "execution_id": "SYNTH-MA-002",
+  "group_id": "G001",
+  "method": "random_effects_dersimonian_laird"
+}
+
+### Retrieve immutable execution record
+GET http://localhost:8000/biological-network/evidence-synthesis/executions/SYNTH-MA-001
+Authorization: Bearer {{viewer_token}}

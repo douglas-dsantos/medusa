@@ -1,0 +1,229 @@
+{
+  "all_release_manifest_hashes_verified": true,
+  "all_zip_integrity_verified": true,
+  "base_version": "4.43.0",
+  "cross_release_selected_tests_passed": 90,
+  "cross_release_test_scope": "10 release-specific test modules, V4.43 Catoni regression tests, Data Core API and selected operations compatibility tests",
+  "final_version": "4.53.0",
+  "limitations": [
+    "External R/seqcomp execution was not performed because Rscript was unavailable.",
+    "PostgreSQL live validation was not performed.",
+    "The full historical suite was not executed exhaustively as one complete run.",
+    "Clinical use and production evidence pooling are not authorized."
+  ],
+  "release_count": 10,
+  "releases": [
+    {
+      "archive": "MEDUSA_V4_44_0_GeometricEpochStitchedCatoni.zip",
+      "archive_sha256": "c32845f2381987e9ed7794fec860930aa840cc7b3ce872859d210aee6e66a5f5",
+      "archive_size_bytes": 1364484,
+      "base_version": "4.43.0",
+      "manifest_file_count": 620,
+      "selected_validation_summary": {
+        "alembic_check_no_new_operations": true,
+        "compileall": true,
+        "external_r_validation": false,
+        "failed": 0,
+        "foreign_key_violations": 0,
+        "historical_full_suite_executed": false,
+        "passed": 6,
+        "postgresql_live_validation": false,
+        "selected_tests": 6,
+        "sqlite_integrity": "ok",
+        "sqlite_upgrade_to_0039": true
+      },
+      "version": "4.44.0"
+    },
+    {
+      "archive": "MEDUSA_V4_45_0_EpochScheduleSensitivity.zip",
+      "archive_sha256": "506f735b18f6e598163fb35edda12613329901f3a53b2b5fac04baed8233019b",
+      "archive_size_bytes": 1370447,
+      "base_version": "4.44.0",
+      "manifest_file_count": 626,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_stitch_sensitivity_v445.py tests/test_predictive_stitched_v444.py",
+        "selected_test_count": 12,
+        "selected_tests_passed": true
+      },
+      "version": "4.45.0"
+    },
+    {
+      "archive": "MEDUSA_V4_46_0_SimultaneousVectorCatoni.zip",
+      "archive_sha256": "4e5c1c8e56aff37830aab09d1f6c47264144459e9d32131158929f21d1168b8b",
+      "archive_size_bytes": 1375420,
+      "base_version": "4.45.0",
+      "manifest_file_count": 632,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_vector_v446.py tests/test_predictive_stitch_sensitivity_v445.py",
+        "selected_test_count": 10,
+        "selected_tests_passed": true
+      },
+      "version": "4.46.0"
+    },
+    {
+      "archive": "MEDUSA_V4_47_0_SimultaneousContrasts.zip",
+      "archive_sha256": "fb58a25df9f6cdda5ba2a48ba529f3d4699d87eeb7f94bd8834ce7b8b9c13cab",
+      "archive_size_bytes": 1380061,
+      "base_version": "4.46.0",
+      "manifest_file_count": 638,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_contrasts_v447.py tests/test_predictive_vector_v446.py",
+        "selected_test_count": 7,
+        "selected_tests_passed": true
+      },
+      "version": "4.47.0"
+    },
+    {
+      "archive": "MEDUSA_V4_48_0_ContaminationSensitivity.zip",
+      "archive_sha256": "e2dcd03338aee69ddd1c66657f59c9e2eb1d778a02bdb90874159b5982f2f4f9",
+      "archive_size_bytes": 1384790,
+      "base_version": "4.47.0",
+      "manifest_file_count": 644,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_contamination_v448.py tests/test_predictive_contrasts_v447.py",
+        "selected_test_count": 7,
+        "selected_tests_passed": true
+      },
+      "version": "4.48.0"
+    },
+    {
+      "archive": "MEDUSA_V4_49_0_AllPrefixNullStress.zip",
+      "archive_sha256": "114a9221c67219ea4b4a244230cc9ab8bed50e21c90123f41166dfd48d68b86f",
+      "archive_size_bytes": 1389479,
+      "base_version": "4.48.0",
+      "manifest_file_count": 650,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_allprefix_v449.py tests/test_predictive_contamination_v448.py",
+        "selected_test_count": 7,
+        "selected_tests_passed": true
+      },
+      "version": "4.49.0"
+    },
+    {
+      "archive": "MEDUSA_V4_50_0_MomentEnvelopeAudit.zip",
+      "archive_sha256": "9b99a62dcd4d04237142ed125619d89ff257ef520a78d0fc49197e955e1438cd",
+      "archive_size_bytes": 1394084,
+      "base_version": "4.49.0",
+      "manifest_file_count": 656,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_moment_audit_v450.py tests/test_predictive_allprefix_v449.py",
+        "selected_test_count": 6,
+        "selected_tests_passed": true
+      },
+      "version": "4.50.0"
+    },
+    {
+      "archive": "MEDUSA_V4_51_0_PredictableCovariateBounds.zip",
+      "archive_sha256": "dd61e9e36c42ff3616a95d241c3ddec641e52564edf575c26063642038b1696a",
+      "archive_size_bytes": 1398857,
+      "base_version": "4.50.0",
+      "manifest_file_count": 662,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_covariate_bounds_v451.py tests/test_predictive_moment_audit_v450.py",
+        "selected_test_count": 7,
+        "selected_tests_passed": true
+      },
+      "version": "4.51.0"
+    },
+    {
+      "archive": "MEDUSA_V4_52_0_AssumptionViolationStress.zip",
+      "archive_sha256": "4db5807960ba1988f847c7649c0a3657f67cdde4e4b15d12cd09c62b64a0f87d",
+      "archive_size_bytes": 1403565,
+      "base_version": "4.51.0",
+      "manifest_file_count": 668,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_scope_stress_v452.py tests/test_predictive_covariate_bounds_v451.py",
+        "selected_test_count": 7,
+        "selected_tests_passed": true
+      },
+      "version": "4.52.0"
+    },
+    {
+      "archive": "MEDUSA_V4_53_0_InferenceGovernanceGate.zip",
+      "archive_sha256": "1aa16b8af718e46afc301e6d99615fdaed03f73b49534e3d7b3c5132e0a5108e",
+      "archive_size_bytes": 1408621,
+      "base_version": "4.52.0",
+      "manifest_file_count": 674,
+      "selected_validation_summary": {
+        "alembic_head": "0039_profile_likelihood_diagnostics",
+        "api_import_smoke": true,
+        "api_route_count": 241,
+        "compileall": true,
+        "database_schema_change": false,
+        "external_r_validation_executed": false,
+        "historical_full_suite_executed": false,
+        "postgresql_live_validation_executed": false,
+        "selected_test_command": "pytest -q tests/test_predictive_governance_v453.py tests/test_predictive_scope_stress_v452.py",
+        "selected_test_count": 8,
+        "selected_tests_passed": true
+      },
+      "version": "4.53.0"
+    }
+  ],
+  "sequential_parentage_verified": true,
+  "series": "MEDUSA sequential release series V4.44.0 through V4.53.0"
+}

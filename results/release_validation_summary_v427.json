@@ -1,0 +1,71 @@
+{
+  "application_version": "4.27.0",
+  "release_name": "Variance Component Estimation & Covariance Structure Identification",
+  "validation_date": "2026-11-07",
+  "focused_tests": {
+    "domain": {"passed": 14, "failed": 0},
+    "api": {"passed": 5, "failed": 0},
+    "total_passed": 19,
+    "note": "Domain and API suites were run separately after the final optimizer-label/documentation adjustment."
+  },
+  "historical_regression": {
+    "modules": 68,
+    "tests_collected": 553,
+    "passed": 515,
+    "skipped": 38,
+    "failed": 0,
+    "execution": "bounded groups; larger groups split further to respect execution limits",
+    "skip_reason": "Optional PostgreSQL tests skipped because MEDUSA_TEST_POSTGRES_URL was not configured."
+  },
+  "python_checks": {
+    "compileall": "passed",
+    "api_import": "passed",
+    "fastapi_version": "4.27.0",
+    "variance_component_post_route_registered": true,
+    "variance_component_get_route_registered": true
+  },
+  "sqlite_migration": {
+    "revision": "0038_variance_component_estimation",
+    "fresh_upgrade": "passed",
+    "alembic_check": "no pending operations",
+    "downgrade_to_0037_and_reupgrade": "passed",
+    "integrity_check": "ok",
+    "foreign_key_check": "no violations",
+    "append_only_update_guard": "verified; mutation blocked",
+    "append_only_delete_guard": "verified; mutation blocked"
+  },
+  "numerical_verification": {
+    "dense_block_matrix_reml_reference": "passed",
+    "maximum_absolute_reml_loglik_difference": 3.55e-15,
+    "maximum_absolute_fixed_effect_difference": 3.33e-16,
+    "tolerance": 1e-10,
+    "deterministic_72_observation_fixture": "passed; tau_squared and rho estimates interior",
+    "same_seed_repeatability": "passed"
+  },
+  "external_validation": {
+    "package": "metafor",
+    "version": "5.2-1",
+    "status": "not_executed",
+    "reason": "R/Rscript is not installed in the release environment",
+    "script": "scripts/validate_reml_metafor_v427.R",
+    "fixture": "results/reml_metafor_fixture_v427.csv"
+  },
+  "postgresql_live": {
+    "status": "not_tested",
+    "reason": "No PostgreSQL server/test URL configured"
+  },
+  "scientific_boundaries": {
+    "synthetic_only": true,
+    "clinical_use_authorized": false,
+    "production_dependent_effect_pooling_authorized": false,
+    "rho_interpretation": "within-study sampling-error correlation under compound symmetry; not random-effects correlation",
+    "limitations": [
+      "No confidence intervals for tau_squared or rho",
+      "Only one study-level moderator and independent study clusters",
+      "Only independence and compound-symmetry sampling-error structures",
+      "AIC/AICc/BIC covariance selection is exploratory and not proof of the data-generating structure",
+      "The oracle comparator fixes the known synthetic rho and is unavailable for observed evidence",
+      "External metafor package equivalence remains unverified"
+    ]
+  }
+}

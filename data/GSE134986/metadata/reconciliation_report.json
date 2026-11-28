@@ -1,0 +1,41 @@
+{
+  "bioproject": "PRJNA557038",
+  "ena_run_count": 28,
+  "geo_audit": {
+    "cell_context_mismatch": {},
+    "cell_context_mismatch_requires_manual_review": false,
+    "duplicate_gsm": [],
+    "expected_sample_count": 28,
+    "missing_gsm": [],
+    "observed_sample_count": 28,
+    "organism_mismatch": {},
+    "passed": true,
+    "title_mismatch": {},
+    "unexpected_gsm": [],
+    "unique_gsm_count": 28
+  },
+  "inputs": {
+    "ena_filereport": {
+      "path": "metadata/raw/SRP216602_read_run.tsv",
+      "sha256": "9df627f33b2f1cddbdceb98f5f92d550f2cca3fcb12ab269bdb88a8b21cb2554"
+    },
+    "geo_soft": {
+      "path": "metadata/raw/GSE134986_family.soft.gz",
+      "sha256": "09a54f12c84963118e28def7b4939eb1e01beb77dd72f53e988281edd6f51bed"
+    }
+  },
+  "limitations": [
+    "GSM-to-run mapping is accepted only through explicit BioSample/experiment identifiers.",
+    "A GEO sample can map to multiple sequencing runs; no assumption of one GSM = one SRR is made.",
+    "Sample titles are checked against a versioned expected-sample list; detailed metadata comes from GEO SOFT."
+  ],
+  "reconciliation": {
+    "mapped_sample_count": 28,
+    "missing_gsm": [],
+    "passed": true,
+    "run_count": 28,
+    "unmatched_runs": []
+  },
+  "sra_study": "SRP216602",
+  "study_accession": "GSE134986"
+}

@@ -1,0 +1,14 @@
+{
+  "release": "4.11.0",
+  "test_collected": 289,
+  "test_passed": 274,
+  "test_skipped": 15,
+  "test_failed": 0,
+  "sqlite_fresh_upgrade": "passed",
+  "sqlite_legacy_upgrade": "passed",
+  "sqlite_integrity": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "downgrade_reupgrade": "passed",
+  "alembic_check": "no_pending_operations",
+  "postgresql_live": "not_run"
+}

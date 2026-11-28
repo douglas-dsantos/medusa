@@ -1,0 +1,85 @@
+{
+  "application_version": "4.28.0",
+  "external_validation": {
+    "fixture": "results/profile_likelihood_fixture_v428.csv",
+    "package": "metafor",
+    "reason": "R/Rscript is not installed in the release environment",
+    "script": "scripts/validate_profile_likelihood_metafor_v428.R",
+    "status": "not_executed",
+    "version": "5.2-1"
+  },
+  "focused_tests": {
+    "api": {
+      "failed": 0,
+      "passed": 3
+    },
+    "domain": {
+      "failed": 0,
+      "passed": 4
+    },
+    "note": "Final focused run: tests/test_synthesis_profile_likelihood_v428.py and tests/test_synthesis_profile_likelihood_api_v428.py; 7 passed.",
+    "total_passed": 7
+  },
+  "historical_regression": {
+    "execution": "All modules completed in bounded groups or isolated reruns; not one uninterrupted pytest process.",
+    "failed": 0,
+    "modules": 70,
+    "passed": 522,
+    "skip_reason": "Optional PostgreSQL tests skipped because MEDUSA_TEST_POSTGRES_URL was not configured.",
+    "skipped": 38,
+    "tests_collected": 560
+  },
+  "numerical_verification": {
+    "profile_maximum_reproduces_v427_optimizer": true,
+    "profile_vs_original_optimizer_loglik_gap": 2.922817543549172e-10,
+    "rho_estimate": 0.4265632221455805,
+    "rho_profile_95_ci": [
+      0.08221916519678457,
+      0.6261164537542602
+    ],
+    "tau_squared_estimate": 0.3451327256153966,
+    "tau_squared_profile_95_ci": [
+      0.15176601729049943,
+      0.7794481747972615
+    ],
+    "tolerance_for_nested_profile_maximum": 1e-06
+  },
+  "postgresql_live": {
+    "reason": "No PostgreSQL server/test URL configured",
+    "status": "not_tested"
+  },
+  "python_checks": {
+    "api_import": "passed",
+    "compileall": "passed",
+    "fastapi_version": "4.28.0",
+    "profile_likelihood_get_route_registered": true,
+    "profile_likelihood_post_route_registered": true
+  },
+  "release_name": "Profile Likelihood Uncertainty & Covariance Structure Diagnostics",
+  "scientific_boundaries": {
+    "clinical_use_authorized": false,
+    "limitations": [
+      "Only the pinned 24-study/72-effect synthetic fixture is supported.",
+      "Only one study-level random intercept and compound-symmetric sampling-error correlation are profiled.",
+      "No parametric bootstrap, double bootstrap, Q-profile interval, or finite-sample coverage guarantee is implemented.",
+      "Flatness, disconnected support, local peaks, boundary truncation and the coarse joint-grid ridge are screening diagnostics, not formal identifiability tests.",
+      "AR(1) is deferred because the fixture has no justified ordered within-study index.",
+      "External metafor equivalence and live PostgreSQL behavior remain unverified."
+    ],
+    "production_dependent_effect_pooling_authorized": false,
+    "profile_interval_calibration": "asymptotic chi-square(1) likelihood-ratio cutoff; not boundary-calibrated or finite-sample guaranteed",
+    "rho_interpretation": "within-study sampling-error correlation under compound symmetry; not random-effects correlation",
+    "synthetic_only": true
+  },
+  "sqlite_migration": {
+    "alembic_check": "no pending operations",
+    "append_only_delete_guard": "verified; mutation blocked",
+    "append_only_update_guard": "verified; mutation blocked",
+    "downgrade_to_0038_and_reupgrade": "passed",
+    "foreign_key_check": "no violations",
+    "fresh_upgrade": "passed",
+    "integrity_check": "ok",
+    "revision": "0039_profile_likelihood_diagnostics"
+  },
+  "validation_date": "2026-11-07"
+}

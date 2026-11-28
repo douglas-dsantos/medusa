@@ -1,0 +1,56 @@
+{
+  "application_version": "4.30.0",
+  "method": "parametric_bootstrap_likelihood_ratio_null_calibration",
+  "fixture_id": "MEDUSA-PROFILE-REML-CS-20261107-01",
+  "null_hypothesis": "tau_squared = 0",
+  "replications_requested": 20,
+  "valid_replications": 20,
+  "convergence_or_simulation_failures": 0,
+  "seed": 20261110,
+  "observed_lr_statistic": 37.67993911793681,
+  "bootstrap_upper_tail_p_value_plus_one": 0.047619047619047616,
+  "null_fit": {
+    "tau_squared": 0.0,
+    "rho_estimate": 0.47224537318075205,
+    "reml_log_likelihood": -80.95345720859832,
+    "profile_optimizer_diagnostics": {
+      "coarse_grid_points": 15,
+      "local_refinement_success": true,
+      "candidate_count": 4
+    }
+  },
+  "bootstrap_critical_values": {
+    "90": 2.0139531170509586,
+    "95": 3.0829066882256475,
+    "99": 3.1210249143778808
+  },
+  "null_rejection_diagnostics": {
+    "90": {
+      "chi_square_1df_cutoff": 2.705543454095404,
+      "empirical_rejection_rate": 0.1,
+      "monte_carlo_se": 0.0670820393249937,
+      "half_chi_square_mixture_cutoff": 1.642374415149818,
+      "mixture_empirical_rejection_rate": 0.2
+    },
+    "95": {
+      "chi_square_1df_cutoff": 3.841458820694124,
+      "empirical_rejection_rate": 0.0,
+      "monte_carlo_se": 0.0,
+      "half_chi_square_mixture_cutoff": 2.7055434540954058,
+      "mixture_empirical_rejection_rate": 0.1
+    },
+    "99": {
+      "chi_square_1df_cutoff": 6.6348966010212145,
+      "empirical_rejection_rate": 0.0,
+      "monte_carlo_se": 0.0,
+      "half_chi_square_mixture_cutoff": 5.411894431054342,
+      "mixture_empirical_rejection_rate": 0.0
+    }
+  },
+  "interpretation": "Functional pilot only. Twenty replicates are far too few for stable tail quantiles or precise size assessment. This is null-test calibration conditional on the fitted null and fixed synthetic design, not a confidence interval or coverage validation.",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "bootstrap_p_value_monte_carlo_se": 0.046471432045168244,
+  "observed_alternative_fit_converged": true
+}

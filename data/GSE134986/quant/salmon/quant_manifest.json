@@ -1,0 +1,1079 @@
+{
+  "library_type_argument": "A",
+  "library_type_note": "-l A is Salmon's automatic library-type detection; this is an operational declaration and must be recorded, not assumed to match the historical command unless original command logs confirm it.",
+  "option_noLengthCorrection": true,
+  "quantifier": "Salmon",
+  "reference_manifest_digest": "902d059607559d6f77a01a021402a7af3cd0e6fd2ac4114aa87cb5710464b026",
+  "run_accessions": [
+    "SRR9850532",
+    "SRR9850533",
+    "SRR9850534",
+    "SRR9850535",
+    "SRR9850536",
+    "SRR9850537",
+    "SRR9850538",
+    "SRR9850539",
+    "SRR9850540",
+    "SRR9850541",
+    "SRR9850542",
+    "SRR9850543",
+    "SRR9850544",
+    "SRR9850545",
+    "SRR9850546",
+    "SRR9850547",
+    "SRR9850548",
+    "SRR9850549",
+    "SRR9850550",
+    "SRR9850551",
+    "SRR9850552",
+    "SRR9850553",
+    "SRR9850554",
+    "SRR9850555",
+    "SRR9850556",
+    "SRR9850557",
+    "SRR9850558",
+    "SRR9850559"
+  ],
+  "run_count": 28,
+  "salmon_index_digest": "f5c45c436788d0bf55a64e0b28509f4521282a3d17d69998606023e3afccd440",
+  "samples": [
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850532.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983149"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850532.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "62c7289b8dc130ddc7bcad8d095ceb85",
+          "path": "data/GSE134986/raw/fastq/SRR9850532.fastq.gz",
+          "sha256": "73e58b57486e746ecc99d3c235ec357bb566f899b63d302e5542c5c7c4bff15e",
+          "size_bytes": 233840085
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983149/quant.sf",
+      "quant_sf_md5": "8611099553103fcccb4dd8298a2bd1e1",
+      "quant_sf_sha256": "446ccb61f46919cb2ca8b3c0a4b76cb8dc775851c64553f53499f93e73002fdb",
+      "quant_sf_size_bytes": 8101511,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983149"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850533.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983150"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850533.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "fdfdb40bfed693061f344116fe1c416f",
+          "path": "data/GSE134986/raw/fastq/SRR9850533.fastq.gz",
+          "sha256": "13822ecec2f6d0fcb02af2f0294f013d63991e11bad4d9319e7052d2dc345121",
+          "size_bytes": 277037554
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983150/quant.sf",
+      "quant_sf_md5": "a833804884213136273db1e0506da069",
+      "quant_sf_sha256": "6aa5488b8192f29072645cad715735d2ec82583ff32d43d4794a0177bfbbfd86",
+      "quant_sf_size_bytes": 8103316,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983150"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850534.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983151"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850534.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "a14087bbfc06a0fa3df8df528ab9b1f6",
+          "path": "data/GSE134986/raw/fastq/SRR9850534.fastq.gz",
+          "sha256": "8fe748374c7d312e4a9b3aec7546792766a22ca5294d400d87bfc8f0cd3da30a",
+          "size_bytes": 246546707
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983151/quant.sf",
+      "quant_sf_md5": "f88254cab7dcf8b7dcc3f00802bc8709",
+      "quant_sf_sha256": "def22da799419ce9d419fb0f2ae436936531711e62b0f0e79bf4a3f0a848163b",
+      "quant_sf_size_bytes": 8102094,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983151"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850535.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983152"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850535.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "f76aa83b8d474f9d8ec233372d98add0",
+          "path": "data/GSE134986/raw/fastq/SRR9850535.fastq.gz",
+          "sha256": "fe98deee0a06ce5c3f66393780efde0ed96c11fdeac3c101d24263cc195be1fd",
+          "size_bytes": 252757585
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983152/quant.sf",
+      "quant_sf_md5": "824d5efd8e6a9b35e7c7d8bab790876f",
+      "quant_sf_sha256": "e4daaeecd0a968470a6c7def69c4ecc95ed7c683f8435990cb58e8cb611ad2a6",
+      "quant_sf_size_bytes": 8103121,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983152"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850536.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983153"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850536.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "c008d2fb1587dcfa2caf6d6fad237291",
+          "path": "data/GSE134986/raw/fastq/SRR9850536.fastq.gz",
+          "sha256": "d7249ab42a16a68acc66070609fe9a4e5ad37e14b3355d71c85cfc3c610ae865",
+          "size_bytes": 246800662
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983153/quant.sf",
+      "quant_sf_md5": "4ecc67ca241b6b338ab1f629b6b5affe",
+      "quant_sf_sha256": "1bd351fcf747a542d5bf3f6c3492f7656d1d69e9df145b82db15be649aa5b594",
+      "quant_sf_size_bytes": 8102560,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983153"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850537.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983154"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850537.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "0cdc406ec4eeec551bca3e6f4b31beb5",
+          "path": "data/GSE134986/raw/fastq/SRR9850537.fastq.gz",
+          "sha256": "238aa71c6a5185d90ce67ac8eedd10b4cbbb799058428a783cee039bfecd4e4d",
+          "size_bytes": 198995339
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983154/quant.sf",
+      "quant_sf_md5": "65f84bbc3363ab349d87b67d49bc8b0e",
+      "quant_sf_sha256": "10f718ff0b12dc4525cecd9978dfe35080777c06cfe14d9828472935d4124b57",
+      "quant_sf_size_bytes": 8100721,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983154"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850538.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983155"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850538.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "de8750de005a49fe4745096145bceeb2",
+          "path": "data/GSE134986/raw/fastq/SRR9850538.fastq.gz",
+          "sha256": "1fa994cac10acf597eb7b7a00f6d627cfda1d09414c722004f7d6d4ce30e6a47",
+          "size_bytes": 241187229
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983155/quant.sf",
+      "quant_sf_md5": "f7d12f085ee34289b04e57e6555f93f6",
+      "quant_sf_sha256": "6f1addcb92268d114810b501f53e95dd5cd1d6e0d5daa90b087f726d6ddeeaf0",
+      "quant_sf_size_bytes": 8102104,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983155"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850539.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983156"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850539.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "394e797eeca292134c0314597ce420ab",
+          "path": "data/GSE134986/raw/fastq/SRR9850539.fastq.gz",
+          "sha256": "00bfba7afb7b11a78c8c9cd89e17e69343089825d4f8cca04bdc2e8590ef814f",
+          "size_bytes": 242759611
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983156/quant.sf",
+      "quant_sf_md5": "177cad704b7e44e60d7dabe377c7350e",
+      "quant_sf_sha256": "4b687a2df60b4900391548e1f67fe1df1fcbdbc86c86a92dda31009cb5859108",
+      "quant_sf_size_bytes": 8102364,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983156"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850540.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983157"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850540.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "45033db273c717d85acceb8ac50ad5e0",
+          "path": "data/GSE134986/raw/fastq/SRR9850540.fastq.gz",
+          "sha256": "c7a11c00bd25e36205eefaaecd7eae3c49743c6a8b7e720c1b3c728843382f1a",
+          "size_bytes": 254396755
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983157/quant.sf",
+      "quant_sf_md5": "ad5882e39dd3ec44583a162438f8a1aa",
+      "quant_sf_sha256": "f9eaf79c532e896966ac60287e5cf3c4e9e3c84359fbfcc63448a44dc55af4ee",
+      "quant_sf_size_bytes": 8101401,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983157"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850541.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983158"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850541.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "beaaaeac2a19c0ed47616214a27697ff",
+          "path": "data/GSE134986/raw/fastq/SRR9850541.fastq.gz",
+          "sha256": "30d568ddb0b766fe6222217c122951c57f604ecd7820c21fc5a6fc853974135d",
+          "size_bytes": 214902900
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983158/quant.sf",
+      "quant_sf_md5": "4c2950718f72af248d32b4aa4cb62aaf",
+      "quant_sf_sha256": "0078d154211fc124b8a37e2bb08e9a99332d17e67cd33b5e6c4c40e54fb0ea0a",
+      "quant_sf_size_bytes": 8102239,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983158"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850542.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983159"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850542.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "9446b9b20c3677d145702c8ce09d4c93",
+          "path": "data/GSE134986/raw/fastq/SRR9850542.fastq.gz",
+          "sha256": "83967df6fffa725e6f21693bd504c3d89f2903df4be4f0bf81ec75f740526f8f",
+          "size_bytes": 279178255
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983159/quant.sf",
+      "quant_sf_md5": "92dac716b49951c10db9a310ebaa9d2a",
+      "quant_sf_sha256": "7088965bcd7075900881f70a87ca85ebae0602768e6e29840fbdb20cb371f4dc",
+      "quant_sf_size_bytes": 8104119,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983159"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850543.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983160"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850543.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "259e608ea12a8e23057ae1154d754ee1",
+          "path": "data/GSE134986/raw/fastq/SRR9850543.fastq.gz",
+          "sha256": "687acd3ca028205ecf2aa0819e80b5eb33c3209657c6fb9fc7ad0e008f904841",
+          "size_bytes": 247184312
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983160/quant.sf",
+      "quant_sf_md5": "eaa766db37ce6f1bb65af6081c0e27d4",
+      "quant_sf_sha256": "c1bb49d5cd28dfc566f0e0ad0d9986184cf46d4303fde3f31d0fce0ea47ff1d8",
+      "quant_sf_size_bytes": 8102987,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983160"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850544.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983161"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850544.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "fa3e1c436c283efc03b3496e6ad77dd8",
+          "path": "data/GSE134986/raw/fastq/SRR9850544.fastq.gz",
+          "sha256": "3427dcbd18c5924192895c53613a940c3fddd136e2739786640d15c496d8225f",
+          "size_bytes": 278016940
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983161/quant.sf",
+      "quant_sf_md5": "35c45d84a845228e24128aab81e473bf",
+      "quant_sf_sha256": "24c543282491380b3e2580d9f6a164b05268bb14eff47401283bfcb6bb37f605",
+      "quant_sf_size_bytes": 8103773,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983161"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850545.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983162"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850545.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "a77ad4ee250bc0f23c9256eaf5d66b40",
+          "path": "data/GSE134986/raw/fastq/SRR9850545.fastq.gz",
+          "sha256": "7b07d0b32e4dcf1c9995f5303de551c142e753311f409e4a7770931617e0b95f",
+          "size_bytes": 241180230
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983162/quant.sf",
+      "quant_sf_md5": "ce8e6b32c305ae6af0e06abeacb7dc26",
+      "quant_sf_sha256": "ec1eca4082eaa0f47c3cae460d13f3d175347adb663c84dc9f7dfe15a0c7c69d",
+      "quant_sf_size_bytes": 8102060,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983162"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850546.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983163"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850546.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "34170b44d7f0abecb67bc88b98560976",
+          "path": "data/GSE134986/raw/fastq/SRR9850546.fastq.gz",
+          "sha256": "7ff5246c330fc1d1acd0d079556f4a0b5de46ba4dd2af8508f83d0d18780f623",
+          "size_bytes": 225520182
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983163/quant.sf",
+      "quant_sf_md5": "37379482297084374d94668c540fd01a",
+      "quant_sf_sha256": "9a5ec1067b10f1071c2afa944d83d204706faf6fb618ffe26e1861852af1a12a",
+      "quant_sf_size_bytes": 8102030,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983163"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850547.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983164"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850547.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "b5d4a9796a6e58a98a3dae4dd2a5db1f",
+          "path": "data/GSE134986/raw/fastq/SRR9850547.fastq.gz",
+          "sha256": "87eaf7f8dca7a38233871f24226ea5dcc4b9d8b5a0c40cdc6cff42aa47c2af7e",
+          "size_bytes": 301534547
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983164/quant.sf",
+      "quant_sf_md5": "136107e28600f3143f2e2de518e41ce8",
+      "quant_sf_sha256": "9cf55f49c14f6dea0b3e3c23a7b1f55432f1956d319b08d6ca6cfc0474ecc6bb",
+      "quant_sf_size_bytes": 8105294,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983164"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850548.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983165"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850548.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "b1072db1def6bd37596569518cb46221",
+          "path": "data/GSE134986/raw/fastq/SRR9850548.fastq.gz",
+          "sha256": "3e5f34b9cc17dc74cf6d497572451b899d568ece6f9ef1338a67764c2c4f48a3",
+          "size_bytes": 260168088
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983165/quant.sf",
+      "quant_sf_md5": "691a2cd78e06b5ade4f889af562d47b5",
+      "quant_sf_sha256": "9f355624ca63d1362d44ae5684d39e39708a7a3bbb40e0e230c1589cb8615589",
+      "quant_sf_size_bytes": 8103785,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983165"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850549.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983166"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850549.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "428d33e8c8e5ddda18a684614eb02cd0",
+          "path": "data/GSE134986/raw/fastq/SRR9850549.fastq.gz",
+          "sha256": "81d4180ef75fd089785dce18fa62f196927b16687464e406b9e9a9ddd839fb1b",
+          "size_bytes": 285344220
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983166/quant.sf",
+      "quant_sf_md5": "aa5c50647b37223d476d0d14a7e89fe7",
+      "quant_sf_sha256": "69edca73001aa2339198a42d9b7b051c0ad276fb6b02ae924f9d611ae4a0301c",
+      "quant_sf_size_bytes": 8104986,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983166"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850550.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983167"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850550.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "b0398e9f47f297b1594d53c619671231",
+          "path": "data/GSE134986/raw/fastq/SRR9850550.fastq.gz",
+          "sha256": "aa8bc16499a74f001f4c7bfd13c85b54c06f41793bad8f410ab3f26b9249a7d3",
+          "size_bytes": 235601837
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983167/quant.sf",
+      "quant_sf_md5": "f20bda9ef5b9187c2166a4b706e146cf",
+      "quant_sf_sha256": "7d7ac336ff7247e10e894a2a745f9d576fe5fecdecb8b2fbb2a8c0070f5b72d5",
+      "quant_sf_size_bytes": 8102240,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983167"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850551.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983168"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850551.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "6ebf0394a330d7f6493cf8ac1356fc7b",
+          "path": "data/GSE134986/raw/fastq/SRR9850551.fastq.gz",
+          "sha256": "b759b7625792b656074a4ec6bb1add233b2703cc228c7be6acdf3fffe008a685",
+          "size_bytes": 234725455
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983168/quant.sf",
+      "quant_sf_md5": "1973ffe01caa2211139920bc2d8c70e4",
+      "quant_sf_sha256": "4f61890bb70122e497ff7632017cb795d89a1f4acaaceb2d246f240062dac69f",
+      "quant_sf_size_bytes": 8102074,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983168"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850552.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983169"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850552.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "3df7a647d8a9f67908851aeb6777c182",
+          "path": "data/GSE134986/raw/fastq/SRR9850552.fastq.gz",
+          "sha256": "1cc10efffa594b2d5a9576662203f7e1053ce86fe92b4bc215c0a95f98f88700",
+          "size_bytes": 225903857
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983169/quant.sf",
+      "quant_sf_md5": "4c3d67e85b6e12d6e51a9fd6a22a234d",
+      "quant_sf_sha256": "193ff6275af19f5361c250a19f67ec0e4868ca564f4c0af268e3c504329a5c4f",
+      "quant_sf_size_bytes": 8101711,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983169"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850553.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983170"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850553.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "08df51c4d191184b4b1e668cf9915279",
+          "path": "data/GSE134986/raw/fastq/SRR9850553.fastq.gz",
+          "sha256": "354ac08ccd761536a737d2157259ea655d1074645b427f2c5bc76ebef0619b27",
+          "size_bytes": 196769210
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983170/quant.sf",
+      "quant_sf_md5": "a185f65a495a806e05b07632e8bfed8c",
+      "quant_sf_sha256": "93efd8c9a80fbd7fbc9b2e2a0bed26da58bb42c2dcf20750586128e65274f2ca",
+      "quant_sf_size_bytes": 8101203,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983170"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850554.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983171"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850554.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "3bb38eaf90b632adb8465fca2c0575f8",
+          "path": "data/GSE134986/raw/fastq/SRR9850554.fastq.gz",
+          "sha256": "639ba99e434de03af348267015800ad3306e42b2bb488dcfda8bae9437ac2eba",
+          "size_bytes": 300387032
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983171/quant.sf",
+      "quant_sf_md5": "3da9810f229df2b742ed86434164a0e0",
+      "quant_sf_sha256": "e355da5b9eedfc9964d5d7d644f09a801288750cc375f93b9886fd05c1d053ea",
+      "quant_sf_size_bytes": 8104739,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983171"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850555.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983172"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850555.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "dab6741610f809364ac5ed75c0c4efed",
+          "path": "data/GSE134986/raw/fastq/SRR9850555.fastq.gz",
+          "sha256": "a3dacafb57ce78ac9de055bfe53209b468c695567d5f1a0f23ae1b546109b205",
+          "size_bytes": 289360903
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983172/quant.sf",
+      "quant_sf_md5": "f64a6c7b4b5291db33b2a587692e582e",
+      "quant_sf_sha256": "9358cad542d1184d8b5084941451855552e236ad81b415e2bf89338178ea4ac6",
+      "quant_sf_size_bytes": 8104483,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983172"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850556.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983173"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850556.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "352fa854873a83ae9e0a39118d4979ea",
+          "path": "data/GSE134986/raw/fastq/SRR9850556.fastq.gz",
+          "sha256": "f0bfb40c5a7c3de845e6d68e53a8dcf7821bd3d1cdcdb0939d7ce13de7072208",
+          "size_bytes": 66306184
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983173/quant.sf",
+      "quant_sf_md5": "8909a0f2a8ee2c6f0cedd7b149ed5434",
+      "quant_sf_sha256": "121f8d584d53c66b03336c9dc1130f640d9de4801594bcb9c93a6d9553a6ff68",
+      "quant_sf_size_bytes": 8096444,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983173"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850557.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983174"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850557.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "b3b7dd2735b411e1b2edb97680eb6f83",
+          "path": "data/GSE134986/raw/fastq/SRR9850557.fastq.gz",
+          "sha256": "744cf7bb23e02ee3875129c87bcbe997e3c1e9bfb25a08259dd4a1ca31477b4c",
+          "size_bytes": 76842525
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983174/quant.sf",
+      "quant_sf_md5": "91554f2b33a2ead22970c73c366a3f64",
+      "quant_sf_sha256": "cddbea57e3d44170e2be45119ff6e3aabbb9933b88cfe18771d24f24a652941f",
+      "quant_sf_size_bytes": 8097636,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983174"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850558.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983175"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850558.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "b6d11e661778431560061fb95b6c6f4f",
+          "path": "data/GSE134986/raw/fastq/SRR9850558.fastq.gz",
+          "sha256": "19f139509044db6f218809a42a7fe937745b2217c117c71991286340f1dd0de9",
+          "size_bytes": 134143782
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983175/quant.sf",
+      "quant_sf_md5": "5d3d79678e3f2f31e01d0fedcc7b8cca",
+      "quant_sf_sha256": "cdd9566b7ff98ff68454e9b12b0cf69a524734cbab785d93a6993d001d35b4d7",
+      "quant_sf_size_bytes": 8100827,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983175"
+    },
+    {
+      "command": [
+        "salmon",
+        "quant",
+        "-i",
+        "data/GSE134986/reference/ensembl_97/salmon_index",
+        "-l",
+        "A",
+        "--noLengthCorrection",
+        "-r",
+        "data/GSE134986/raw/fastq/SRR9850559.fastq.gz",
+        "-p",
+        "2",
+        "-o",
+        "data/GSE134986/quant/salmon/GSM3983176"
+      ],
+      "input_fastq": [
+        "data/GSE134986/raw/fastq/SRR9850559.fastq.gz"
+      ],
+      "input_fastq_artifacts": [
+        {
+          "md5": "9a9e9c059471868e5f3746152b06acfc",
+          "path": "data/GSE134986/raw/fastq/SRR9850559.fastq.gz",
+          "sha256": "b556bfc391131607163f254e5b7e4a008f70dd760b09525334a5bc9fe5cc57b4",
+          "size_bytes": 156713226
+        }
+      ],
+      "library_layout": "SINGLE",
+      "library_type_argument": "A",
+      "no_length_correction": true,
+      "quant_sf": "data/GSE134986/quant/salmon/GSM3983176/quant.sf",
+      "quant_sf_md5": "f857e83e4f912fe88ece2bdb8e885229",
+      "quant_sf_sha256": "dafe766943536789ef3e7c0d7686ca221e58a3d749407a0bb6ff75697a903f52",
+      "quant_sf_size_bytes": 8102325,
+      "salmon_version": "salmon 0.14.1",
+      "sample_id": "GSM3983176"
+    }
+  ],
+  "study": "GSE134986",
+  "version": "salmon 0.14.1"
+}

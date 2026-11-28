@@ -1,0 +1,31 @@
+{
+  "release": "4.10.0",
+  "alembic_head": "0023_scientific_knowledge_graph_evidence",
+  "automated_tests": {
+    "passed": 263,
+    "skipped": 15,
+    "skipped_reason": "Optional PostgreSQL integration tests require MEDUSA_TEST_POSTGRES_URL."
+  },
+  "checks": {
+    "python_compileall": "passed",
+    "sqlite_fresh_migration": "passed",
+    "sqlite_v4_9_upgrade_with_historical_data": "passed",
+    "historical_evidence_preserved": true,
+    "historical_evidence_compatibility_defaults": {
+      "study_design": "unknown",
+      "claim_scope": "unknown",
+      "domain_codes": [],
+      "mechanism_codes": []
+    },
+    "sqlite_integrity_check": "ok",
+    "sqlite_foreign_key_violations": 0,
+    "alembic_check": "no pending operations",
+    "downgrade_reupgrade": "passed",
+    "observational_causal_evidence_database_constraint": "blocked",
+    "evidence_append_only_update_delete": "blocked",
+    "assessment_append_only_triggers": "installed",
+    "postgresql_live": "not tested"
+  },
+  "scientific_validation": "not performed; software tests use synthetic data only",
+  "interpretation": "Technical data-contract, review and causal-language consistency checks do not establish biological validity or causality."
+}

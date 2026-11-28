@@ -1,0 +1,597 @@
+{
+  "schema": "medusa.synthetic-predictive-coverage-distribution.v1",
+  "method_version": "1.0.0",
+  "benchmark": "distribution_of_conditional_prediction_interval_coverage",
+  "configuration": {
+    "study_counts": [
+      3,
+      5
+    ],
+    "true_tau_squared_values": [
+      0.2,
+      1.0
+    ],
+    "true_mu": 0.0,
+    "outer_replications": 90,
+    "predictive_draws": 2000,
+    "confidence_levels": [
+      90,
+      95
+    ],
+    "seed": 20261115,
+    "batch_size": 2000,
+    "estimated_predictive_draw_units": 1440000
+  },
+  "scenarios": [
+    {
+      "scenario_seed": 337608654,
+      "seed_derivation": "first 32 bits of SHA-256(MEDUSA-V4.33.0|master_seed|study_count|true_tau_squared)",
+      "scenario": {
+        "study_count": 3,
+        "true_mu": 0.0,
+        "true_tau_squared": 0.2,
+        "standard_error_design": "fixed_heterogeneous",
+        "data_generating_model": "independent_normal_normal_random_effects"
+      },
+      "requested_outer_replications": 90,
+      "valid_outer_replications": 90,
+      "outer_failures": 0,
+      "mean_reml_tau_squared": 0.2636724022432299,
+      "conditional_coverage_distribution_by_method_and_level": {
+        "pcd_fixed": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.7418964765106375,
+            "mean_monte_carlo_se": 0.025629385447270846,
+            "median_conditional_coverage": 0.7841904134222493,
+            "standard_deviation_across_datasets": 0.2431416991312475,
+            "skewness_across_datasets": -0.46692343246951024,
+            "coverage_quantiles": {
+              "0.05": 0.2896928629893595,
+              "0.25": 0.5445224340972046,
+              "0.5": 0.7841904134222493,
+              "0.75": 0.9849453131784487,
+              "0.95": 0.9999550965603848
+            },
+            "fraction_below_nominal": 0.5777777777777777,
+            "fraction_within_2_5_percentage_points": 0.07777777777777778,
+            "fraction_above_nominal": 0.4222222222222222,
+            "mean_interval_width": 1.8348827881931435
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8069605210200878,
+            "mean_monte_carlo_se": 0.021742435622625983,
+            "median_conditional_coverage": 0.8738244254593203,
+            "standard_deviation_across_datasets": 0.20626685534123795,
+            "skewness_across_datasets": -0.8259001429169772,
+            "coverage_quantiles": {
+              "0.05": 0.37895626206802463,
+              "0.25": 0.6625734109224045,
+              "0.5": 0.8738244254593203,
+              "0.75": 0.9966559760176958,
+              "0.95": 0.9999992504726265
+            },
+            "fraction_below_nominal": 0.5444444444444444,
+            "fraction_within_2_5_percentage_points": 0.08888888888888889,
+            "fraction_above_nominal": 0.45555555555555555,
+            "mean_interval_width": 2.224945339387817
+          }
+        },
+        "pcd_full": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9094785425398058,
+            "mean_monte_carlo_se": 0.02027045958801291,
+            "median_conditional_coverage": 0.9986040760475454,
+            "standard_deviation_across_datasets": 0.19230246454955746,
+            "skewness_across_datasets": -2.4854155383243177,
+            "coverage_quantiles": {
+              "0.05": 0.38360193104030366,
+              "0.25": 0.9439936402824989,
+              "0.5": 0.9986040760475454,
+              "0.75": 0.9999995663141794,
+              "0.95": 0.9999999999999996
+            },
+            "fraction_below_nominal": 0.2,
+            "fraction_within_2_5_percentage_points": 0.03333333333333333,
+            "fraction_above_nominal": 0.8,
+            "mean_interval_width": 3.7105022766392066
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9457963482632329,
+            "mean_monte_carlo_se": 0.016611393352058086,
+            "median_conditional_coverage": 0.9999995280777629,
+            "standard_deviation_across_datasets": 0.15758951430444845,
+            "skewness_across_datasets": -3.1735538440935653,
+            "coverage_quantiles": {
+              "0.05": 0.5233418692767318,
+              "0.25": 0.9984574259543157,
+              "0.5": 0.9999995280777629,
+              "0.75": 0.9999999999999907,
+              "0.95": 1.0
+            },
+            "fraction_below_nominal": 0.13333333333333333,
+            "fraction_within_2_5_percentage_points": 0.022222222222222223,
+            "fraction_above_nominal": 0.8666666666666667,
+            "mean_interval_width": 5.590700845576919
+          }
+        },
+        "hts_reml_t_k_minus_2": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9869990770495576,
+            "mean_monte_carlo_se": 0.0028439113333004217,
+            "median_conditional_coverage": 0.9999981531433442,
+            "standard_deviation_across_datasets": 0.02697971183038678,
+            "skewness_across_datasets": -2.8741811467676266,
+            "coverage_quantiles": {
+              "0.05": 0.9172572870634328,
+              "0.25": 0.9887578099664917,
+              "0.5": 0.9999981531433442,
+              "0.75": 1.0,
+              "0.95": 1.0
+            },
+            "fraction_below_nominal": 0.03333333333333333,
+            "fraction_within_2_5_percentage_points": 0.044444444444444446,
+            "fraction_above_nominal": 0.9666666666666667,
+            "mean_interval_width": 6.4411000824029845
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9999975486112143,
+            "mean_monte_carlo_se": 9.20208033143361e-07,
+            "median_conditional_coverage": 1.0,
+            "standard_deviation_across_datasets": 8.729859917750202e-06,
+            "skewness_across_datasets": -4.419178323131735,
+            "coverage_quantiles": {
+              "0.05": 0.999982011855323,
+              "0.25": 0.9999997881688827,
+              "0.5": 1.0,
+              "0.75": 1.0,
+              "0.95": 1.0
+            },
+            "fraction_below_nominal": 0.0,
+            "fraction_within_2_5_percentage_points": 0.0,
+            "fraction_above_nominal": 1.0,
+            "mean_interval_width": 12.96248928754624
+          }
+        }
+      },
+      "status": "synthetic_pilot_not_nominal_coverage_validation"
+    },
+    {
+      "scenario_seed": 217397775,
+      "seed_derivation": "first 32 bits of SHA-256(MEDUSA-V4.33.0|master_seed|study_count|true_tau_squared)",
+      "scenario": {
+        "study_count": 3,
+        "true_mu": 0.0,
+        "true_tau_squared": 1.0,
+        "standard_error_design": "fixed_heterogeneous",
+        "data_generating_model": "independent_normal_normal_random_effects"
+      },
+      "requested_outer_replications": 90,
+      "valid_outer_replications": 90,
+      "outer_failures": 0,
+      "mean_reml_tau_squared": 0.9936841207705088,
+      "conditional_coverage_distribution_by_method_and_level": {
+        "pcd_fixed": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.6935907250583899,
+            "mean_monte_carlo_se": 0.030534847462988707,
+            "median_conditional_coverage": 0.7930020965481257,
+            "standard_deviation_across_datasets": 0.2896789979665749,
+            "skewness_across_datasets": -0.49653726494142036,
+            "coverage_quantiles": {
+              "0.05": 0.23717515205008532,
+              "0.25": 0.4116520458333113,
+              "0.5": 0.7930020965481257,
+              "0.75": 0.9677814060108504,
+              "0.95": 0.9981740591539882
+            },
+            "fraction_below_nominal": 0.6222222222222222,
+            "fraction_within_2_5_percentage_points": 0.044444444444444446,
+            "fraction_above_nominal": 0.37777777777777777,
+            "mean_interval_width": 3.3165086554245677
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.7468216907764383,
+            "mean_monte_carlo_se": 0.02863689665931312,
+            "median_conditional_coverage": 0.8834235660016748,
+            "standard_deviation_across_datasets": 0.2716734556868891,
+            "skewness_across_datasets": -0.6828968281779688,
+            "coverage_quantiles": {
+              "0.05": 0.2882808541054929,
+              "0.25": 0.4748575258431504,
+              "0.5": 0.8834235660016748,
+              "0.75": 0.9906963747964136,
+              "0.95": 0.9997926127129921
+            },
+            "fraction_below_nominal": 0.6222222222222222,
+            "fraction_within_2_5_percentage_points": 0.08888888888888889,
+            "fraction_above_nominal": 0.37777777777777777,
+            "mean_interval_width": 3.9660015665938246
+          }
+        },
+        "pcd_full": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.872140696566289,
+            "mean_monte_carlo_se": 0.02247586630644205,
+            "median_conditional_coverage": 0.9868304143551543,
+            "standard_deviation_across_datasets": 0.21322478974137862,
+            "skewness_across_datasets": -1.9403399550683285,
+            "coverage_quantiles": {
+              "0.05": 0.35541123122780044,
+              "0.25": 0.8447405099830334,
+              "0.5": 0.9868304143551543,
+              "0.75": 0.9998056000276397,
+              "0.95": 0.9999999790808884
+            },
+            "fraction_below_nominal": 0.32222222222222224,
+            "fraction_within_2_5_percentage_points": 0.044444444444444446,
+            "fraction_above_nominal": 0.6777777777777778,
+            "mean_interval_width": 6.050704559680636
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9342517729939006,
+            "mean_monte_carlo_se": 0.016975790223040833,
+            "median_conditional_coverage": 0.9997213281905624,
+            "standard_deviation_across_datasets": 0.16104648655808046,
+            "skewness_across_datasets": -3.020850302413646,
+            "coverage_quantiles": {
+              "0.05": 0.5552505620943757,
+              "0.25": 0.980113361350353,
+              "0.5": 0.9997213281905624,
+              "0.75": 0.9999999816604372,
+              "0.95": 1.0
+            },
+            "fraction_below_nominal": 0.2,
+            "fraction_within_2_5_percentage_points": 0.03333333333333333,
+            "fraction_above_nominal": 0.8,
+            "mean_interval_width": 8.956321261277369
+          }
+        },
+        "hts_reml_t_k_minus_2": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9269426155627786,
+            "mean_monte_carlo_se": 0.014531228521166681,
+            "median_conditional_coverage": 0.9999999931641541,
+            "standard_deviation_across_datasets": 0.13785533798186098,
+            "skewness_across_datasets": -1.8915119758919636,
+            "coverage_quantiles": {
+              "0.05": 0.6174954224929508,
+              "0.25": 0.9289779554384077,
+              "0.5": 0.9999999931641541,
+              "0.75": 1.0,
+              "0.95": 1.0
+            },
+            "fraction_below_nominal": 0.2222222222222222,
+            "fraction_within_2_5_percentage_points": 0.044444444444444446,
+            "fraction_above_nominal": 0.7777777777777778,
+            "mean_interval_width": 12.38898291089751
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9913436501022821,
+            "mean_monte_carlo_se": 0.002425666377333972,
+            "median_conditional_coverage": 1.0,
+            "standard_deviation_across_datasets": 0.02301189178819435,
+            "skewness_across_datasets": -3.7006375996771377,
+            "coverage_quantiles": {
+              "0.05": 0.9494657282102791,
+              "0.25": 0.9998665677602976,
+              "0.5": 1.0,
+              "0.75": 1.0,
+              "0.95": 1.0
+            },
+            "fraction_below_nominal": 0.05555555555555555,
+            "fraction_within_2_5_percentage_points": 0.06666666666666667,
+            "fraction_above_nominal": 0.9444444444444444,
+            "mean_interval_width": 24.932396052164787
+          }
+        }
+      },
+      "status": "synthetic_pilot_not_nominal_coverage_validation"
+    },
+    {
+      "scenario_seed": 798584050,
+      "seed_derivation": "first 32 bits of SHA-256(MEDUSA-V4.33.0|master_seed|study_count|true_tau_squared)",
+      "scenario": {
+        "study_count": 5,
+        "true_mu": 0.0,
+        "true_tau_squared": 0.2,
+        "standard_error_design": "fixed_heterogeneous",
+        "data_generating_model": "independent_normal_normal_random_effects"
+      },
+      "requested_outer_replications": 90,
+      "valid_outer_replications": 90,
+      "outer_failures": 0,
+      "mean_reml_tau_squared": 0.22464434005538117,
+      "conditional_coverage_distribution_by_method_and_level": {
+        "pcd_fixed": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.7630822455732775,
+            "mean_monte_carlo_se": 0.024512548190437314,
+            "median_conditional_coverage": 0.8548517537332965,
+            "standard_deviation_across_datasets": 0.23254645060926227,
+            "skewness_across_datasets": -0.7408299667766408,
+            "coverage_quantiles": {
+              "0.05": 0.38155904458899,
+              "0.25": 0.5333685700551419,
+              "0.5": 0.8548517537332965,
+              "0.75": 0.9761297217031184,
+              "0.95": 0.999186042139168
+            },
+            "fraction_below_nominal": 0.6111111111111112,
+            "fraction_within_2_5_percentage_points": 0.1,
+            "fraction_above_nominal": 0.3888888888888889,
+            "mean_interval_width": 1.6569949119928553
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8177757948864014,
+            "mean_monte_carlo_se": 0.02198220086971304,
+            "median_conditional_coverage": 0.92767776512234,
+            "standard_deviation_across_datasets": 0.20854146819488242,
+            "skewness_across_datasets": -1.0367586292292827,
+            "coverage_quantiles": {
+              "0.05": 0.46186606768675526,
+              "0.25": 0.6262230230941643,
+              "0.5": 0.92767776512234,
+              "0.75": 0.9934819021457115,
+              "0.95": 0.9999574700124623
+            },
+            "fraction_below_nominal": 0.6111111111111112,
+            "fraction_within_2_5_percentage_points": 0.16666666666666666,
+            "fraction_above_nominal": 0.3888888888888889,
+            "mean_interval_width": 1.9849678192880327
+          }
+        },
+        "pcd_full": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.887010242565686,
+            "mean_monte_carlo_se": 0.018766896458406856,
+            "median_conditional_coverage": 0.9743590714958092,
+            "standard_deviation_across_datasets": 0.17803841226333925,
+            "skewness_across_datasets": -1.8674658920438727,
+            "coverage_quantiles": {
+              "0.05": 0.48583863917398873,
+              "0.25": 0.8736036828858786,
+              "0.5": 0.9743590714958092,
+              "0.75": 0.9985724382108208,
+              "0.95": 0.9999893285420934
+            },
+            "fraction_below_nominal": 0.32222222222222224,
+            "fraction_within_2_5_percentage_points": 0.08888888888888889,
+            "fraction_above_nominal": 0.6777777777777778,
+            "mean_interval_width": 2.4390941602421083
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9418266207775989,
+            "mean_monte_carlo_se": 0.01327046153945053,
+            "median_conditional_coverage": 0.9985196904852789,
+            "standard_deviation_across_datasets": 0.12589465219898427,
+            "skewness_across_datasets": -2.5408506176719285,
+            "coverage_quantiles": {
+              "0.05": 0.6190291623171275,
+              "0.25": 0.9666580079677176,
+              "0.5": 0.9985196904852789,
+              "0.75": 0.9999816548837516,
+              "0.95": 0.9999999923587453
+            },
+            "fraction_below_nominal": 0.2111111111111111,
+            "fraction_within_2_5_percentage_points": 0.1,
+            "fraction_above_nominal": 0.7888888888888889,
+            "mean_interval_width": 3.2834040198062717
+          }
+        },
+        "hts_reml_t_k_minus_2": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8223683340240088,
+            "mean_monte_carlo_se": 0.021998395414824377,
+            "median_conditional_coverage": 0.9375770848920574,
+            "standard_deviation_across_datasets": 0.20869510313954892,
+            "skewness_across_datasets": -0.9580161674980637,
+            "coverage_quantiles": {
+              "0.05": 0.48221065394201734,
+              "0.25": 0.603025909475282,
+              "0.5": 0.9375770848920574,
+              "0.75": 0.9984791911671841,
+              "0.95": 0.9999973994781817
+            },
+            "fraction_below_nominal": 0.43333333333333335,
+            "fraction_within_2_5_percentage_points": 0.06666666666666667,
+            "fraction_above_nominal": 0.5666666666666667,
+            "mean_interval_width": 2.192910780704227
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8906950912926773,
+            "mean_monte_carlo_se": 0.016542787690868994,
+            "median_conditional_coverage": 0.9887568943615644,
+            "standard_deviation_across_datasets": 0.15693866385523042,
+            "skewness_across_datasets": -1.6887759638289814,
+            "coverage_quantiles": {
+              "0.05": 0.6234705213074179,
+              "0.25": 0.747976803043918,
+              "0.5": 0.9887568943615644,
+              "0.75": 0.9999815244669096,
+              "0.95": 0.9999999999283267
+            },
+            "fraction_below_nominal": 0.4,
+            "fraction_within_2_5_percentage_points": 0.05555555555555555,
+            "fraction_above_nominal": 0.6,
+            "mean_interval_width": 2.9654666630174202
+          }
+        }
+      },
+      "status": "synthetic_pilot_not_nominal_coverage_validation"
+    },
+    {
+      "scenario_seed": 500799619,
+      "seed_derivation": "first 32 bits of SHA-256(MEDUSA-V4.33.0|master_seed|study_count|true_tau_squared)",
+      "scenario": {
+        "study_count": 5,
+        "true_mu": 0.0,
+        "true_tau_squared": 1.0,
+        "standard_error_design": "fixed_heterogeneous",
+        "data_generating_model": "independent_normal_normal_random_effects"
+      },
+      "requested_outer_replications": 90,
+      "valid_outer_replications": 90,
+      "outer_failures": 0,
+      "mean_reml_tau_squared": 0.90184358009201,
+      "conditional_coverage_distribution_by_method_and_level": {
+        "pcd_fixed": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.7957714523150958,
+            "mean_monte_carlo_se": 0.021216386457740766,
+            "median_conditional_coverage": 0.8743762291911981,
+            "standard_deviation_across_datasets": 0.20127631477443766,
+            "skewness_across_datasets": -1.4309929122013567,
+            "coverage_quantiles": {
+              "0.05": 0.3770295123334865,
+              "0.25": 0.7137382439779778,
+              "0.5": 0.8743762291911981,
+              "0.75": 0.9380288572673197,
+              "0.95": 0.9944549564120847
+            },
+            "fraction_below_nominal": 0.5777777777777777,
+            "fraction_within_2_5_percentage_points": 0.17777777777777778,
+            "fraction_above_nominal": 0.4222222222222222,
+            "mean_interval_width": 3.2503107291998137
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8486990646674921,
+            "mean_monte_carlo_se": 0.019909079770521514,
+            "median_conditional_coverage": 0.9305220370265391,
+            "standard_deviation_across_datasets": 0.18887411457849115,
+            "skewness_across_datasets": -1.7885136607087302,
+            "coverage_quantiles": {
+              "0.05": 0.4331226906621762,
+              "0.25": 0.7911902681132801,
+              "0.5": 0.9305220370265391,
+              "0.75": 0.973412478669542,
+              "0.95": 0.9992321552741994
+            },
+            "fraction_below_nominal": 0.5888888888888889,
+            "fraction_within_2_5_percentage_points": 0.28888888888888886,
+            "fraction_above_nominal": 0.4111111111111111,
+            "mean_interval_width": 3.8738288251441815
+          }
+        },
+        "pcd_full": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8913429640008892,
+            "mean_monte_carlo_se": 0.016679328381317696,
+            "median_conditional_coverage": 0.953856864542546,
+            "standard_deviation_across_datasets": 0.1582340025805601,
+            "skewness_across_datasets": -2.325848196846969,
+            "coverage_quantiles": {
+              "0.05": 0.5935994753721348,
+              "0.25": 0.8829342348632501,
+              "0.5": 0.953856864542546,
+              "0.75": 0.9865697452021265,
+              "0.95": 0.9996551532886554
+            },
+            "fraction_below_nominal": 0.34444444444444444,
+            "fraction_within_2_5_percentage_points": 0.12222222222222222,
+            "fraction_above_nominal": 0.6555555555555556,
+            "mean_interval_width": 4.35535004499115
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9436249146861289,
+            "mean_monte_carlo_se": 0.012992553591609692,
+            "median_conditional_coverage": 0.9923123818112863,
+            "standard_deviation_across_datasets": 0.12325818591386331,
+            "skewness_across_datasets": -3.2273451761331167,
+            "coverage_quantiles": {
+              "0.05": 0.7312194800356286,
+              "0.25": 0.9659286385621723,
+              "0.5": 0.9923123818112863,
+              "0.75": 0.9987799987658696,
+              "0.95": 0.999996513563769
+            },
+            "fraction_below_nominal": 0.2222222222222222,
+            "fraction_within_2_5_percentage_points": 0.17777777777777778,
+            "fraction_above_nominal": 0.7777777777777778,
+            "mean_interval_width": 5.729502060187589
+          }
+        },
+        "hts_reml_t_k_minus_2": {
+          "90": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.8756138993848523,
+            "mean_monte_carlo_se": 0.020697378015958008,
+            "median_conditional_coverage": 0.9668516100537016,
+            "standard_deviation_across_datasets": 0.19635256837177242,
+            "skewness_across_datasets": -2.035283078538151,
+            "coverage_quantiles": {
+              "0.05": 0.3093047612905416,
+              "0.25": 0.847646706492007,
+              "0.5": 0.9668516100537016,
+              "0.75": 0.9922130491690189,
+              "0.95": 0.9999420697367958
+            },
+            "fraction_below_nominal": 0.3111111111111111,
+            "fraction_within_2_5_percentage_points": 0.08888888888888889,
+            "fraction_above_nominal": 0.6888888888888889,
+            "mean_interval_width": 4.5504627496
+          },
+          "95": {
+            "outer_datasets": 90,
+            "mean_conditional_coverage": 0.9247445627622097,
+            "mean_monte_carlo_se": 0.017196969658908545,
+            "median_conditional_coverage": 0.9961663785577541,
+            "standard_deviation_across_datasets": 0.16314477892487977,
+            "skewness_across_datasets": -2.616637622105834,
+            "coverage_quantiles": {
+              "0.05": 0.40970794420233625,
+              "0.25": 0.9499829475535767,
+              "0.5": 0.9961663785577541,
+              "0.75": 0.9997129849057379,
+              "0.95": 0.999999950564227
+            },
+            "fraction_below_nominal": 0.25555555555555554,
+            "fraction_within_2_5_percentage_points": 0.1111111111111111,
+            "fraction_above_nominal": 0.7444444444444445,
+            "mean_interval_width": 6.15357711037741
+          }
+        }
+      },
+      "status": "synthetic_pilot_not_nominal_coverage_validation"
+    }
+  ],
+  "method_definitions": {
+    "pcd_fixed": "CD-Edgington predictive distribution conditional on a Paule-Mandel plug-in estimate of tau-squared.",
+    "pcd_full": "CD-Edgington predictive distribution integrating over the generalized-Q confidence distribution of tau-squared.",
+    "hts_reml_t_k_minus_2": "Higgins-Thompson-Spiegelhalter prediction interval using a REML estimate of tau-squared and a Student-t critical value with k-2 degrees of freedom."
+  },
+  "coverage_definition": "For each simulated meta-analysis D, C(D)=P(L(D)<=theta_new<=U(D)|D, true_mu, true_tau_squared); this conditional coverage is calculated from the known synthetic normal random-effects distribution, then its distribution is summarized over outer datasets.",
+  "uncertainty_and_limitations": [
+    "The conditional-coverage distribution is distinct from a single pooled empirical hit rate; mean coverage alone is not sufficient to describe its shape.",
+    "Outer replication counts and predictive Monte Carlo draws are bounded pilots; no nominal-coverage guarantee is established.",
+    "The PCD methods rely on independent studies, one effect per study, fixed within-study variances and normally distributed true effects.",
+    "The generalized-Q confidence distribution is exact under known within-study variances; use of estimated standard errors makes it approximate.",
+    "The HTS comparator is the t_(k-2) version described in the cited prediction-interval literature; other degrees-of-freedom and HKSJ variants are not included here.",
+    "This engine does not model dependent effects, multiple effects per study, shared controls, moderator structure, non-normal sampling errors or selection bias.",
+    "All inputs are generated internally. No observed evidence or patient data are accepted in this synthetic pilot."
+  ],
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

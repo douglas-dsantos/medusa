@@ -1,0 +1,104 @@
+{
+  "application_version": "4.34.0",
+  "base_version": "4.33.0",
+  "release_name": "Independent Predictive Benchmarks & Resumable Validation",
+  "alembic_head": "0039_profile_likelihood_diagnostics",
+  "database_schema_change": false,
+  "public_api_change": false,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false,
+  "focused_validation": {
+    "new_predictive_bootstrap_and_validation_tests": 12,
+    "previous_predictive_distribution_regression_tests": 8,
+    "interval_coverage_regression_tests": 4,
+    "joint_bootstrap_regression_tests": 5,
+    "profile_likelihood_domain_tests": 4,
+    "compatibility_tests": 39,
+    "selected_profile_api_auth_and_schema_tests": 2,
+    "total_passed": 77,
+    "execution_mode": "grouped individual modules and focused API selection",
+    "full_historical_suite": "not run",
+    "profile_likelihood_api_module": "full module invocation exceeded runtime limit; 2 selected auth/schema tests rerun and passed",
+    "executed_test_files": [
+      "tests/test_synthesis_predictive_bootstrap_v434.py",
+      "tests/test_synthesis_predictive_edgington_v433.py",
+      "tests/test_synthesis_interval_coverage_v431.py",
+      "tests/test_synthesis_joint_bootstrap_intervals_v432.py",
+      "tests/test_synthesis_profile_likelihood_v428.py",
+      "tests/test_data_core_api.py",
+      "tests/test_operations_observability_v460.py",
+      "tests/test_operations_capacity_v480.py",
+      "tests/test_operations_slos_v470.py",
+      "tests/test_synthesis_profile_likelihood_api_v428.py (2 selected tests only)",
+      "tests/test_reference_output_comparator_v434.py"
+    ],
+    "external_reference_comparator_tests": 3
+  },
+  "compilation": {
+    "src": "passed",
+    "tests": "passed",
+    "alembic": "passed",
+    "scripts": "passed"
+  },
+  "database": {
+    "fresh_sqlite_upgrade": "passed",
+    "alembic_head": "0039_profile_likelihood_diagnostics",
+    "alembic_check": "no new upgrade operations detected",
+    "sqlite_integrity_check": "ok",
+    "foreign_key_check": "no violations",
+    "postgresql_live_validation": "not executed; no PostgreSQL server configured"
+  },
+  "predictive_pilot": {
+    "scenario_count": 8,
+    "study_count": 3,
+    "true_tau_squared_values": [
+      0.0,
+      0.2
+    ],
+    "random_effect_distributions": [
+      "normal",
+      "skew_normal",
+      "uniform",
+      "bimodal"
+    ],
+    "outer_replications_per_scenario": 10,
+    "total_outer_datasets": 80,
+    "valid_outer_datasets": 80,
+    "failures": 0,
+    "pcd_predictive_draws_per_dataset": 1000,
+    "nagashima_draws_per_dataset": 1000,
+    "confidence_levels": [
+      90,
+      95
+    ],
+    "seed": 20261114,
+    "result_file": "results/v434_predictive_validation_pilot.json",
+    "status": "functional pilot only; not nominal coverage validation"
+  },
+  "python_reference_fixture": {
+    "study_count": 5,
+    "nagashima_draws": 25000,
+    "pcd_draws": 25000,
+    "execution_seconds": 5.641064006999841,
+    "result_file": "results/v434_python_reference_fixture.json",
+    "interpretation": "Python deterministic fixture generated; not independent package validation",
+    "synthetic_generator": "numpy.default_rng normal-normal DGP; PCG64; deterministic fixed seed",
+    "true_mu": 0.25,
+    "true_tau_squared": 0.35
+  },
+  "external_validation": {
+    "pimeta_nagashima_hts_hk": "reference runner and fixed fixture included; not executed because R/Rscript unavailable",
+    "edgemeta_pcd_full": "reference runner and fixed fixture included; not executed because R/Rscript unavailable",
+    "R_available": false,
+    "Rscript_available": false
+  },
+  "performance_and_scope": {
+    "campaign_example_outer_replications_per_scenario": 1000,
+    "campaign_example_scenarios": 36,
+    "campaign_example_completed_in_release_environment": false,
+    "checkpoint": "atomic JSON by batch; config digest prevents incompatible resume",
+    "estimated_work_budget": "5,000,000 draw-units per batch; CLI invocation capped at 10,000,000 draw-units",
+    "numerical_limits": "generalized-Q integration has error guard; tau-squared CD inversion is finite-grid PCHIP approximation"
+  }
+}

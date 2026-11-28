@@ -1,0 +1,134 @@
+{
+  "schema": "medusa.v437.python-reference-fixture.v1",
+  "application_version": "4.37.0",
+  "fixture": {
+    "dataset_class": "synthetic",
+    "seed": 20261117,
+    "generator": "medusa.v437.two_arm_mean_difference.chisq_variance.v1",
+    "study_count": 5,
+    "effects": [
+      -0.35947937622189974,
+      0.19762221527996587,
+      0.006507611121723267,
+      -0.27815592755204055,
+      -1.2287205774193506
+    ],
+    "standard_errors": [
+      0.8897935850893921,
+      0.6320153175922496,
+      0.2688306911821921,
+      0.9682653500282339,
+      0.5938606699752358
+    ],
+    "total_sample_sizes": [
+      50,
+      100,
+      500,
+      50,
+      100
+    ],
+    "experimental_sample_sizes": [
+      25,
+      50,
+      250,
+      25,
+      50
+    ],
+    "control_sample_sizes": [
+      25,
+      50,
+      250,
+      25,
+      50
+    ],
+    "experimental_sample_variances": [
+      12.137159203317156,
+      9.445979188280068,
+      7.905086854290238,
+      8.409945618404604,
+      8.88278224414191
+    ],
+    "control_sample_variances": [
+      7.656156398338678,
+      10.526188895281539,
+      10.162398276083545,
+      15.02849908322785,
+      8.750742523029883
+    ],
+    "true_mu": 0.0,
+    "true_tau_squared": 0.2,
+    "random_effect_distribution": "normal",
+    "sample_size_design": "mixed_50_100_500"
+  },
+  "configuration": {
+    "confidence_level": 95,
+    "pcd_draws": 1000,
+    "nagashima_bootstrap_draws": 1000,
+    "seed_pcd": 20261118,
+    "seed_nagashima": 20261119
+  },
+  "methods": {
+    "nagashima_parametric_bootstrap": {
+      "lower": -1.5679222137792634,
+      "upper": 1.1281565100179438,
+      "method_label": "Nagashima-Noma-Furukawa parametric bootstrap"
+    },
+    "pcd_full": {
+      "lower": -1.7197390211270778,
+      "upper": 0.9224157161059375,
+      "method_label": "Edgington PCD-full"
+    },
+    "pcd_fixed": {
+      "lower": -0.9432608769658278,
+      "upper": 0.25301695026096477,
+      "method_label": "Edgington PCD-fixed"
+    },
+    "hts_dl_t_k_minus_2": {
+      "lower": -0.8615657097528509,
+      "upper": 0.5209432745591172,
+      "method_label": "HTS-DL t(K-2)"
+    },
+    "hts_reml_t_k_minus_2": {
+      "lower": -1.4393722085277614,
+      "upper": 0.9800127953628545,
+      "method_label": "HTS-REML t(K-2)"
+    },
+    "hts_hksj_reml_t_k_minus_2": {
+      "lower": -1.37255778961511,
+      "upper": 0.9131983764502031,
+      "method_label": "HTS-HKSJ/Partlett-Riley t(K-2)"
+    },
+    "hts_dl_t_k_minus_1": {
+      "lower": -0.7733787848346976,
+      "upper": 0.4327563496409638,
+      "method_label": "HTS-DL t(K-1)"
+    },
+    "hts_hksj_reml_t_k_minus_1": {
+      "lower": -1.2267548981436127,
+      "upper": 0.7673954849787058,
+      "method_label": "HTS-HKSJ t(K-1)"
+    },
+    "hts_dl_z": {
+      "lower": -0.5960321186935702,
+      "upper": 0.25540968349983634,
+      "method_label": "HTS-DL normal (z)"
+    },
+    "wang_lee_ensemble": {
+      "lower": -0.6015577869781553,
+      "upper": -0.06341671052173699,
+      "method_label": "Wang-Lee ensemble"
+    }
+  },
+  "heterogeneity": {
+    "pcd_tau2_mean": 0.30424639272898446,
+    "nagashima_tau2_median": 0.056392543078458854
+  },
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

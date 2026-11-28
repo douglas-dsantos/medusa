@@ -1,0 +1,22 @@
+### Create a reproducible synthetic Monte Carlo benchmark (curator/admin)
+POST http://localhost:8000/biological-network/evidence-synthesis/simulation-benchmarks
+Authorization: Bearer {{access_token}}
+Content-Type: application/json
+
+{
+  "benchmark_id": "SIM-BENCH-EXAMPLE-01",
+  "configuration": {
+    "number_of_studies": 8,
+    "replications": 1000,
+    "true_mean": 0.5,
+    "true_tau_squared": 0.25,
+    "within_study_se_design": "heterogeneous",
+    "min_within_study_se": 0.25,
+    "max_within_study_se": 1.0,
+    "seed": 20261107
+  }
+}
+
+### Retrieve the immutable benchmark (viewer+)
+GET http://localhost:8000/biological-network/evidence-synthesis/simulation-benchmarks/SIM-BENCH-EXAMPLE-01
+Authorization: Bearer {{access_token}}

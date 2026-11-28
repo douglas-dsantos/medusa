@@ -1,0 +1,25 @@
+{
+  "schema": "medusa.v440.campaign-extension-ledger.v1",
+  "campaign_root_configuration_sha256": "6993f8d349b26b170add7f9ccb55585ed6cc481d2402aee449c59188758ddb22",
+  "root_configuration_sha256": "91fde3f3cb0d85549d45ac85bba49c958daa64dad6c135b232134dbd4b6e858b",
+  "initial_outer_replications": 10,
+  "events": [
+    {
+      "event_index": 1,
+      "from_outer_replications": 10,
+      "to_outer_replications": 20,
+      "reason": "Integrated smoke test: extend synthetic pilot from ten to twenty outer replications.",
+      "timestamp_utc": "2026-11-08T21:06:33Z",
+      "prior_checkpoint_sha256": "0ad3e6397ab810b46793e168ebef9ca0e1bef43b0ed95e8ec7fd6bb93afc9a83",
+      "prior_precision_report_sha256": "948d1a8b79842290d09a448e72274bf2dfd87cb54c769e765605802fa237415c",
+      "immutable_campaign_design_sha256": "6993f8d349b26b170add7f9ccb55585ed6cc481d2402aee449c59188758ddb22",
+      "preserved_scenario_seed_policy": "scenario_seed and per-replication index are unchanged; V4.37 deterministic seed derivation continues at the previous completed_replications index",
+      "new_configuration_sha256": "f406c61405e1cd398632508871780d0748982388877617732123466a95dfdaa6",
+      "previous_event_sha256": "91fde3f3cb0d85549d45ac85bba49c958daa64dad6c135b232134dbd4b6e858b",
+      "event_sha256": "230aa4dbe442feb43f5ce54ad3d2f173b31aa91f1a1a3a8e0af4008c255540e7"
+    }
+  ],
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "production_pooling_authorized": false
+}

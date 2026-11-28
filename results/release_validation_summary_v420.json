@@ -1,0 +1,36 @@
+{
+  "project": "MEDUSA",
+  "version": "4.2.0",
+  "release_name": "Curator Review Workspace & Batch Quality Reports",
+  "base_version": "4.1.0",
+  "alembic_revision": "0015_curator_review_workspace",
+  "automated_tests": {
+    "passed": 173,
+    "failed": 0,
+    "command": "pytest -o addopts='' -q --disable-warnings"
+  },
+  "validation": {
+    "python_compileall": "passed",
+    "sqlite_fresh_upgrade": "passed",
+    "sqlite_upgrade_from_v4_1_0_revision_0014": "passed",
+    "sqlite_legacy_node_and_mapping_preservation": "verified",
+    "sqlite_legacy_reviews_retained_as_unbound": "verified",
+    "sqlite_downgrade_reupgrade": "passed",
+    "alembic_check": "passed_no_pending_operations",
+    "sqlite_quality_report_append_only_triggers": "verified_update_and_delete_blocked",
+    "digest_bound_curator_review": "tested",
+    "stale_review_and_source_digest_detection": "tested",
+    "json_and_csv_quality_report_exports": "tested",
+    "csv_formula_injection_guard": "tested",
+    "zip_integrity": "verified_after_packaging"
+  },
+  "limitations": [
+    "PostgreSQL was not exercised against a live server.",
+    "Live HTTP connectivity to HGNC, UniProtKB and Reactome was not tested in this build environment.",
+    "External adapter tests use synthetic fixtures and mocked HTTP responses.",
+    "Legacy mapping reviews created before V4.2.0 have no comparison digest and must be re-reviewed before promotion.",
+    "Quality reports describe import coverage and governance state; they are not biological quality scores or proof of source correctness.",
+    "No automatic entity merge, causal inference, automatic approval or automatic promotion is performed.",
+    "The project remains a research software prototype and is not validated for diagnosis, prognosis, treatment or clinical decision-making."
+  ]
+}
