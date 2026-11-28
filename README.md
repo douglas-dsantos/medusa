@@ -1,129 +1,127 @@
-# MEDUSA Research Platform (`v4.63.0` / `4.104.0-RI15`)
+<div align="center">
 
-> **Protótipo Científico Não Clínico (`clinical_use_authorized = false`)**  
-> Este sistema **não realiza diagnóstico clínico, prescrição terapêutica, predição clínica individual ou cálculo de idade biológica**.  
-> O gate regulatório **`G5` (Uso Clínico / SaMD — ANVISA RDC 657/2022)** permanece permanentemente bloqueado por desenho em todas as rotas, e modelos mecanicistas/fisiológicos mantêm `calibration_gate.status = "blocked"` até validação experimental externa fora de fixtures sintéticas.
+# 🧬 MEDUSA Research Platform (`v4.63.0` / `4.104.0-RI15`)
 
-**MEDUSA** é uma plataforma modular full-stack (Python `>= 3.11` + FastAPI + SQLAlchemy 2 + Alembic + R/DESeq2/metafor + React 18/TypeScript/Vite) construída para **pesquisa mecanística reproduzível, síntese estatística de evidências, bioinformática multi-ômicas, modelagem multiescala (célula, tecido, órgãos e eixos interorgânicos), triagem contrafactual de hipóteses de intervenção e rastreabilidade FAIR (`RO-Crate 1.1` + `W3C PROV-O`)**.
+**Plataforma científica modular full-stack para pesquisa mecanística, bioinformática multi-ômicas, síntese estatística de evidências, modelagem multiescala e proveniência FAIR (`RO-Crate 1.1` + `W3C PROV-O`).**
+
+[![CI](https://github.com/douglas-dsantos/medusa/actions/workflows/ci.yml/badge.svg)](https://github.com/douglas-dsantos/medusa/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/API-FastAPI%20%2B%20SQLAlchemy-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/Frontend-React%2018%20%2B%20TypeScript%20%2B%20Vite-61DAFB?logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2016%20%2B%20Alembic%200044-4169E1?logo=postgresql&logoColor=white)
+![Non-Clinical](https://img.shields.io/badge/Status-Research%20Only%20%28G5%20Blocked%29-D97706)
+![AI-Assisted](https://img.shields.io/badge/Co--Developed%20with-AI%20Assistance-8A2BE2?logo=openai&logoColor=white)
+
+</div>
+
+> [!CAUTION]
+> **Protótipo Científico Não Clínico (`clinical_use_authorized = false`):** Este sistema **não realiza diagnóstico clínico, prescrição terapêutica, predição clínica individual ou cálculo de idade biológica**. O gate regulatório **`G5` (Uso Clínico / SaMD — ANVISA RDC 657/2022)** permanece permanentemente bloqueado por desenho em todas as rotas, e modelos mecanicistas/fisiológicos mantêm `calibration_gate.status = "blocked"` até validação experimental externa fora de fixtures sintéticas.
+
+> [!NOTE]
+> **Transparência sobre autoria e IA:** Este projeto foi concebido e conduzido com **desenvolvimento assistido por Inteligência Artificial (AI-Assisted Engineering)** — o autor definiu a visão científica, os guardrails epistêmicos, os requisitos regulatórios/FAIR e a verificação experimental dos marcos (`M1–M7`), utilizando modelos de IA como parceiros de arquitetura, implementação e testes.
 
 ---
 
-## Métricas e Escala do Projeto
+## 🗺️ Arquitetura dos 7 Marcos (Etapas 1–15)
 
-- **Backend (`src/medusa/`):** `163` arquivos Python distribuídos em `14` subpacotes especializados.
-- **Esquema Relacional & Imutabilidade:** `104` tabelas ORM, `89` classes protegidas em `IMMUTABLE_RECORD_TYPES` (regime *append-only* auditável em PostgreSQL via triggers e em SQLite via ORM/serviços) e `44` migrações lineares em `alembic/versions/` até o head `0044_multiomics_bioinformatics_registry`.
-- **Superfície REST OpenAPI:** `305` paths e `357` operações HTTP (`GET`/`POST`/`PUT`/`DELETE`) com autenticação **JWT + Argon2** e controle **RBAC** (`viewer`, `researcher`, `curator`, `admin`).
-- **Frontend (`apps/web/`):** React 18 + TypeScript + Vite 6 com `7` painéis analíticos integrados, banner epistemológico permanente e separação explícita dos 5 tipos de conhecimento.
-- **Suíte de Testes:** `135` módulos `tests/test_*.py` (incluindo `14` suítes opcionais de contrato PostgreSQL 16 em `tests/test_postgres*_optional.py`), mais testes Vitest em `apps/web/`.
+```mermaid
+flowchart LR
+    M1["M1: Fundação & FAIR (Data Core Append-Only, JWT/RBAC, RO-Crate/PROV-O)"] --> M2["M2: Evidência & Síntese (REML, Perfil, e-LOND/FDR-sup, R 8/8)"]
+    M1 --> M3["M3: Bioinformática & Multi-Ômicas (GSE134986 RI4.8, 7 Adaptadores)"]
+    M3 --> M4["M4: Mecanismos & Célula (MQC-mtUPR/ISR, SBML/CellML, 4 Módulos)"]
+    M4 --> M5["M5: Atlas 8 Órgãos & Fisiologia (DomainState 16/16, 13 Módulos RK4)"]
+    M5 --> M6["M6: Intervenções & Validação (Contrafactual RK4, Gates G0-G4, G5 Bloqueado)"]
+    M2 --> M7["M7: Web Workbench React + TypeScript (Painéis 1-7 + Proxy /api)"]
+    M6 --> M7
+```
 
----
-
-## O que a plataforma faz em cada um dos 7 Marcos (Etapas 1–15)
-
-| Marco | Etapas | Escopo Implementado | Pacotes / Caminhos Principais |
+| Marco | Etapas | Escopo Implementado | Principais Caminhos |
 | :--- | :--- | :--- | :--- |
-| **Marco 1 — Fundação & FAIR** | 1–4 | Data Core *append-only* (`datasets`, `subjects`, `methods`, `variables`, `measurements`, `visits`, `audit-events`), segurança JWT/Argon2/RBAC e exportação determinística `RO-Crate 1.1` + `W3C PROV-O` (`JSON-LD` e `Turtle`). | `src/medusa/api/`, `src/medusa/domain/`, `src/medusa/fair/`, `docs/229_*.md`, `docs/231_*.md` |
-| **Marco 2 — Evidência & Síntese Estatística** | 5–6 | Registro estruturado de estudos, fontes e claims; fluxo de elegibilidade e preflight; síntese meta-analítica REML/multinível, dependência entre efeitos, verossimilhança de perfil, inferência sequencial prequencial (`e-LOND`, `FDR-sup`, `ACI`) e validação cruzada contra `8/8` pacotes de referência em R (`metafor`, `clubSandwich`, etc.). | `src/medusa/domain/evidence_synthesis.py`, `src/medusa/domain/synthesis_*.py`, `scripts/*.R` |
-| **Marco 3 — Bioinformática & Multi-Ômicas** | 7 | Pipeline reproduzível **`GSE134986`** (`RI4.8`, com 5 tabelas suplementares publicadas CSV verificadas por SHA-256), motor de atenuação e análise EIV/GLS (`0.9.0-ri15`, `RI5–RI15`) + **7 adaptadores multi-ômicas** (`genomics`, `epigenomics`, `proteomics`, `metabolomics`, `lipidomics`, `single_cell`, `spatial_omics`) ligados ao head `0044`. | `src/medusa/transcriptomics/`, `src/medusa/bioinformatics/`, `scripts/gse134986/`, `data/GSE134986/` |
-| **Marco 4 — Mecânica & Biologia Celular** | 8–9 | Catálogo RI1 (`10` módulos biológicos), `3` modelos acoplados congelados (`MQC`, `mtUPR/ISR`, **`MQC–mtUPR/ISR`** com análises `RI5–RI15`), importação/exportação **`SBML L3V2`** e **`CellML 2.0`**, e `4` módulos celulares de 4 camadas (`autophagy_flux`, `dna_repair_ddr`, `epigenetic_remodeling`, `stem_cell_dynamics`). | `src/medusa/biology/`, `src/medusa/mechanistic/`, `src/medusa/cellular/`, `docs/233_*.md` |
-| **Marco 5 — Tecidos, Órgãos & Interorgânica** | 10–12 | Atlas visual de **8 órgãos** em `assets/organs/` verificados por SHA-256 (`brain`, `heart`, `liver`, `skeletal_muscle`, `lungs`, `kidneys`, `endocrine_system`, `immune_system`), cobertura `16/16` domínios (`DOM-001..DOM-016` via contrato `DomainState(t)`), e `13` módulos fisiológicos de 4 camadas (`tissue_microenvironment` + `organ_*` + `4` eixos interorgânicos endócrino/metabólico/imune/vascular). | `src/medusa/physiology/`, `assets/organs/`, `docs/234_*.md` |
-| **Marco 6 — Intervenções & Validação** | 13–14 | Motor de hipóteses de intervenção (`src/medusa/interventions/`) com matriz obrigatória dos `11` riscos de segurança, *off-targets* interorgânicos, evidência negativa explícita e triagem contrafactual RK4; motor de validação Camadas 3–4 e Gates `G0`–`G5` com anti-vazamento e `G5` travado. | `src/medusa/interventions/`, `src/medusa/validation/`, `docs/235_*.md` |
-| **Marco 7 — Plataforma & Workbench Web** | 15 | Interface React 18 + TypeScript + Vite com **7 painéis**: `OverviewPanel`, `OmicsPanel` (`RI6–RI15`), `SimulatorsPanel`, `OrganAtlasPanel`, `InterventionsPanel`, `ValidationGatesPanel` e `EvidenceSynthesisPanel` (Marco 2), com viewer autenticado de imagens e proxy `/api`. | `apps/web/`, `docs/236_*.md` |
+| **M1 — Fundação & FAIR** | 1–4 | Data Core *append-only* (`104` tabelas ORM, `89` classes imutáveis em `IMMUTABLE_RECORD_TYPES`), JWT/Argon2/RBAC (`viewer`, `researcher`, `curator`, `admin`) e exportação `RO-Crate 1.1` + `W3C PROV-O`. | `src/medusa/api/`, `src/medusa/domain/`, `src/medusa/fair/` |
+| **M2 — Evidência & Estatística** | 5–6 | Estudos/fontes/claims, elegibilidade, preflight, meta-análise REML/multinível, dependência entre efeitos, inferência sequencial (`e-LOND`, `FDR-sup`, `ACI`) e benchmarks R (`8/8` pacotes). | `src/medusa/domain/evidence_synthesis.py`, `scripts/*.R` |
+| **M3 — Bioinformática & Multi-Ômicas** | 7 | Workflow `GSE134986` (`RI4.8` com 5 CSVs publicados verificados por SHA-256), motor EIV/GLS `0.9.0-ri15` (`RI5–RI15`) e **7 adaptadores ômicos** vinculados à migração `0044`. | `src/medusa/transcriptomics/`, `src/medusa/bioinformatics/` |
+| **M4 — Mecanismos & Célula** | 8–9 | Catálogo RI1 (`10` módulos), `3` modelos integrados congelados (`MQC`, `mtUPR/ISR`, `MQC–mtUPR/ISR`), exportação/importação **`SBML L3V2` / `CellML 2.0`** e `4` módulos celulares de 4 camadas. | `src/medusa/biology/`, `src/medusa/mechanistic/`, `src/medusa/cellular/` |
+| **M5 — Tecidos, Órgãos & Interorgânica** | 10–12 | Atlas visual de **8 órgãos** (`assets/organs/`, SHA-256 verificado sem EXIF), `16/16` domínios (`DomainState(t)`) e `13` módulos fisiológicos (`tissue_microenvironment` + 8 órgãos + 4 eixos). | `src/medusa/physiology/`, `assets/organs/` |
+| **M6 — Intervenções & Validação** | 13–14 | Hipóteses de intervenção (`11` riscos, *off-targets*, triagem RK4) + motor Camadas 3–4 e Gates `G0`–`G5` com anti-vazamento (`G5` travado). | `src/medusa/interventions/`, `src/medusa/validation/` |
+| **M7 — Web Workbench React** | 15 | UI React 18 + TypeScript + Vite com **7 painéis** (`Overview`, `Omics`, `Simulators`, `OrganAtlas`, `Interventions`, `ValidationGates`, `EvidenceSynthesis`), badges epistêmicos e Nginx/Proxy `/api`. | `apps/web/`, `docs/236_medusa_marco7_platform_web_ui.md` |
 
 ---
 
-## Estrutura de Diretórios
+## 📊 Métricas do Código & Superfície API
 
-| Caminho | Função |
-| :--- | :--- |
-| `src/medusa/` | Núcleo FastAPI e subpacotes científicos (`api`, `domain`, `fair`, `bioinformatics`, `transcriptomics`, `biology`, `mechanistic`, `cellular`, `physiology`, `interventions`, `validation`, `intelligence`, `longitudinal`, `external`). |
-| `apps/web/` | Aplicação frontend React 18 + TypeScript + Vite (`src/components/panels/`, Nginx em `apps/web/nginx.conf`, Dockerfile multi-estágio em `apps/web/Dockerfile`). |
-| `alembic/` & `alembic.ini` | `44` migrações relacionais versionadas até `0044_multiomics_bioinformatics_registry`. |
-| `assets/organs/` | `8` ilustrações anatômicas verificadas por SHA-256 servidas com autenticação pelo backend/UI do Atlas. |
-| `data/GSE134986/` | Metadados, manifestos `Salmon`/`DESeq2`, tabelas suplementares publicadas verificadas, relatórios empíricos (`RI6–RI15`), `research_dossier.json` e crate FAIR (`RO-Crate 1.1` / `PROV-O`). *(Binários `.zip` e `FASTQs` brutos ficam fora do Git via `.gitignore`.)* |
-| `scripts/` | Launchers (`run_local_platform.sh`), bootstrap (`bootstrap_local.py`, `create_user.py`, `populate_dev_workbench.py`), scripts de validação em R/Python, exportação FAIR e pipeline `scripts/gse134986/`. |
-| `docs/` | Documentação arquitetural, científica, regulatória e histórica (`01` a `237`, mais `docs/gse134986/` e `docs/history/`). |
-| `tests/` | `135` arquivos `test_*.py` cobrindo backend, modelos ODE/RK4, bioinformática, FAIR, segurança e contratos PostgreSQL 16. |
-| `Dockerfile`, `docker-compose.yml`, `.env.example` | Orquestração containerizada (`postgres:16` + `api` não-root + `web` Nginx). |
+- **Backend Python (`src/medusa/`):** `163` arquivos em `14` subpacotes (`api`, `domain`, `fair`, `bioinformatics`, `transcriptomics`, `biology`, `mechanistic`, `cellular`, `physiology`, `interventions`, `validation`, `intelligence`, `longitudinal`, `external`).
+- **Banco & Migrações:** `104` tabelas ORM, `44` migrações Alembic até `0044_multiomics_bioinformatics_registry`.
+- **REST OpenAPI:** `305` paths e `357` operações HTTP.
+- **Testes:** `135` módulos `tests/test_*.py` (incluindo `14` suítes opcionais PostgreSQL 16) + testes Vitest/RTL em `apps/web/`.
 
 ---
 
-## Como Executar
+## 🚀 Início Rápido & Stack Containerizada
 
-### 1. Início Rápido Local (Backend + Frontend em 1 Comando)
-
-O script [`scripts/run_local_platform.sh`](scripts/run_local_platform.sh) aplica `alembic upgrade head`, executa o bootstrap idempotente (domínios, fixtures sintéticas `DATASET-SYN-001` e usuário inicial) e inicia simultaneamente **FastAPI** e **Vite**:
+### Opção A — Backend + Frontend Local em 1 Comando (`run_local_platform.sh`)
 
 ```bash
 chmod +x scripts/run_local_platform.sh
-./scripts/run_local_platform.sh
+./scripts/run_local_platform.sh --username researcher --role researcher --with-gse134986
 ```
 
-Para popular também as `8` modalidades bioinformáticas, auditorias `GSE134986` (`RI6–RI15`), demos M4–M6 e registro Marco 2:
-
-```bash
-./scripts/run_local_platform.sh --username researcher --role researcher --api-port 8000 --web-port 5173 --with-gse134986
-```
-
-Para execuções não interativas, defina `MEDUSA_BOOTSTRAP_PASSWORD` (`>= 12` caracteres) ou utilize `--skip-user` se o usuário já existir.
-
-Acessos após inicialização:
 - **Web Workbench:** `http://127.0.0.1:5173`
-- **API Swagger / OpenAPI:** `http://127.0.0.1:8000/docs`
+- **API Swagger:** `http://127.0.0.1:8000/docs`
 - **Health Root:** `http://127.0.0.1:8000/`
 
-### 2. Execução Manual Passo a Passo
+<details>
+<summary><strong>🛠️ Execução manual passo a passo e Docker Compose (PostgreSQL 16 + Nginx)</strong></summary>
 
+#### Execução Manual
 ```bash
 cp .env.example .env
-# Defina DATABASE_URL e um MEDUSA_JWT_SECRET_KEY aleatório (>= 32 caracteres) em .env
+# Defina DATABASE_URL e um MEDUSA_JWT_SECRET_KEY aleatório (>= 32 caracteres)
 
 alembic upgrade head
 python scripts/bootstrap_local.py --username researcher --role researcher
 uvicorn medusa.api.main:app --host 127.0.0.1 --port 8000
 ```
-
-Em outro terminal (frontend):
-
+Frontend:
 ```bash
-cd apps/web
-npm ci
-npm run dev
+cd apps/web && npm ci && npm run dev
 ```
 
-### 3. Docker Compose (PostgreSQL 16 + FastAPI + Nginx)
-
-Configure segredos fortes no `.env` (`POSTGRES_PASSWORD` e `MEDUSA_JWT_SECRET_KEY` aleatório `>= 32` chars sem `CHANGE-ME` ou `REPLACE`):
-
+#### Docker Compose (`postgres:16` + `api` + `web` Nginx)
+Defina `POSTGRES_PASSWORD` e `MEDUSA_JWT_SECRET_KEY` (`>= 32` chars sem `CHANGE-ME`/`REPLACE`) no `.env`:
 ```bash
 docker compose config
 docker compose up --build -d
 docker compose exec api python scripts/create_user.py researcher --role researcher
 ```
+Workbench em `http://127.0.0.1:${MEDUSA_WEB_PORT:-8080}`.
 
-Workbench acessível por padrão em `http://127.0.0.1:${MEDUSA_WEB_PORT:-8080}`.
+</details>
 
 ---
 
-## Verificação e Testes
+## 🧪 Verificação e Testes
 
-### Backend Python e Verificações Contratuais
+<details>
+<summary><strong>✅ Comandos de verificação Backend, Frontend e PostgreSQL 16</strong></summary>
+
+### Backend & Contratos
 ```bash
 pytest -o addopts="" --tb=short
 python scripts/verify_biology_integration.py
 python scripts/verify_transcriptomics_integration.py
 ```
-> **Nota sobre artefatos `.zip` ignorados pelo Git:** os testes que validam integridade do bundle compactado (`data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip`) dependem dos `.zip` gerados localmente pelos scripts do `GSE134986` (não versionados por estarem em `.gitignore`).
+> **Observação:** Os `4` testes que verificam presença direta de `data/GSE134986/api_bundles/GSE134986_MULTI_CONTRAST_RI5_BUNDLE.zip` dependem dos binários `.zip` gerados localmente (ignorados pelo `.gitignore`).
 
 ### Frontend (`apps/web`)
 ```bash
 cd apps/web
+npm ci
 npm run typecheck
 npm run test
 npm run build
 ```
 
-### PostgreSQL 16 Real (Triggers Append-Only & M5–M7)
+### PostgreSQL 16 (Triggers Append-Only & M5–M7)
 ```bash
 export MEDUSA_TEST_POSTGRES_URL="postgresql+psycopg://medusa:<sua-senha>@127.0.0.1:5432/medusa"
 alembic upgrade head
@@ -131,13 +129,28 @@ alembic check
 pytest -o addopts="" -v tests/test_postgres*_optional.py
 ```
 
+</details>
+
 ---
 
-## Política de Artefatos Congelados & Governança
+## 🔐 Governança & Artefatos Congelados
 
-1. **Bloqueio de dados não sintéticos por padrão:** `MEDUSA_ALLOW_NON_SYNTHETIC_DATA=false` (ver `.env.example`).
-2. **Núcleos e relatórios congelados preservados:**
-   - `src/medusa/biology/integrated/coupled.py` e `src/medusa/biology/integrated/__init__.py`
-   - `data/GSE134986/analysis/historical-strict/*` e `data/GSE134986/analysis/loso-outlier-check/*`
+<details>
+<summary><strong>📌 Regras de integridade e documentos principais</strong></summary>
+
+1. Dados públicos/não sintéticos bloqueados por padrão (`MEDUSA_ALLOW_NON_SYNTHETIC_DATA=false`).
+2. Artefatos congelados preservados:
+   - `src/medusa/biology/integrated/coupled.py` e `__init__.py`
+   - `data/GSE134986/analysis/historical-strict/*` e `loso-outlier-check/*`
    - `data/GSE134986/reports/empirical_ri14_bifurcation_and_robust_gls.json`
-3. **Referências detalhadas:** leia [`docs/230_medusa_architecture_inventory_and_contracts_m1.md`](docs/230_medusa_architecture_inventory_and_contracts_m1.md) e [`docs/237_medusa_final_consolidation_m1_to_m7.md`](docs/237_medusa_final_consolidation_m1_to_m7.md).
+3. Inventário e consolidação completos: [`docs/230_medusa_architecture_inventory_and_contracts_m1.md`](docs/230_medusa_architecture_inventory_and_contracts_m1.md) e [`docs/237_medusa_final_consolidation_m1_to_m7.md`](docs/237_medusa_final_consolidation_m1_to_m7.md).
+
+</details>
+
+---
+
+## 🤖 Desenvolvimento Assistido por IA & Papel do Autor
+
+Este projeto foi desenvolvido com **engenharia assistida por Inteligência Artificial (AI-Assisted Software Engineering)**:
+- **Papel humano (Autor):** formulação científica, definição dos limites epistêmicos e bloqueios não clínicos (`G5`), escolha dos benchmarks em R e do dataset `GSE134986`, validação contínua dos marcos e direção de arquitetura.
+- **Papel da IA:** apoio na implementação em Python/FastAPI/SQLAlchemy/React/TypeScript/R, migrações Alembic, pipelines FAIR e redação de testes/documentação.

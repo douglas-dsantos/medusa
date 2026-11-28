@@ -1,0 +1,43 @@
+name: CI — MEDUSA Research Platform
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  backend-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend & dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,stats]"
+      - name: Run integration verifiers & core contract tests
+        run: |
+          python scripts/verify_biology_integration.py
+          python scripts/verify_transcriptomics_integration.py
+          pytest -o addopts="" -k "test_operational_deliverables or test_fair_ro_crate or test_coupled_perturbation or test_authentication" --tb=short
+
+  frontend-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Typecheck, test, and build Web Workbench (Marco 7)
+        run: |
+          cd apps/web
+          npm ci --no-audit --no-fund
+          npm run typecheck
+          npm run test
+          npm run build
